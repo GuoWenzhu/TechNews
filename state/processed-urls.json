@@ -25562,10 +25562,14 @@
   {
    "url": "https://news.ycombinator.com/item?id=50578358",
    "title": "HN：Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
-   "issue": "TECH-149",
-   "status": "excluded",
+   "issue": "TECH-153",
+   "status": "published",
    "reason": "同 riemann-grh-claims 事件链讨论（Buckmaster 证明相关），已并入该事件收录",
-   "evaluated_on": "2026-11-21"
+   "evaluated_on": "2026-11-21",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "lean-certify-riemann-proof",
+   "source_pub_time": "2026-11-20T17:21"
   },
   {
    "url": "https://depthfirst.com/research/phpaftershell",
@@ -25974,6 +25978,770 @@
    "status": "excluded",
    "reason": "单平台低热度论文，T3 纪律不入选",
    "evaluated_on": "2026-11-21"
+  },
+  {
+   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "title": "Lean/Mathlib 社区联合声明：认证黎曼猜想 Lean 证明命题与证明均正确（一手）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "lean-certify-riemann-proof",
+   "source_pub_time": "2026-11-21T13:55"
+  },
+  {
+   "url": "https://math.mit.edu/~drew/grh/",
+   "title": "MIT GRH 验证文件页（一手产物）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "lean-certify-riemann-proof",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+   "title": "Terry Tao 博文：Unforced Euler/Navier-Stokes 奇点与广义黎曼猜想（一手评述）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "lean-certify-riemann-proof",
+   "source_pub_time": "2026-11-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50589618",
+   "title": "HN：Lean verification of the Riemann Hypothesis（779 分/616 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "lean-certify-riemann-proof",
+   "source_pub_time": "2026-11-21T14:36"
+  },
+  {
+   "url": "https://signal.org/blog/protecting-your-privacy/",
+   "title": "Signal 官方博客：限制移动 OS 内置 AI 智能体捕获 Signal 屏幕数据（Whittaker 署名，一手）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "signal-block-os-agents",
+   "source_pub_time": "2026-11-20"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+   "title": "TechCrunch：Signal 限制手机截图对抗 AI 监控（跟进）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "signal-block-os-agents",
+   "source_pub_time": "2026-11-21T21:37"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50572348",
+   "title": "HN：Restricting AI agents in mobile OS from capturing data（570 分/336 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "signal-block-os-agents",
+   "source_pub_time": "2026-11-20T09:42"
+  },
+  {
+   "url": "https://www.postgresql.org/docs/release/19.0/",
+   "title": "PostgreSQL 19.0 官方发布说明（一手；官方发布 11-19，早于窗口起点约 5–11h，按 HN 11-20 传播口径收录并标注）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "postgresql-19-release",
+   "source_pub_time": "2026-11-19"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50569890",
+   "title": "HN：PostgreSQL 19（391 分/31 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "postgresql-19-release",
+   "source_pub_time": "2026-11-20T03:45"
+  },
+  {
+   "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
+   "title": "Snowflake 工程博客：Postgres 19 Repack 内置表膨胀清理（同发布 secondary）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "postgresql-19-release",
+   "source_pub_time": "2026-11-20T02:43"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/amazon-nearing-7-5-billion-purchase-decart",
+   "title": "The Information 简报：Amazon 逼近 $7.5B 收购 Decart（转述 FT）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "amazon-decart-acquisition",
+   "source_pub_time": "2026-11-21T18:38"
+  },
+  {
+   "url": "https://seekingalpha.com/news/4675396-amazon-nears-75b-deal-buy-ai-start-up-decart",
+   "title": "Seeking Alpha：Amazon 接近 $7.5B 收购 Decart（转述 FT，最早下周官宣）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "amazon-decart-acquisition",
+   "source_pub_time": "2026-11-21T13:04"
+  },
+  {
+   "url": "https://www.calcalistech.com/ctechnews/article/uckadwd7r",
+   "title": "Calcalist：Amazon 数日内敲定 Decart 交易（至多 $7.5B，创始人绑定五年；11-18 原发早于窗口，按 FT 11-21 口径收录并标注）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "amazon-decart-acquisition",
+   "source_pub_time": "2026-11-18T05:01"
+  },
+  {
+   "url": "https://en.globes.co.il/en/article-amazon-nears-deal-to-buy-decart-for-over-7b-1001564112",
+   "title": "Globes：Amazon 接近以逾 $7B 收购 Decart（Nafea Bshara 主导；11-19 原发早于窗口起点约 3.5h）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "amazon-decart-acquisition",
+   "source_pub_time": "2026-11-19T07:44"
+  },
+  {
+   "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+   "title": "Oracle 官方声明：OpenAI 合同资金全部到位，首家完成本投资周期融资的超大规模厂商（一手）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "oracle-openai-contract-fully-funded",
+   "source_pub_time": "2026-11-20"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-5042771",
+   "title": "Reuters（Investing 转载）：Oracle 称 OpenAI 基础设施合同资金全部到位，盘后 +3.3%",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "oracle-openai-contract-fully-funded",
+   "source_pub_time": "2026-11-20T17:11"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/oracle-says-completed-funding-fulfil-openai-deal",
+   "title": "The Information 简报：Oracle 称已完成 OpenAI 合同融资（跟进）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "oracle-openai-contract-fully-funded",
+   "source_pub_time": "2026-11-21T16:09"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/softbanks-masayoshi-son-explored-1-trillion-moonshot-buyout-sk-hynix",
+   "title": "The Information：孙正义曾探讨 $1T 登月式收购 SK Hynix（首报）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "softbank-sk-hynix-buyout-explored",
+   "source_pub_time": "2026-11-21T02:28"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/softbanks-son-explored-1-trillion-buyout-sk-hynix-information-reports-6571306",
+   "title": "CNA：孙正义曾探讨 $1T 收购 SK Hynix（转述）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "softbank-sk-hynix-buyout-explored",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261121033000009",
+   "title": "韩联社：孙正义曾一度审视 SK Hynix 1 万亿美元收购方案（转述）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "softbank-sk-hynix-buyout-explored",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://architectlabs.com/blog/frostbite",
+   "title": "Architect Labs：Frostbite AI 端到端发现/设计/验证的新 CPU 架构（一手厂商声明；11-18 原发早于窗口约 1 天，按 HN 11-20 传播口径收录并标注）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "frostbite-ai-cpu",
+   "source_pub_time": "2026-11-18"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50572503",
+   "title": "HN：Frostbite: A new CPU architecture discovered, designed and verified by AI（667 分/352 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "frostbite-ai-cpu",
+   "source_pub_time": "2026-11-20T10:01"
+  },
+  {
+   "url": "https://traictory.com/news/2026-11-21-frostbite-ai-designed-cpu-isa",
+   "title": "Traictory：Frostbite 架构属实，4.59x 尚无可核验实测数字（第三方核查）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "frostbite-ai-cpu",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://www.notebookcheck.net/AMD-and-Intel-move-over-AI-designed-an-all-new-CPU-and-claims-it-is-4-6x-more-efficient.1455225.0.html",
+   "title": "Notebookcheck：AI 设计全新 CPU 报道 4.6x 能效声明（第三方报道）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "frostbite-ai-cpu",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://grapheneos.social/@GrapheneOS/117645038299496084",
+   "title": "GrapheneOS 官方声明：Google 推动 OEM 抵制 GrapheneOS 与 bootloader 解锁（一手当事人声明；11-19T20:40Z 早于窗口起点 3.3h，按 HN 11-20 传播口径收录并标注）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "google-oem-bootloader-pressure",
+   "source_pub_time": "2026-11-19T20:40"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50570479",
+   "title": "HN：Google is pushing OEMs against GrapheneOS and bootloader unlocking（502 分/308 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "google-oem-bootloader-pressure",
+   "source_pub_time": "2026-11-20T05:21"
+  },
+  {
+   "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+   "title": "GnuPG 官方公告：GPGME 2.3.1 修复 critical 双重释放（CVE-2026-129975，一手）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "gpgme-cve-2026-129975",
+   "source_pub_time": "2026-11-20T18:01"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50587208",
+   "title": "HN：RCE in Gnupg（224 分/90 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "gpgme-cve-2026-129975",
+   "source_pub_time": "2026-11-21T08:32"
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.21885",
+   "title": "arXiv 2611.21885：Language Models Can Rewrite Their Own Weights（一手论文；v1 11-16/v2 11-18 早于窗口约 2 天，按 HN 11-20 传播口径收录并标注，T3 高热度）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "primary",
+   "event": "self-rewriting-lm-weights",
+   "source_pub_time": "2026-11-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50577265",
+   "title": "HN：Language Models Can Rewrite Their Own Weights（478 分/141 评）",
+   "issue": "TECH-153",
+   "status": "published",
+   "published_on": "2026-11-22",
+   "role": "secondary",
+   "event": "self-rewriting-lm-weights",
+   "source_pub_time": "2026-11-20T16:29"
+  },
+  {
+   "url": "https://ffmpeg.org/download.html",
+   "title": "FFmpeg 9.1 \"Gauss\" 2026-11-20 正式发布（HN 305/36）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "位次不足（第 11 位）：多媒体基础库发布，工程相关性低于已入选条目",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://github.com/openssl/openssl/pull/33652",
+   "title": "OpenSSL EVP_EncodeBlock 缓冲区溢出（CVE-2026-121481，PR 11-10 开启，advisory pending；HN 368/346）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "原发 11-10 早于窗口约 10 天，HN 11-20 首次集中讨论属回热，无新事实（沿用 Garage Door Spam 先例）",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
+   "title": "BBC：FBI 调查其刑事数据库疑似遭入侵（HN 167/82）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "位次不足：单一事件报道，细节有限，未及 Top10",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://simple-bench.com/",
+   "title": "Simple Bench：Astra 6.2/Sol 6.2 表现不佳（HN 158/155）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "位次不足：第三方评测站点单平台讨论",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+   "title": "Inkling-2-Mini 5.4GB 内存运行量化实现（HN 322/87）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "TECH-149 已发布 Inkling 2 Mini 事件链社区后续",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://borretti.me/article/re-riemann",
+   "title": "Re: Riemann 评论文（HN 213/88）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "同事件链评论文，观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
+   "title": "I'll never buy Framework hardware again（HN 822/617）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "个人消费投诉经历，非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+   "title": "Nasdaq 抹去 2026 全部涨幅，AI 抛售拖累 Anthropic 第二日（HN 493/859）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "大盘行情类领域不符（沿用先例）",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
+   "title": "NBC：股市大跌行情报道（HN 196）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "大盘行情类领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
+   "title": "CNBC：Nasdaq 抹去 2026 涨幅（HN 131）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "大盘行情类领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3d",
+   "title": "SEC 对 Nvidia 调查聚焦会计问题（HN 300/165）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "TECH-140 已发布 SEC 调查事件链后续",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.economist.com/business/2026/11/19/jensen-huangs-fall-is-bad-news-for-silicon-valleys-accelerationists",
+   "title": "Economist：Jensen Huang 倒台对加速主义者的冲击（HN 148/319）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "TECH-140 已发布事件链评论，观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/can-jensen-return",
+   "title": "The Information：Jensen 还能回归吗",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "TECH-140 已发布事件链后续",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+   "title": "TechCrunch：A tale of two Nvidias",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "TECH-140 已发布事件链评论",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/wonder-reportedly-looks-sell-grubhub",
+   "title": "The Information 简报：Wonder 拟出售 Grubhub",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "外卖领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o",
+   "title": "BBC：英国家用电器（冰箱）安全加固（HN 148/144）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.ruv.is/english/2026-11-20-serious-cyberattack-thought-backed-by-wealthy-operators-493411",
+   "title": "冰岛 RUV：疑似有财团支持的重大网络攻击（HN 138/81）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "细节不明、单一来源，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
+   "title": "Mozilla：为何 iOS 仍无非 WebKit 浏览器（HN 464/258）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "政策背景解释文，观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+   "title": "DeepMind Institute 文章：What Comes After AGI?（HN 172/339）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
+   "title": "Guardian：联合国自主武器管控谈判破裂（13 分/0 评）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "采集前 14 分钟发布，发展早期、热度不足，后续观察",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.pandex.io",
+   "title": "Pandex：欧洲 AI 智能体法规 over MCP（HN 13/1）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "单平台低热度项目",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+   "title": "TechCrunch：可住进短信的 AI agent 盘点",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "汇总特稿，无单一事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+   "title": "TechCrunch：向微短剧初创出售 AI 人脸",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "娱乐应用领域相关性弱，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it",
+   "title": "HN：2017 年旧文回热（700/320）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "窗口外旧文回热",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
+   "title": "HN：2019 年旧文回热（545/340）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "窗口外旧文回热，领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://slopstrap.mikelacher.com/",
+   "title": "Slopstrap 娱乐项目（HN 651/121）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50583159",
+   "title": "Ask HN：失业两年求职讨论（592/650）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "社区讨论，非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://manidoraisamy.com/developer-to-architect.html",
+   "title": "We promoted developers into architects（HN 578/308）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+   "title": "化学博客：引爆叠氮化铅（HN 492/324）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件，领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+   "title": "Guardian：胰腺癌药物突破（HN 485/122）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "医药领域不符",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/",
+   "title": "博客：I can tell you wrote this yourself（HN 425/410）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+   "title": "个人技术博客：显示器拖慢下载速度（HN 449/219）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+   "title": "DreamCoder：Mastering Emacs 作者的编码环境（HN 271/112）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件（沿用 11-21 排除口径）",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+   "title": "Google 员工抗议向不愿用 AI 的学校施压（HN 279/226）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "劳资政治事件，相关性弱，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://ninlive.com/",
+   "title": "NINLIVE：Nine Inch Nails 直播档案（HN 350/102）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://jeanmicheljarre.com/aaa/the-making-of-oxygene",
+   "title": "The Making of Oxygene（HN 219/78）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://ethanlowman.com/posts/jj-primer/",
+   "title": "Jujutsu 入门（HN 206/189）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "开发者工具介绍文，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50591662",
+   "title": "AMA：移民律师 Peter Roberts（125/177）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "社区 AMA，非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.backblaze.com/company/policy/privacy",
+   "title": "Backblaze 隐私政策页（HN 230/84）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "政策页面非事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
+   "title": "2017 年 Clojure 旧文回热（185/88）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "窗口外旧文回热",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+   "title": "Vibecoding an inference chip（HN 172/72）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "个人项目博客，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://signoregalilei.com/2026/11/20/and-yet-it-moves/",
+   "title": "And yet, it moves（HN 168/119）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://startups.novumsignals.com/",
+   "title": "What people are building（HN 168/76）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "聚合页非事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://seremot.com/p/vint-cerf-on-why-tcpip-was-never",
+   "title": "Vint Cerf 谈 TCP/IP 未申请专利（HN 163/96）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "历史访谈，非事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.gimp.org/news/2026/11/16/gimp-ui-tests/",
+   "title": "GIMP UI 测试（HN 161/141）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "11-16 原发早于窗口，回热",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/sir-brian-may-adds-new-dimension-to-hera",
+   "title": "ESA：Brian May 与 Hera 小行星（HN 160/39）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "http://ricapar.net/ClawDOS/",
+   "title": "ClawDOS：DOS 上的 AI 编码 agent（HN 155/50）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "趣味项目，非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
+   "title": "昆虫微距摄影（HN 145/32）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://klauria.tech/klauria-art/",
+   "title": "艺术网站架构（HN 140/32）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "个人项目，非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.bxfoundry.com/chatgpt_snes/",
+   "title": "ChatGPT for SNES（HN 128/42）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "趣味项目",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
+   "title": "身心调节随笔（HN 117/45）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://onurgumus.github.io/zero-csharp/index.html",
+   "title": "Zero C#：无运行时无 GC（HN 119/92）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://jespino.github.io/gopgext/",
+   "title": "Go 编写 PostgreSQL 扩展（HN 112/19）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://linebender.org/blog/next-100-guis/",
+   "title": "Rust GUI 展望（HN 43/4）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
+   "title": "PcapAnalyzer（HN 30/2）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次不足",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://www.jna.uni-kiel.de/index.php/jna/article/view/1560/1746",
+   "title": "考古论文：捷克绳纹器文化不平等（HN 15/10）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "非行业新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50593072",
+   "title": "YC P26 Tasklet 招聘帖",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "招聘帖，非新闻事件",
+   "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50575072",
+   "title": "HN：Nasdaq erases all 2026 gains（196 分市场行情）",
+   "issue": "TECH-153",
+   "status": "excluded",
+   "reason": "大盘行情类领域不符",
+   "evaluated_on": "2026-11-22"
   }
  ]
 }

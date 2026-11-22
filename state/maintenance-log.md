@@ -517,3 +517,19 @@
 - 采集特例：openai/sierra/netflix/airbnb 四 feed 内联解析空结果落盘复解析解决；Stripe/Anthropic 页面无新增特例。
 - 发布台账：state/daily-runs.json 新增 2026-11-21 条目（9 条，reports/digest-2026-11-21.md）；state/processed-urls.json 新增 published 31 条（9 事件 primary+secondary）+ excluded 1 条，另 2 条原 excluded（TECH-146 单源待核验）原位转 published（apple TI / muse TC）。
 - 健康台账：state/source-health.json 已更新为最新一轮 25 源证据（last_run 2026-11-21T00:52Z）。
+
+## 2026-11-22（TECH-153）
+
+- 采集：25 个启用来源全部可达（HTTP 200）。窗口 2026-11-20T00:00Z–采集时刻（48h）；窗口内候选约 1,600 条（HN 70、TechCrunch 11、The Information 13、OpenAI 3、Cloudflare 3、Vercel 2 等）；arXiv cs.AI/cs.CL 为周末合法空批（feed skipDays Saturday/Sunday，属正常排程非故障），cs.LG 仍为 11-20 批与 TECH-149 同批；hf_papers 默认批次 50 条无窗口内条目；发布 10 个事件、简报 reports/digest-2026-11-22.md（items_published=10）。
+- 入选 Top10：Lean/Mathlib 社区联合认证黎曼猜想 Lean 证明命题与证明均正确 + Terry Tao 梳理同波 Euler/Navier-Stokes 爆破证明（11-21 官方声明，HN 779）、Signal 限制 iOS 27/Android 内置 AI 智能体读取屏幕数据（官方博客 11-20 + TC 11-21，HN 570）、PostgreSQL 19 正式发布（官方 11-19 + HN 11-20 391）、FT 报道 Amazon 逼近 $7.5B 收购 Decart（FT 11-21 + Calcalist/Globes/SA）、Oracle 官宣 OpenAI 合同资金全部到位（官方声明 11-20 + Reuters，盘后 +3.3%）、The Information 报道孙正义曾探讨 $1T 收购 SK Hynix（TI 11-21 + CNA/Yonhap/ET 多家）、Architect Labs Frostbite AI 端到端设计 CPU（博客 11-18 + HN 11-20 667 + 11-21 多家第三方报道）、GrapheneOS 指控 Google 推动 OEM 抵制 bootloader 解锁（官方帖 11-19 20:40Z + HN 502）、GPGME 2.3.1 修复 CVE-2026-129975 critical 双重释放（官方公告 11-20 + HN 224）、arXiv 2611.21885 自改权重论文（v1 11-16 + HN 478，T3 高热度）。
+- 去重与窗口判定：Anthropic ipo-close/research formal-verification、OpenAI distillation/medchembench/hebbia、Cloudflare 三篇 WAF/nginx2root、vercel changelog 等均为已发布/已排除条目重复出现维持排除；OpenSSL EVP_EncodeBlock（CVE-2026-121481，PR 11-10 开启、advisory pending，HN 368/346）判定原发窗口外回热、无新事实排除（Garage Door Spam 先例）；Nvidia 事件链 5 条（TC 双篇、TI Can Jensen Return、Economist、SEC accounting）判定 TECH-140 已发布事件链排除；Anthropic IPO 特稿 3 条判定已发布事件链排除；Nasdaq 大盘行情 3 条沿用"行情领域不符"先例排除；tao HN 50578358 原位 excluded→published（TECH-149 曾以位次排除，本轮 Tao 博文为事件 1 一手链接）；TI RH 简报已在 TECH-149 台账 published，不重复入账；Inkling 5.4GB 量化实现（322）判定 TECH-149 事件链社区后续排除。
+- 窗口外原发收录标注（Muse/claude-black-hole 先例）：PostgreSQL 19（官方 11-19，早于窗口起点约 5–11h）、GrapheneOS 帖（11-19T20:40Z，早 3.3h）、Frostbite（11-18，早约 1 天）、自改权重论文（v1 11-16/v2 11-18，早约 2 天）、Calcalist（11-18）/Globes（11-19）——均以窗口内首发大规模传播或官方跟进为口径收录并在简报与台账标注原发时间。
+- 位次取舍记录：FFmpeg 9.1 "Gauss"（官方 11-20，HN 305/36）列第 11 位排除；FBI 刑事数据库疑遭入侵（BBC，HN 167/82）与 Simple Bench Astra/Sol 表现（158/155）位次不足；METR 周长任务报告（TI 11-20）仍单一付费源无法核验（metr.org 更新索引无对应发布）沿用排除；UN 自主武器谈判破裂（Guardian，采集前 14 分钟 13 分/0 评）发展早期热度不足排除；Framework 投诉（822）、Ask HN 求职（592）、Nasdaq（493）、Slopstrap（651）、旧文回热（kottke 2017/carnival 2019/Clojure 2017/GIMP 11-16）等按类别排除。
+- T3：arXiv 三通道 200（cs.AI/cs.CL 周末空批、cs.LG 同批 359 条），hf_papers 50 条无窗口内条目；自改权重论文（2611.21885）以"高热度或广泛讨论"纪律入选（HN 478/141，原发时间已在台账标注）；T3 其余 0 入选。
+- 新来源评估：无。启用 T2 热点条目对站外站点引用计数：architectlabs.com 1、oracle.com 1、calcalistech/globes 1（事件一手核验）、leanprover-community.github.io 1、math.mit.edu 1、terrytao.wordpress.com 1、grapheneos.social 1、traictory/notebookcheck 1，均未达"至少 3 条独立热点条目引用"门槛，不启动纳入评估；候选来源本轮未探测，维持待观察。
+- config/sources.json：无需改动（25 源全部可达，无来源失效、无降级/恢复触发、无新入口验证需求），不重写、不生成备份、不重新生成展示版。
+- 恢复观察：xai/perplexity/uber/doordash/linear/sequoia/stratechery/benevans/jiqizhixin/qbitai 维持候选待观察，本轮未探测。msresearch 恢复后连续第 3 轮正常。
+- 入口迁移跟踪：mistral（rss.xml）连续第 19 轮正常；sierra（rss.xml）连续第 10 轮正常；theinformation（/feed，Atom）连续第 16 轮正常；均无需再改动。
+- 采集特例：arXiv cs.AI/cs.CL 周末空批为 skipDays 正常排程（与往年周末一致），不计为采集失败；本轮各 RSS 内联解析全部正常，无落盘复解析需求；meta_ai/scale/cursor/a16z 四个 HTML 源逐条核验最新条目日期（11-09/11-17/11-13/11-18），均无窗口内条目。
+- 发布台账：state/daily-runs.json 新增 2026-11-22 条目（10 条，reports/digest-2026-11-22.md）；state/processed-urls.json 新增 published 30 条（10 事件 primary+secondary）+ excluded 58 条，另 1 条原 excluded（tao HN 50578358）原位转 published。
+- 健康台账：state/source-health.json 已更新为最新一轮 25 源证据（last_run 2026-11-22T00:05Z）。
