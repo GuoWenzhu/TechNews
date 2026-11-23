@@ -533,3 +533,18 @@
 - 采集特例：arXiv cs.AI/cs.CL 周末空批为 skipDays 正常排程（与往年周末一致），不计为采集失败；本轮各 RSS 内联解析全部正常，无落盘复解析需求；meta_ai/scale/cursor/a16z 四个 HTML 源逐条核验最新条目日期（11-09/11-17/11-13/11-18），均无窗口内条目。
 - 发布台账：state/daily-runs.json 新增 2026-11-22 条目（10 条，reports/digest-2026-11-22.md）；state/processed-urls.json 新增 published 30 条（10 事件 primary+secondary）+ excluded 58 条，另 1 条原 excluded（tao HN 50578358）原位转 published。
 - 健康台账：state/source-health.json 已更新为最新一轮 25 源证据（last_run 2026-11-22T00:05Z）。
+
+## 2026-11-23（TECH-156）
+
+- 采集：25 个启用来源全部可达（HTTP 200）。窗口 2026-11-21T00:00Z–采集时刻（48h，周日窗口）；窗口内候选约 90 条（HN points>120 35 + 首页 30 并集约 45、TechCrunch 6、The Information 9、OpenAI 1，其余 T1 源 0）；arXiv cs.AI/cs.CL/cs.LG 周末合法空批（feed skipDays，lastBuildDate 11-22 05:00Z，属正常排程非故障；周一 01:00Z 批次在 08:00 北京采集时尚未发布）；hf_papers 默认批次 50 条无窗口内条目；发布 7 个事件、简报 reports/digest-2026-11-23.md（items_published=7，不足不凑数）。
+- 入选 7 条：OpenAI 首席科学家 Jakub Pachocki 发布《Perplexity and Intelligence》提议以困惑度作为行业"共同限制"度量基准并首次公开内部预训练损失曲线（官方 11-22，HN 451/304，TC+TI 跟进，Altman 背书）、Better Data Center Project 测算 Anthropic 2028 年电力 87% 燃气+11% 煤炭（11-16 原发按 HN 11-22 854/865 传播口径收录并标注）、Dragos 200 万金丝雀提示词实测推理供应链泄露+OpenRouter 下架 3 家/撤 125 ZDR 端点（Dragos 11-19 + OpenRouter 11-22 278/95 + Together/Novita/Phala/Atlas 公告）、Ghostscript Upload2Shell CVE-2026-125396 全量披露（pwn.ai 索引 11-18 + HN 11-21 151/77；殃及 Google/Debian 13 CUPS/Roundcube/WordPress/Wikimedia 等）、FBI NCIC 疑似入侵升级（BBC 11-21 首报原位转 published：11-22 更新增特朗普表态 + NBC 报 USDA 疑似攻击）、C++26 技术工作二次完成（Herb Sutter 11-21，contracts 92.5% 留任、二次 DIS 投票在即）、Backblaze 隐私政策 12-1 生效修订引发用户担忧（政策页原位转 published + Neowin 11-21 + HN 双串 252/93 与 141/58）。
+- 去重与窗口判定：Lean RH（HN 1209）、MIT GRH 文件、GPGME（264）均为 TECH-153 已发布事件重复排除；Inkling 教程（140）与 Inkling-2-Mini 5.4GB（580）判定 TECH-149 事件链后续排除；Nvidia 事件链 2 条（TC "A tale of two Nvidias"、Economist Jensen）判定 TECH-140 已发布事件链排除；Simple Bench（HN 50588916 181/167）维持 TECH-153 排除（自发布榜单、Astra/Sol 版本归属单源无法核验）；Pandex 维持 TECH-153 排除（同串 139/33 无新增事实）；Open Social Web Alliance（HN 210/206）经核验为 2026-07-09 柏林已发布联盟的英文页回热（SZ/Cathleen Berger/Anna Lührmann 交叉验证），按旧文回热先例排除。
+- 位次取舍记录：Toyota/Nissan/Honda 零部件标准化（HN 1172/670）领域不符排除（Deutsche Bank 先例）；O'Reilly "What Happened to Silicon Valley"（351/195）与 Noema "Mythology of Conscious AI"（165/463）观点文排除；显示器降速（682/313）、铅叠氮化物（697/425）、GTA6 鸟类志/Leonida 移植/Subagent 游戏/Sandwich 仿真等非行业事件排除；Delta 亚特兰大自动化系统故障（NYT 83/33）付费墙单航司瞬时故障排除；TI Amazon 数据中心长线/Apple 搜索广告两篇付费单源分析（METR 先例）排除；TC 数据中心反弹分析文作为事件 2 背景材料不独立入选。
+- T3：arXiv 三通道 200（周末空批 skipDays 正常排程）；hf_papers 50 条无窗口内条目、无跨平台讨论；T3 按纪律 0 入选。
+- 新来源评估：无。启用 T2 热点条目对站外站点引用计数：betterdatacenterproject.com 1、dragos.com 1、openrouter.ai（博客公告非清单来源）1、pwn.ai 1、herbsutter.com 1、osw-alliance.net 1（已排除）、bbc.com/neowin.net 1（事件一手核验），均未达"至少 3 条独立热点条目引用"门槛，不启动纳入评估；候选来源本轮未探测，维持待观察。
+- config/sources.json：无需改动（25 源全部可达，无来源失效、无降级/恢复触发、无新入口验证需求；本轮引用的 betterdatacenterproject.com/dragos.com/openrouter.ai/pwn.ai/herbsutter.com/bbc.com/neowin.net 等均为事件一手核验来源，按事件收录不动清单），不重写、不生成备份、不重新生成展示版。
+- 恢复观察：xai/perplexity/uber/doordash/linear/sequoia/stratechery/benevans/jiqizhixin/qbitai 维持候选待观察，本轮未探测。msresearch 恢复后连续第 4 轮正常。
+- 入口迁移跟踪：mistral（rss.xml）连续第 20 轮正常；sierra（rss.xml）连续第 11 轮正常；theinformation（/feed，Atom）连续第 17 轮正常；均无需再改动。
+- 采集特例：deepmind feed 首轮 curl 未带 --compressed 收到 gzip/brotli 压缩体致解析失败，--compressed 复取后解析正常（采集脚本层非源故障）；openai feed 条目 pubDate 为 11-22T00:00:00GMT 整点占位口径，以 feed+HN/TC/TI 交叉定日；本轮其余 RSS 内联解析全部正常。周日 08:00（00:00Z）采集时 arXiv 周一 01:00Z 公告批次尚未发布，属调度时序正常现象。
+- 发布台账：state/daily-runs.json 新增 2026-11-23 条目（7 条，reports/digest-2026-11-23.md）；state/processed-urls.json 新增 published 23 条（7 事件 primary+secondary）+ excluded 32 条，另 2 条原 excluded（BBC NCIC、Backblaze 政策页）原位转 published（新事实升级先例），11 条本轮排除项与既有台账重复按原位复评口径处理。
+- 健康台账：state/source-health.json 已更新为最新一轮 25 源证据（last_run 2026-11-23T00:55Z）。

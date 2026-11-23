@@ -26298,17 +26298,21 @@
   {
    "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
    "title": "BBC：FBI 调查其刑事数据库疑似遭入侵（HN 167/82）",
-   "issue": "TECH-153",
-   "status": "excluded",
+   "issue": "TECH-156",
+   "status": "published",
    "reason": "位次不足：单一事件报道，细节有限，未及 Top10",
-   "evaluated_on": "2026-11-22"
+   "evaluated_on": "2026-11-22",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "fbi-ncic-breach-usda-cyberattack",
+   "source_pub_time": "2026-11-21 首报（HN 同日 10:33Z）；BBC 11-22 更新（特朗普周六表态、USDA 同期披露）"
   },
   {
    "url": "https://simple-bench.com/",
    "title": "Simple Bench：Astra 6.2/Sol 6.2 表现不佳（HN 158/155）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "位次不足：第三方评测站点单平台讨论",
+   "reason": "位次不足：第三方评测站点单平台讨论；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26372,7 +26376,7 @@
    "title": "Economist：Jensen Huang 倒台对加速主义者的冲击（HN 148/319）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "TECH-140 已发布事件链评论，观点文",
+   "reason": "TECH-140 已发布事件链评论，观点文；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26388,7 +26392,7 @@
    "title": "TechCrunch：A tale of two Nvidias",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "TECH-140 已发布事件链评论",
+   "reason": "TECH-140 已发布事件链评论；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26452,7 +26456,7 @@
    "title": "TechCrunch：可住进短信的 AI agent 盘点",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "汇总特稿，无单一事件",
+   "reason": "汇总特稿，无单一事件；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26460,7 +26464,7 @@
    "title": "TechCrunch：向微短剧初创出售 AI 人脸",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "娱乐应用领域相关性弱，位次不足",
+   "reason": "娱乐应用领域相关性弱，位次不足；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26508,7 +26512,7 @@
    "title": "化学博客：引爆叠氮化铅（HN 492/324）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "非行业新闻事件，领域不符",
+   "reason": "非行业新闻事件，领域不符；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26532,7 +26536,7 @@
    "title": "个人技术博客：显示器拖慢下载速度（HN 449/219）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "非行业新闻事件",
+   "reason": "非行业新闻事件；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26586,10 +26590,14 @@
   {
    "url": "https://www.backblaze.com/company/policy/privacy",
    "title": "Backblaze 隐私政策页（HN 230/84）",
-   "issue": "TECH-153",
-   "status": "excluded",
+   "issue": "TECH-156",
+   "status": "published",
    "reason": "政策页面非事件",
-   "evaluated_on": "2026-11-22"
+   "evaluated_on": "2026-11-22",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "backblaze-privacy-policy-dec1",
+   "source_pub_time": "生效 2026-12-01；HN 首串 2026-11-21T03:23Z，11-22 Neowin 报道与第二讨论串"
   },
   {
    "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
@@ -26692,7 +26700,7 @@
    "title": "Zero C#：无运行时无 GC（HN 119/92）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "Show HN 项目，位次不足",
+   "reason": "Show HN 项目，位次不足；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26700,7 +26708,7 @@
    "title": "Go 编写 PostgreSQL 扩展（HN 112/19）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "Show HN 项目，位次不足",
+   "reason": "Show HN 项目，位次不足；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26708,7 +26716,7 @@
    "title": "Rust GUI 展望（HN 43/4）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "位次不足",
+   "reason": "位次不足；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26716,7 +26724,7 @@
    "title": "PcapAnalyzer（HN 30/2）",
    "issue": "TECH-153",
    "status": "excluded",
-   "reason": "Show HN 项目，位次不足",
+   "reason": "Show HN 项目，位次不足；TECH-156 复评维持",
    "evaluated_on": "2026-11-22"
   },
   {
@@ -26742,6 +26750,492 @@
    "status": "excluded",
    "reason": "大盘行情类领域不符",
    "evaluated_on": "2026-11-22"
+  },
+  {
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "title": "Perplexity and Intelligence（OpenAI 首席科学家 Jakub Pachocki）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "openai-perplexity-intelligence-limits",
+   "source_pub_time": "2026-11-22T00:00Z（feed pubDate）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "title": "OpenAI's chief scientist has thoughts on how to limit AI development（TechCrunch 跟进，含 Altman 表态）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "openai-perplexity-intelligence-limits",
+   "source_pub_time": "2026-11-22T21:14Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits",
+   "title": "OpenAI Calls For Leading AI Firms to Agree on AI Development Limits（The Information 简报）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "openai-perplexity-intelligence-limits",
+   "source_pub_time": "2026-11-22T21:08Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50601525",
+   "title": "HN：Perplexity and Intelligence（451 分/304 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "openai-perplexity-intelligence-limits",
+   "source_pub_time": "2026-11-22T17:06Z"
+  },
+  {
+   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+   "title": "How AI is powered: a breakdown of BYOP and grid power（Better Data Center Project 测算）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "anthropic-2028-fossil-power-estimate",
+   "source_pub_time": "2026-11-16（URL 日期；HN 11-22T08:57Z 首次大规模传播）"
+  },
+  {
+   "url": "https://www.ft.com/content/41bf5c6a-9735-4f1a-a8e3-2bcccad58ba0",
+   "title": "FT：Anthropic 34 亿美元锁定 1.7GW 重型燃气发电机（经报告引用）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "anthropic-2028-fossil-power-estimate",
+   "source_pub_time": "2026-10（报告引用，原发日期未核验）"
+  },
+  {
+   "url": "https://www.anthropic.com/policy/infrastructure",
+   "title": "Anthropic：负责任数据中心开发说明（官方回应性文件）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "anthropic-2028-fossil-power-estimate",
+   "source_pub_time": "2026-10（官方政策页，经报告引用）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50597612",
+   "title": "HN：87% of the Anthropic power will come from gas and 11% from coal in 2028（854 分/865 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "anthropic-2028-fossil-power-estimate",
+   "source_pub_time": "2026-11-22T08:57Z"
+  },
+  {
+   "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+   "title": "Three breaches, endless leaks: Your AI supply chain needs canaries（Dragos 研究）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11-19（HN 首次提交 16:51Z）"
+  },
+  {
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
+   "title": "Data Processing Incidents on Inference Providers（OpenRouter 官方处置公告）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11-21/22（HN 提交 2026-11-22T02:14Z）"
+  },
+  {
+   "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+   "title": "Together：Security event – prompt leakage for requests in June and July of 2026",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11（公告，页面未标注具体日期）"
+  },
+  {
+   "url": "https://phala.com/posts/phala-november-preliminary-incident-report",
+   "title": "Phala：November preliminary incident report",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11（初步事件报告）"
+  },
+  {
+   "url": "https://novita.ai/blog/minimax-requests-privacy-notice/",
+   "title": "Novita：Privacy notice regarding MiniMax requests",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11（隐私公告）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50595554",
+   "title": "HN：Data Processing Incidents on Inference Providers（278 分/95 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "dragos-canary-inference-leak-openrouter",
+   "source_pub_time": "2026-11-22T02:14Z"
+  },
+  {
+   "url": "https://pwn.ai/upload2shell",
+   "title": "Upload2Shell / CVE-2026-125396（Ghostscript Type 1 字体加载器 UAF，-dSAFER 逃逸）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "ghostscript-upload2shell-cve-2026-125396",
+   "source_pub_time": "CVE 编号 2026-11-09；Google 修复 11-10；证据索引更新 2026-11-18"
+  },
+  {
+   "url": "https://wordpress.org/news/2026/08/wordpress-7-0-4-release/",
+   "title": "WordPress 7.0.4 发布（含 CVE-2026-65640 上传路径修复）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "ghostscript-upload2shell-cve-2026-125396",
+   "source_pub_time": "2026-08-12（pwn.ai 披露时间线）"
+  },
+  {
+   "url": "https://ubuntu.com/security/notices/USN-8949-1",
+   "title": "Ubuntu USN-8949-1：Ghostscript 字体加载器漏洞修复（7 个版本）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "ghostscript-upload2shell-cve-2026-125396",
+   "source_pub_time": "2026-10-21（USN 时间线）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50592097",
+   "title": "HN：Upload2Shell (CVE-2026-125396)（151 分/77 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "ghostscript-upload2shell-cve-2026-125396",
+   "source_pub_time": "2026-11-21T18:02Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50587859",
+   "title": "HN：FBI reportedly investigating apparent hack of its criminal database（184 分/97 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "fbi-ncic-breach-usda-cyberattack",
+   "source_pub_time": "2026-11-21T10:33Z"
+  },
+  {
+   "url": "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
+   "title": "C++26 is done (again)! — Trip report: November 2026 ISO C++ standards meeting（Herb Sutter）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "primary",
+   "event": "cpp26-second-completion",
+   "source_pub_time": "2026-11-21"
+  },
+  {
+   "url": "https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update/",
+   "title": "Backblaze customers worried of personal data sale/sharing after policy update（Neowin）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "backblaze-privacy-policy-dec1",
+   "source_pub_time": "2026-11-21T17:14Z（12:14 EST）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50585593",
+   "title": "HN：Backblaze Notice at Collection and Privacy Policy（252 分/93 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "backblaze-privacy-policy-dec1",
+   "source_pub_time": "2026-11-21T03:23Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50600435",
+   "title": "HN：Backblaze customers worried of personal data sale/sharing（141 分/58 评）",
+   "issue": "TECH-156",
+   "status": "published",
+   "published_on": "2026-11-23",
+   "role": "secondary",
+   "event": "backblaze-privacy-policy-dec1",
+   "source_pub_time": "2026-11-22T15:16Z"
+  },
+  {
+   "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-to-lower-costs/",
+   "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "领域不符：汽车制造行业新闻（HN 50596133，1172 分/670 评），非工程/Agent/AI 落地，参照 Deutsche Bank 先例",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50596133",
+   "title": "HN：Toyota, Nissan, and Honda to standardize parts（1172 分/670 评）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "领域不符：汽车制造行业讨论串，随主条目排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
+   "title": "What Happened to Silicon Valley?（O'Reilly Radar）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "观点文：行业评论随笔（HN 351 分/195 评），按'观点文不入选'先例排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50602947",
+   "title": "HN：What Happened to Silicon Valley?（351 分/195 评）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "观点文讨论串，随主条目排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+   "title": "The Mythology of Conscious AI（Noema）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "观点文：意识哲学随笔（HN 165 分/463 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50595537",
+   "title": "HN：The Mythology of Conscious AI（165 分/463 评）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "观点文讨论串，随主条目排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50588916",
+   "title": "HN：Astra 6.2 and Sol 6.2 flop at Simple Bench（181 分/167 评）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "自发布榜单评论，随 simple-bench.com 维持排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://osw-alliance.net/en/",
+   "title": "Open Social Web Alliance（英文页）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "窗口外原发回热：联盟与政策文件 2026-07-09 已于柏林发布（SZ/Cathleen Berger/Anna Lührmann），本轮 HN 50600511（210 分/206 评）为英文页回热，按旧文回热先例（Garage Door Spam）排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50600511",
+   "title": "HN：Open Social Web Alliance（210 分/206 评）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "窗口外原发回热讨论串，随主条目排除",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+   "title": "The Birds of GTA 6: A Field Guide（Audubon）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "娱乐内容：游戏生态随笔（HN 304 分/126 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://github.com/ItsNotRexed/Leonida",
+   "title": "Leonida – PC Recompilation of the Xbox Version of GTA 6",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "游戏移植项目（HN 212 分/167 评），领域不符",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://stulle.app/",
+   "title": "Sandwich Simulator",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "娱乐项目（HN 564 分/198 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://github.com/gulivan/worker755",
+   "title": "Show HN: I built a game where you are an LLM's subagent",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "游戏项目（HN 261 分/59 评），非行业新闻事件",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "TECH-149 Inkling 事件链教程内容（HN 140 分/48 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+   "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "黎曼猜想/Masullo 稿件事件链（TECH-149 已发布）社区进度工具（HN 76 分/28 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/11/22/us/delta-flight-delays-system-outage.html",
+   "title": "All Delta Flights Through Atlanta Delayed as Automated System Falters（NYT）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "单航司瞬时自动化故障（HN 83 分/33 评），热度不足且付费墙，参照 Codeberg 中断先例",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/amazon-plays-long-expensive-data-center-game-neoclouds",
+   "title": "How Amazon Plays the Long, Expensive Data Center Game That Neoclouds Can't（TI）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "付费单源分析文，无法核验（METR 先例）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/apple-got-caught-google-search-ads-slowdown",
+   "title": "How Apple Got Caught Up in Google Search Ads Slowdown（TI）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "付费单源分析文，无法核验",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-bubble-deflating-dell-workday-deck",
+   "title": "AI Bubble Deflating? Dell, Workday on Deck（TI）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "行情前瞻类，领域不符",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+   "title": "Why data centers are at the center of the Big Tech backlash（TechCrunch）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "分析文：作为 anthropic-2028-fossil-power-estimate 事件背景材料，不独立入选",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/opinion/article/2026/11/22/as-science-increasingly-shows-links-to-lifestyle-diseases-europe-weakens-chemical-rules",
+   "title": "Europe weakens chemical rules as science links them to 'lifestyle diseases'（Le Monde）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "领域不符：欧洲化学品监管（HN 148 分/128 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool-not-my-stratum-1-pi",
+   "title": "I joined the NTP Pool, but not with my Stratum 1 Pi（Jeff Geerling）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "个人技术博客（HN 122 分/31 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "title": "Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "OSS 工具项目（HN 176 分/148 评），信息密度不足",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://smallsf.com/",
+   "title": "A miniature San Francisco with live buses, planes and boats",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "趣味项目（HN 100 分/41 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://alperenkeles.com/posts/vocab-for-testing/",
+   "title": "A Better Vocabulary for Testing",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "技术博客（HN 105 分/28 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/",
+   "title": "Testing Terraform with AWS Emulator",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "技术博客（HN 66 分/10 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://pequalnp.com/",
+   "title": "Agent swarm trying to solve P vs. NP",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "趣味实验（HN 63 分/63 评），热度不足",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Nov/21/muru/",
+   "title": "Muru – AI-assisted Rust server for Python apps（Simon Willison）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "工具介绍博客（HN 70 分/11 评），位次不足",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://nyx.net/",
+   "title": "Nyx, the Oldest Internet Service Provider",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "互联网历史内容（HN 74 分/8 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://ricapar.net/ClawDOS/",
+   "title": "ClawDOS – An AI coding agent for DOS",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "趣味项目（HN 174 分/52 评）",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal",
+   "title": "Surprisingly Adorable Insect Portraits",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "摄影内容，领域不符",
+   "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain",
+   "title": "Clojure will affect the way you think about programming（2017）",
+   "issue": "TECH-156",
+   "status": "excluded",
+   "reason": "窗口外旧文回热（HN 207 分/94 评）",
+   "evaluated_on": "2026-11-23"
   }
  ]
 }
