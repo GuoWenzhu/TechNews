@@ -27236,6 +27236,784 @@
    "status": "excluded",
    "reason": "窗口外旧文回热（HN 207 分/94 评）",
    "evaluated_on": "2026-11-23"
+  },
+  {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "title": "NVIDIA 董事会全票恢复黄仁勋总裁/CEO/董事职务（官方新闻稿）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T14:01Z"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "title": "CNBC：Nvidia Reinstates Jensen Huang as CEO",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T14:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo",
+   "title": "TechCrunch：Nvidia reverses course",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T14:21Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return",
+   "title": "TechCrunch：特朗普据报致电董事会力主黄仁勋回归",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T16:39Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo",
+   "title": "TechCrunch：黄仁勋下周出席参议院听证",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T18:12Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist",
+   "title": "TechCrunch：Megaspeed 疑将列入美国贸易黑名单",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T21:25Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidia-reinstates-jensen-huang",
+   "title": "The Information：Nvidia Reinstates Jensen Huang",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T16:09Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/trump-administration-will-add-nvidia-linked-megaspeed-trade-blacklist",
+   "title": "The Information：特朗普政府将 Nvidia 关联 Megaspeed 列入贸易黑名单",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T21:34Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50611576",
+   "title": "HN 讨论：Nvidia Reinstates Jensen Huang as CEO（1943/3034）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T14:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50611588",
+   "title": "HN 讨论：官方新闻稿转载（1700/4）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Nvidia 黄仁勋复职",
+   "source_pub_time": "2026-11-23T14:01Z"
+  },
+  {
+   "url": "https://z.ai/blog/glm-5.4",
+   "title": "z.ai GLM-5.4：首个 Loop Transformer 旗舰（官方技术博客）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "GLM-5.4 发布",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50609685",
+   "title": "HN 讨论：GLM-5.4（1025/334）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "GLM-5.4 发布",
+   "source_pub_time": "2026-11-23T10:06Z"
+  },
+  {
+   "url": "https://claude.com/resources/articles/introducing-claude-ship",
+   "title": "Anthropic 官方公告：Introducing Claude Ship",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Claude Ship 发布",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/claude-ship",
+   "title": "Claude Ship 官方文档（PR Steward/Claude Approvals beta）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Claude Ship 发布",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
+   "title": "TechCrunch：Anthropic launches Claude Ship",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Claude Ship 发布",
+   "source_pub_time": "2026-11-23T22:05Z"
+  },
+  {
+   "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+   "title": "vp-vnp：VP≠VNP over every field（Claude 发现，论文+Lean 形式化均 AI 撰写）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Anthropic formal-math VP≠VNP",
+   "source_pub_time": "2026-11-23T21:43Z"
+  },
+  {
+   "url": "https://github.com/anthropics/formal-math",
+   "title": "anthropics/formal-math 仓库（含 zeta23/3sum-apsp/eth 项目）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Anthropic formal-math VP≠VNP",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropics-math-breakthrough-matters-palo-alto-networks-bought-applied-compute",
+   "title": "The Information：Why Anthropic's Math Breakthrough Matters",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Anthropic formal-math VP≠VNP",
+   "source_pub_time": "2026-11-23T15:01Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50620102",
+   "title": "HN 讨论：VP ≠ VNP over Every Field（161/114）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Anthropic formal-math VP≠VNP",
+   "source_pub_time": "2026-11-23T22:09Z"
+  },
+  {
+   "url": "https://openai.com/index/introducing-shirudo",
+   "title": "OpenAI+Cisco 官方公告：开源 Shirudo eBPF 运行时",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Shirudo 开源",
+   "source_pub_time": "2026-11-23T21:20Z"
+  },
+  {
+   "url": "https://isovalent.com/blog/post/cisco-openai-shirudo",
+   "title": "Isovalent/Cisco 技术博客：Shirudo 受控测试细节",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Shirudo 开源",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://github.com/shirudo-dev/shirudo",
+   "title": "shirudo-dev/shirudo 代码仓库（BSD-2）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Shirudo 开源",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+   "title": "DeepMind 官方博客：智能体团队+Lean 形式验证改进量子算法",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "DeepMind 量子算法智能体团队",
+   "source_pub_time": "2026-11-23T16:59Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.09822",
+   "title": "arXiv:2611.09822 论文",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "DeepMind 量子算法智能体团队",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://github.com/google-deepmind/formal-quantum-computation",
+   "title": "google-deepmind/formal-quantum-computation Lean 库",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "DeepMind 量子算法智能体团队",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://ladybird.org/posts/alpha",
+   "title": "Ladybird 官方公告：浏览器进入 alpha",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Ladybird alpha",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50614249",
+   "title": "HN 讨论：Ladybird is now in alpha（1308/313）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Ladybird alpha",
+   "source_pub_time": "2026-11-23T16:13Z"
+  },
+  {
+   "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform",
+   "title": "CrowdStrike 官方新闻稿：收购 Zscaler（合并 ARR 超 $10B）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "CrowdStrike 收购 Zscaler",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
+   "title": "CNBC：$43.9B all-stock 交易细节",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "CrowdStrike 收购 Zscaler",
+   "source_pub_time": "2026-11-23T14:38Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion",
+   "title": "TechCrunch：CrowdStrike to acquire Zscaler",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "CrowdStrike 收购 Zscaler",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/crowdstrike-agrees-buy-zscaler-44-billion-all-stock-deal",
+   "title": "The Information 简报：CrowdStrike/Zscaler 交易",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "CrowdStrike 收购 Zscaler",
+   "source_pub_time": "2026-11-23T14:18Z"
+  },
+  {
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+   "title": "Amazon 官方博客：收购 Decart 优化技术（DOS）与团队",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Amazon 收购 Decart",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-11-23/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decart-s-tech",
+   "title": "Bloomberg：$7.5B 交易金额首报",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Amazon 收购 Decart",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips",
+   "title": "TechCrunch：Amazon snaps up Decart's DOS",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Amazon 收购 Decart",
+   "source_pub_time": "2026-11-23T17:14Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/amazon-acquires-chip-software-business-ai-startup-decart",
+   "title": "The Information 简报：Amazon/Decart 交易",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Amazon 收购 Decart",
+   "source_pub_time": "2026-11-23T21:08Z"
+  },
+  {
+   "url": "https://sierra.ai/blog/series-f-30b",
+   "title": "Sierra 官方博客：$1.75B 融资 / $30B 估值（Building the digital front door）",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "primary",
+   "event": "Sierra $30B 融资",
+   "source_pub_time": "2026-11-23T13:45Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off",
+   "title": "TechCrunch：Sierra 估值半年翻倍至 $30B",
+   "issue": "TECH-159",
+   "status": "published",
+   "published_on": "2026-11-24",
+   "role": "secondary",
+   "event": "Sierra $30B 融资",
+   "source_pub_time": "2026-11-23T14:43Z"
+  },
+  {
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+   "title": "OpenAI：法律行业营销页",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "厂商营销页非新闻事件",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+   "title": "OpenAI：Richpanel 客户案例",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "客户案例营销页",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
+   "title": "Stripe：SaaS Platform Summit 回顾",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "厂商活动营销回顾",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare",
+   "title": "Cloudflare：Probing DNS at Cloudflare",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "工程深潜文非行业事件，热度不足",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+   "title": "Vercel：Introducing Audited ZDR on AI Gateway",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "Dragos/OpenRouter 事件（11-23 已发布）产品跟进",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
+   "title": "Vercel changelog：canary ZDR audits",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "同上事件链产品跟进 + changelog",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/ai-gateway-now-supports-extraction-models",
+   "title": "Vercel changelog：extraction models",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+   "title": "Vercel changelog：Drives CLI/SDK",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
+   "title": "Vercel changelog：feature flags",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
+   "title": "Vercel changelog：provider 总部国别筛选",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
+   "title": "TechCrunch：Supertake $20M 融资",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "早期融资规模小、领域不符",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
+   "title": "TechCrunch：Google Search AI Mode 接入 Drive/Wallet",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品功能更新，位次不足",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq",
+   "title": "TechCrunch：Nvidia 员工迎接黄仁勋",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 花絮并入主事件",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet",
+   "title": "TechCrunch：Jensen Huang isn't out of the woods yet",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链分析文",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing",
+   "title": "TechCrunch：特朗普公开背书黄仁勋回归",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链（并入复职事件背景）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo",
+   "title": "TechCrunch：Anthropic IPO 投资人特稿",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "已发布事件链（Anthropic IPO）后续特稿",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-probably-not-conscious-soon-says-philosopher-rob-long",
+   "title": "The Information：哲学家 Rob Long 谈 AI 意识",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "观点访谈，付费单源",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-owes-job-trump",
+   "title": "The Information：Jensen Owes His Job to Trump",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/trump-put-jensen-huang-back-charge-nvidia",
+   "title": "The Information：How Trump Put Jensen Huang Back in Charge",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/everything-led-nvidia-ceo-jensen-huangs-return",
+   "title": "The Information：Everything That Led to Huang's Return",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链复盘",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-reinstates-jensen-huang-ceo",
+   "title": "The Information 简报：Nvidia Reinstates（14:18Z）",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件1 事件链简报",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/tech-stocks-rally-across-board",
+   "title": "The Information 简报：Tech Stocks Rally",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "大盘行情，领域不符",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ais-power-crunch-reviving-long-stalled-energy-source",
+   "title": "The Information：AI 电力危机复兴长停滞能源",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "付费单源行业分析（METR 先例）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/amds-valuation-getting-ahead-fundamentals",
+   "title": "The Information：AMD 估值跑在基本面之前",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "付费单源行情分析",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/amazon-nearing-7-5-billion-purchase-of-decart",
+   "title": "The Information 简报：Amazon Nearing $7.5B Decart",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "事件9 事件链过程简报（成交版已另录）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/wonder-reportedly-looks-to-sell-grubhub",
+   "title": "The Information 简报：Wonder 拟售 Grubhub",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "交易传闻规模小、领域不符",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs",
+   "title": "HN 1381：丰田/日产/本田零部件标准化",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "汽车行业领域不符（昨日同文已排除）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://spelunkr.tv",
+   "title": "HN 924：Internet Archive 旧视频免费电视网",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人项目/非行业事件",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://arm.jonpalmisc.com",
+   "title": "HN 785：ARM 指令参考站应 ARM 要求 12-4 关停",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人资源站关停，非行业事件（无后续影响证据）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://github.com/AFK-surf/xnulinux",
+   "title": "HN 597：XNU Linux OS X GUI on Linux",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+   "title": "HN 466：FSNotes 被 Apple 从 EU 商店下架",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个体开发者事件，位次不足",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://blog.kagi.com/kagi-mail-public-beta",
+   "title": "HN 323：Kagi Mail 公测",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "单一产品 beta，单平台讨论，位次不足",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post",
+   "title": "HN 312：博客写作方法论",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人博客文",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50598441",
+   "title": "HN 304：Masullo on the Riemann Hypothesis",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "已发布（TECH-149/153 事件链）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+   "title": "HN 269：GL.iNet 安全公告",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "单一厂商设备安全公告，位次不足",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://github.com/os6/nospeaker",
+   "title": "HN 265：Nospeaker 触觉马达发声",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://alvinbunk.wordpress.com/2026/11/01/nespresso-project-olympus",
+   "title": "HN 261：Nespresso 胶囊克重项目",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot",
+   "title": "HN 256：Yes, 17M lines of Lean is a lot",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "已发布黎曼 Lean 事件链评论（TECH-149/153）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1y3jzqe/cyberleek_posted_the_gta_6_xbox_build_executab",
+   "title": "HN 253：GTA6 Xbox 构建泄露",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://blogs.gentoo.org/mgorny/2026/10/27/the-next-circle-of-security-hell",
+   "title": "HN 233：The next circle of security hell",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人博客文",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspende",
+   "title": "HN 209：DeFlock Facebook 群组被封",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://github.com/mikuta0407/win4wine",
+   "title": "HN 208：Win4wine Windows Shell 桌面",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer",
+   "title": "HN 185：黎曼 Lean 证明 Treemap",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "已发布黎曼事件链可视化（TECH-149/153）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
+   "title": "HN 173：1939 年 Useless Knowledge",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/opinion/article/2026/11/22/as-science-increasingly-shows-the-role-of-chemical-substance",
+   "title": "HN 173：欧洲化学品法规弱化",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非科技行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool",
+   "title": "HN 170：加入 NTP Pool",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人博客文",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom",
+   "title": "HN 167：BSD 逃离 AT&T 授权漫画史",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://jola.dev/posts/you-cant-afford-ssh-keys-disk",
+   "title": "HN 146：SSH 密钥勿落盘",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "个人博客文",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+   "title": "HN 134：AI is becoming a disaster for the climate",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "观点文（昨日 Anthropic 电力测算已发布）",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news",
+   "title": "HN 124：加拿大联邦新闻资助",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "非科技行业",
+   "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust",
+   "title": "HN 121：The New Docker: Built to Run on Trust",
+   "issue": "TECH-159",
+   "status": "excluded",
+   "reason": "产品发布，位次不足（未及入选门槛）",
+   "evaluated_on": "2026-11-24"
   }
  ]
 }
