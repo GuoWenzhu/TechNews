@@ -28014,6 +28014,758 @@
    "status": "excluded",
    "reason": "产品发布，位次不足（未及入选门槛）",
    "evaluated_on": "2026-11-24"
+  },
+  {
+   "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
+   "title": "Reuters 独家：微软宣布 Code Red 整改（内部备忘录）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Microsoft Code Red 整改与 11·12 大宕机最终报告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://www.seattletimes.com/business/microsoft/microsoft-explains-tech-failures-that-triggered-global-outage/",
+   "title": "Seattle Times：微软最终事故报告（7 月缺陷、部分邮件永久丢失）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Microsoft Code Red 整改与 11·12 大宕机最终报告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
+   "title": "Ars Technica：Code Red 与工程 fog of war",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Microsoft Code Red 整改与 11·12 大宕机最终报告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://siliconangle.com/2026/11/24/microsoft-declares-internal-code-red-after-nearly-24-hour-microsoft-365-outage/",
+   "title": "SiliconANGLE：Code Red 五条工作流与 1 小时目标",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Microsoft Code Red 整改与 11·12 大宕机最终报告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50631157",
+   "title": "HN 209/187：Microsoft declares Code Red",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Microsoft Code Red 整改与 11·12 大宕机最终报告",
+   "source_pub_time": "2026-11-24T17:07Z"
+  },
+  {
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "title": "OpenAI 官方：GPT-6 蛋白质设计（5 靶点结合证据）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "OpenAI GPT-6 内在蛋白质设计能力",
+   "source_pub_time": "2026-11-24T13:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50634658",
+   "title": "HN 122/25：GPT-6 protein design",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "OpenAI GPT-6 内在蛋白质设计能力",
+   "source_pub_time": "2026-11-24T21:02Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "title": "TechCrunch：Anthropic 破发，AI 创业公司警示信号",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Anthropic 跌破发行价",
+   "source_pub_time": "2026-11-24T18:30Z"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+   "title": "Bloomberg：Anthropic 跌破 $83 发行价",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Anthropic 跌破发行价",
+   "source_pub_time": "2026-11-24T13:23Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-falls-ipo-price-amid-broader-tech-slump",
+   "title": "The Information 简报：Anthropic 破发与科技股低迷",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Anthropic 跌破发行价",
+   "source_pub_time": "2026-11-24T15:30Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50627836",
+   "title": "HN 315/619：Anthropic breaks below $83 IPO price",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Anthropic 跌破发行价",
+   "source_pub_time": "2026-11-24T13:23Z"
+  },
+  {
+   "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+   "title": "Variety：Tidal Bans AI-Generated Music（12-9 起移除）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Tidal 全面封禁 AI 生成音乐",
+   "source_pub_time": "2026-11-24T15:06Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+   "title": "TechCrunch：Tidal 将移除数百万 AI 曲目",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Tidal 全面封禁 AI 生成音乐",
+   "source_pub_time": "2026-11-24T16:46Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50630309",
+   "title": "HN 314/299：Tidal bans AI-generated music",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Tidal 全面封禁 AI 生成音乐",
+   "source_pub_time": "2026-11-24T16:12Z"
+  },
+  {
+   "url": "https://openclaw.ai/blog/shellbench/",
+   "title": "OpenClaw 官方：Introducing ShellBench（一手）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "ShellBench 日常智能体基准",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+   "title": "TechCrunch：顶级智能体日常任务挣扎（ShellBench）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "ShellBench 日常智能体基准",
+   "source_pub_time": "2026-11-24T21:33Z"
+  },
+  {
+   "url": "https://www.kaggle.com/benchmarks/openclaw-foundation/shellbench",
+   "title": "Kaggle：ShellBench Leaderboard",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "ShellBench 日常智能体基准",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+   "title": "Stalwart 官方：1.2.0 支持 MAPI/EWS/ActiveSync/Autodiscover",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Stalwart 1.2 成为 Exchange 平替",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50620349",
+   "title": "HN 684/343：Stalwart drop-in Exchange replacement",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Stalwart 1.2 成为 Exchange 平替",
+   "source_pub_time": "2026-11-23T22:32Z"
+  },
+  {
+   "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
+   "title": "Quad9 官方：11-24 09:00 CET 起停用法国服务",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "Quad9 退出法国",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50625384",
+   "title": "HN 336/169：Quad9 pulled their DNS service from France",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "Quad9 退出法国",
+   "source_pub_time": "2026-11-24T08:33Z"
+  },
+  {
+   "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+   "title": "GreyNoise 官方：GT13 入侵活动（22 组织、99 IP、24 台管理服务器）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "GreyNoise 披露 Check Point 管理服务器入侵活动 GT13",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50630594",
+   "title": "HN 251/115：Check Point security management intrusion campaign",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "GreyNoise 披露 Check Point 管理服务器入侵活动 GT13",
+   "source_pub_time": "2026-11-24T16:32Z"
+  },
+  {
+   "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "title": "NCSC 官方博客：Familiar weaknesses, exploited faster",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "UK NCSC 智能体攻击框架警告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+   "title": "TechCrunch：UK warns AI-driven cyberattacks",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "UK NCSC 智能体攻击框架警告",
+   "source_pub_time": "2026-11-24T18:02Z"
+  },
+  {
+   "url": "https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks/",
+   "title": "CyberScoop：UK cyber agency tracking rise in AI-assisted hacks",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "UK NCSC 智能体攻击框架警告",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://prismml.com/news/bonsai-2-5-27b",
+   "title": "PrismML 官方：Ternary Bonsai 2.5 27B（5.9GB，SWE-bench 75.6）",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "primary",
+   "event": "PrismML Ternary Bonsai 2.5 27B",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50633922",
+   "title": "HN 279/92：Ternary Bonsai 2.5 27B",
+   "issue": "TECH-162",
+   "status": "published",
+   "published_on": "2026-11-25",
+   "role": "secondary",
+   "event": "PrismML Ternary Bonsai 2.5 27B",
+   "source_pub_time": "2026-11-24T20:08Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+   "title": "TC：黄仁勋 all-hands 感谢白宫/自述接受治疗",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 事件1（复职）事件链后续，并入已发布事件",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+   "title": "TC：黄仁勋谈接班计划",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 事件1（复职）事件链后续",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-hosts-first-all-hands-jensen-huangs-return",
+   "title": "TI 简报：复职后首次 all-hands",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 事件链后续，付费墙",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-huangs-job-may-difficult-now",
+   "title": "TI 分析：黄仁勋的岗位更难了",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 事件链后续，付费单源分析",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
+   "title": "FP 观点：复职是美国史上最大国安丑闻",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 事件链后续 + 观点文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
+   "title": "Kadoa：华盛顿谁持有并交易 Nvidia 股票",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "事件链衍生数据页/单源分析",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
+   "title": "Polymarket 复职内幕交易调查（个人站）",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人站单源分析，无可核验一手",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
+   "title": "HN 272/357：Yes, 17M lines of Lean is a lot",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "Lean 形式化证明事件链（TECH-156 已发布）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
+   "title": "HN 196/77：黎曼猜想 Lean 证明 Treemap",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-156 已发布事件链（台账既有排除，原位复评）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://github.com/zed-industries/gpui",
+   "title": "HN 378/137：GPUI 独立仓库",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "开发工具仓库迁移，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://grafana.com/grafana/download",
+   "title": "HN 117/19：Grafana 多版本 CVE 修复",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "例行安全更新，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77",
+   "title": "AP：CIA 非密系统遭入侵",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "位次不足（82/26 未及门槛）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+   "title": "HN 216/123：AMD EPYC Zen 6 vs Zen 1 12.1 倍",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "硬件评测文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+   "title": "Cloudflare 官方：Probing DNS at Cloudflare（11-23）",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "T1 在窗口内，工程方法文，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://scale.com/blog/red-teaming-cyber-misuse",
+   "title": "Scale AI 官方：How to Red Team an AI Model for Cyber Misuse（11-25T02:01Z）",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "T1 在窗口内，方法/营销向，位次不足（安全条目已满）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+   "title": "TC：Meta Muse 进入 Instagram DM",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "Muse 事件链后续（TECH-144 已发布 Muse 代打电话）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+   "title": "TC：Walmart × Meta Muse 黑五合作",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "Muse 事件链后续（TECH-144 已发布事件）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "title": "OpenAI：Astra 搜寻系外行星",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "科学应用案例，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "title": "OpenAI 客户案例：iFood 1.5 万仓库编码智能体",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "客户案例，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-preps-athena-data-tool-make-agents-accurate",
+   "title": "TI 独家：OpenAI 筹备 Athena 数据工具",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "付费单源独家传闻（METR 先例），无法交叉核验",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openais-roadmap-making-cyber-bigger-coding-remains-blurry",
+   "title": "TI 分析：OpenAI 网络 > 编码的路线图仍模糊",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "付费单源分析（先例排除）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/big-companies-sucking-fundraising-oxygen-room",
+   "title": "TI 分析：大公司抽走融资氧气",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "付费单源分析（先例排除）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/grubhub-track-lose-100-million-2026",
+   "title": "TI：Grubhub 2026 年料亏 1 亿美元",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "付费单源，非核心科技行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/dell-raises-annual-forecast-ai-data-center-boom-continues",
+   "title": "TI 简报：Dell 上调全年指引",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "财报简讯，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/a",
+   "title": "MSN 转载：Anthropic 破发原因",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "事件重复，并入事件3",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-phys/",
+   "title": "HN 196/104：Tegmark 称 Anthropic 员工公开谈接管世界",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "争议指控观点文，单源且当事方未回应",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
+   "title": "HN 229/105：印度反对党冲击 Meta 办公室",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "窗口外首发（11-20/21 原发 CNBC/Verge/Al Jazeera），旧事件回热",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicl",
+   "title": "HN 760/399：纽约州禁止汽车订阅/售后附加费",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非科技行业（消费者法规）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+   "title": "HN 949/360：2035 came early（trynix.dev）",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人演示项目（浏览器跑 Nix 包）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+   "title": "HN 875/368：LLM agents 为母公司而非你工作",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "观点文（11-01 旧文回热）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://twitter.com/ylecun/status/2124550037912920090",
+   "title": "HN 1981/1166：LeCun 批 Dario 危言耸听言论",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "社交媒体言论，属 Nvidia/Anthropic 叙事外围，无独立事件事实",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://arm.jonpalmisc.com/",
+   "title": "HN 1157/286：ARM 参考站 12-4 关停",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 已排除，同事件原位复评",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.github.com/glushchenko/fsnotes/discussions/2056",
+   "title": "HN 614/164：FSNotes 遭 EU 下架",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "TECH-159 已排除，同事件原位复评",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
+   "title": "HN 144/17：Freeing the iPod Nano 5G",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/",
+   "title": "HN 167/53：让笨电视刚刚好智能",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://salvageyarddrone.wordpress.com/",
+   "title": "HN 169/68：废品场无人机地图",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.frankchiarulli.com/blog/splitting-usb-c/",
+   "title": "HN 125/82：一根 USB-C 分 USB3+USB2",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人技术文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://blogs.gentoo.org/mgorny/2026/10/27/the-next-circle-of-security-hell/",
+   "title": "HN 261/163：下一层安全地狱",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "技术博客观点",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+   "title": "HN 215/40：Brendan Gregg 朝圣记",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人随笔",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://charlie.fish/posts/2026/11/what-cloudflare-doesnt-tell-you/",
+   "title": "HN 142/96：Cloudflare 隐藏底层基础设施短板",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.justafewbugs.xyz/",
+   "title": "HN 137/46：Just a Few Bugs",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.bored.com/",
+   "title": "HN 328/66：Bored.com",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+   "title": "HN 190/36：NariQ BF16 级 Qwen3.8-27B 10GB",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "小众量化发布，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://github.com/sous-labs/songe",
+   "title": "HN 163/49：SonG 本地模型训练引擎",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人/小项目，位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.helsinki.fi/en/researchgroups/godel-enigma/research/project-description",
+   "title": "FP 61/22：哥德尔谜题项目",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业学术页",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance",
+   "title": "FP 95/35：心梗中风风险提前数十年可测",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非科技行业（医学研究）",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://andlukyane.com/blog/cayley-graphs-and-torchtpu",
+   "title": "FP 57/1：CUDA/Jax 到 TorchTPU",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人技术文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
+   "title": "FP 17/18：Fable 5.2 捷径行为",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://masondata.ai/",
+   "title": "FP 80/15：Mason Postgres 列存只读副本",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "Show HN 位次不足",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://meshcoveragecalculator.lalala.ing/",
+   "title": "FP 67/8：城市 mesh 无线电节点计算器",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-into-a-Suitcase",
+   "title": "FP 103/72：意大利折叠自行车",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://slate.com/life/2026/11/cento-san-marzano-tomato-sauce-recipes-lawsuit.html",
+   "title": "FP 93/138：番茄酱欺诈诉讼",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://mechanical-pencil.com/products/spray-bottle",
+   "title": "FP 327/93：The Spray Bottle",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://martincmartin.github.io/slidev-stem/watches/article/1/",
+   "title": "FP 207/53：机械表如何计时",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非行业科普",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+   "title": "FP 120/106：工程师要解的新问题",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://wgna.com/car-bill-extra-fees/",
+   "title": "HN 145/57：纽约汽车附加费法案（转载）",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "非科技行业，事件重复",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://github.com/ItsNotRexed/Leonida/issues",
+   "title": "HN 332/594：GTA6 Recomp 遭 GitHub 封禁",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "游戏",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+   "title": "HN 252/299：GTA6 跑在 Windows 上",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "游戏",
+   "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://www.timesnownews.com/india/only-5-days-left-youth-cong-storms-meta-office-again-this-time-in-gurugram-article-156555410",
+   "title": "Times Now：IYC 再闯 Gurugram Meta 办公室",
+   "issue": "TECH-162",
+   "status": "excluded",
+   "reason": "窗口外首发事件的升级跟进（平台治理）",
+   "evaluated_on": "2026-11-25"
   }
  ]
 }
