@@ -28766,6 +28766,1146 @@
    "status": "excluded",
    "reason": "窗口外首发事件的升级跟进（平台治理）",
    "evaluated_on": "2026-11-25"
+  },
+  {
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "title": "1Password 官方：后端安全事件更新（客户库未受影响）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "1Password 披露员工 GitHub 企业账号引发的后端入侵：部分客户姓名/邮箱被复制，密码库与加密密钥未失守",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
+   "title": "TechCrunch：1Password 称黑客入侵内部系统但客户密码安全",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "1Password 披露员工 GitHub 企业账号引发的后端入侵：部分客户姓名/邮箱被复制，密码库与加密密钥未失守",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+   "title": "BleepingComputer：员工 GitHub 账号被入侵后 1Password 客户数据被盗",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "1Password 披露员工 GitHub 企业账号引发的后端入侵：部分客户姓名/邮箱被复制，密码库与加密密钥未失守",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://9to5mac.com/2026/11/25/1password-confirms-security-incident-heres-what-you-need-to-know/",
+   "title": "9to5Mac：1Password 确认安全事件",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "1Password 披露员工 GitHub 企业账号引发的后端入侵：部分客户姓名/邮箱被复制，密码库与加密密钥未失守",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50644817",
+   "title": "HN 1046/450：1Password Security Incident",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "1Password 披露员工 GitHub 企业账号引发的后端入侵：部分客户姓名/邮箱被复制，密码库与加密密钥未失守",
+   "source_pub_time": "2026-11-25T17:18Z"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+   "title": "OpenAI 预印本：The matrix multiplication exponent is nine fourths（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "OpenAI 预印本证明矩阵乘法指数下界 9/4，与 10 月上界合拢，ω=9/4 在任意域上精确成立",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf",
+   "title": "OpenAI 10-02 预印本：ω≤9/4 上界（背景）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "OpenAI 预印本证明矩阵乘法指数下界 9/4，与 10 月上界合拢，ω=9/4 在任意域上精确成立",
+   "source_pub_time": "2026-10-02"
+  },
+  {
+   "url": "https://arxiv.org/abs/2610.28627",
+   "title": "arXiv 2610.28627：Rafael Pass 构造性证明 ω≤9/4（独立阐述）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "OpenAI 预印本证明矩阵乘法指数下界 9/4，与 10 月上界合拢，ω=9/4 在任意域上精确成立",
+   "source_pub_time": "2026-10-20"
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.09716",
+   "title": "arXiv 2611.09716：Tensor value 与 9/4 界（独立阐述）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "OpenAI 预印本证明矩阵乘法指数下界 9/4，与 10 月上界合拢，ω=9/4 在任意域上精确成立",
+   "source_pub_time": "2026-11-06"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637220",
+   "title": "HN 1019/568：The matrix multiplication exponent is nine fourths",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "OpenAI 预印本证明矩阵乘法指数下界 9/4，与 10 月上界合拢，ω=9/4 在任意域上精确成立",
+   "source_pub_time": "2026-11-25T01:19Z"
+  },
+  {
+   "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+   "title": "google-research/cogentic_research_papers：六篇 Cogentic 论文（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25T10:11Z"
+  },
+  {
+   "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
+   "title": "Cogentic 论文：Unconditional Integer Factorization in Time L_N[1/3, O(1)]（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25T10:11Z"
+  },
+  {
+   "url": "https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a",
+   "title": "google-research 提交记录：Add six Cogentic research papers",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25T10:11Z"
+  },
+  {
+   "url": "https://officechai.com/ai/googles-cogentic-ai-releases-six-math-papers-in-one-day-including-a-proven-fast-algorithm-for-factoring-numbers/",
+   "title": "OfficeChai：Google Cogentic 一日发布六篇数学论文",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50642086",
+   "title": "HN 432/321：Google releases Cogentic papers on integer factorization, discrete logs and more",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25T13:33Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50643065",
+   "title": "HN 457/332：Rumors swirling that labs might have cracked Factoring in P（传言与论文声明不符）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Google 推入 Cogentic 六篇数学论文：整数分解无条件 L_N[1/3,O(1)] 算法、固定特征离散对数亚准多项式算法（'分解∈P'传言与论文声明不符）",
+   "source_pub_time": "2026-11-25T15:08Z"
+  },
+  {
+   "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-challenges-plan-to-auction-off-characterai-users-private-chats-to-the-highest-bidder",
+   "title": "伊利诺伊州总检察长新闻稿：挑战 Character.AI 用户私聊拍卖（42 州联合，一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+   "title": "加州总检察长新闻稿：反对 Character.AI 资产出售（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://coag.gov/press-releases/weiser-challenges-auction-of-millions-of-private-character-ai-conversations/",
+   "title": "科罗拉多州总检察长新闻稿：挑战拍卖（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
+   "title": "康涅狄格州总检察长新闻稿：挑战拍卖（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "title": "TechCrunch：州总检察长阻击 Character.AI 出售用户私聊计划",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-25T17:35Z"
+  },
+  {
+   "url": "https://news.bloomberglaw.com/bankruptcy-law/character-ai-consumer-platform-bidder-cleared-after-backer-named",
+   "title": "Bloomberg Law：Character.AI 消费者平台竞购方获法院放行",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-25T20:02Z"
+  },
+  {
+   "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/",
+   "title": "Character.AI 官方：Chapter 11 进展与交易通知（一手背景）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "42 州总检察长法律挑战 Character.AI 破产拍卖 21M 用户私聊数据（12-1 拍卖，底价竞购方 11-25 获法院放行）",
+   "source_pub_time": "2026-11-05"
+  },
+  {
+   "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832",
+   "title": "S&P Global Ratings：NVIDIA 'AA' 评级列入 CreditWatch Negative（一手声明）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+   "title": "TechCrunch：S&P 因治理与关键人风险考虑下调 Nvidia 评级",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25T22:44Z"
+  },
+  {
+   "url": "https://www.barrons.com/articles/nvidia-credit-rating-sp-downgrade-d6c982ff",
+   "title": "Barron's：Nvidia 面临可能的信用降级",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/sp-puts-nvidia-on-creditwatch-over-governance-concerns-5051348",
+   "title": "Investing.com：S&P 将 Nvidia 列入 CreditWatch（转述）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.citizen.org/news/prediction-market-bets-on-huangs-reinstatement-at-nvidia-must-be-investigated/",
+   "title": "Public Citizen：复职预测市场投注应受调查（治理风波背景）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/s-p-discovers-nvidias-governance-lapses",
+   "title": "The Information：S&P 发现 Nvidia 治理缺陷（付费墙）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25T22:31Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks",
+   "title": "The Information 简报：S&P 将 Nvidia 列入 CreditWatch Negative（付费墙）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "S&P 以治理与关键人风险将 Nvidia AA 评级列入 CreditWatch Negative",
+   "source_pub_time": "2026-11-25T19:27Z"
+  },
+  {
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "title": "纽约州州长办公室：签署 AI 聊天玩具五年禁令（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "纽约州签署 AI 聊天玩具五年禁售法（全美第二州，明年 2 月生效）",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962",
+   "title": "NBC News：纽约州长签署 AI 玩具禁令（全美第二州）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "纽约州签署 AI 聊天玩具五年禁售法（全美第二州，明年 2 月生效）",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
+   "title": "The Guardian：纽约州禁 AI 玩具",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "纽约州签署 AI 聊天玩具五年禁售法（全美第二州，明年 2 月生效）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1042261/new-york-bans-ai-chatbot-toys-for-kids",
+   "title": "The Verge：纽约州禁止儿童 AI 聊天玩具",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "纽约州签署 AI 聊天玩具五年禁售法（全美第二州，明年 2 月生效）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+   "title": "TechCrunch：圣诞节想给孩子买 AI 玩具？纽约不行",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "纽约州签署 AI 聊天玩具五年禁售法（全美第二州，明年 2 月生效）",
+   "source_pub_time": "2026-11-25T18:11Z"
+  },
+  {
+   "url": "https://github.com/lsernau/grh-lean",
+   "title": "lsernau/grh-lean：GRH Lean 验证精简版仓库（约 76k 行+可读版，一手产物）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "Anthropic 侧发布 GRH Lean 验证精简版：17M 行→约 76k 行（可读版约 30 万行）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648050",
+   "title": "HN 199/88：Much shorter version of GRH Lean verification from Anthropic",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Anthropic 侧发布 GRH Lean 验证精简版：17M 行→约 76k 行（可读版约 30 万行）",
+   "source_pub_time": "2026-11-25T21:48Z"
+  },
+  {
+   "url": "https://github.com/leanprover-community/riemann-hypothesis",
+   "title": "leanprover-community/riemann-hypothesis：社区清理维护仓库",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Anthropic 侧发布 GRH Lean 验证精简版：17M 行→约 76k 行（可读版约 30 万行）",
+   "source_pub_time": "2026-11-20"
+  },
+  {
+   "url": "https://github.com/keithadler/rh-trim",
+   "title": "rh-trim：社区压缩项目（66 轮仅压 8%，对照背景）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Anthropic 侧发布 GRH Lean 验证精简版：17M 行→约 76k 行（可读版约 30 万行）",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://blog.cloudflare.com/search-for-agents/",
+   "title": "Cloudflare 官方博客：Introducing Search for Agents（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "Cloudflare 推出 Search for Agents：一键暴露 /.well-known/search 检索端点，Markdown 返回",
+   "source_pub_time": "2026-11-25T14:00Z"
+  },
+  {
+   "url": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/",
+   "title": "Cloudflare changelog：Search for Agents",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Cloudflare 推出 Search for Agents：一键暴露 /.well-known/search 检索端点，Markdown 返回",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+   "title": "Cloudflare AI Search 文档：Search for Agents",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Cloudflare 推出 Search for Agents：一键暴露 /.well-known/search 检索端点，Markdown 返回",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://thenextweb.com/news/cloudflare-search-for-agents-ai-website-search",
+   "title": "The Next Web：Cloudflare 要智能体搜索网站而不是爬网站",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "Cloudflare 推出 Search for Agents：一键暴露 /.well-known/search 检索端点，Markdown 返回",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "title": "The Verge：NYT 警告摄影师勿升级 Photoshop 2027（邮件一手转述）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "NYT 要求自由摄影师停用 Photoshop 2027：AI 功能以难以察觉的方式改动照片",
+   "source_pub_time": "2026-11-25T00:09Z"
+  },
+  {
+   "url": "https://petapixel.com/2026/11/24/new-york-times-prohibits-photographers-from-using-photoshop-2027/",
+   "title": "PetaPixel：NYT 禁摄影师使用 Photoshop 2027",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "NYT 要求自由摄影师停用 Photoshop 2027：AI 功能以难以察觉的方式改动照片",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://www.avclub.com/new-york-times-requests-freelancers-not-update-adobe-photoshop",
+   "title": "AV Club：NYT 要求自由摄影师勿升级 Photoshop",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "NYT 要求自由摄影师停用 Photoshop 2027：AI 功能以难以察觉的方式改动照片",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50647673",
+   "title": "HN 135/67：The New York Times tells photographers not to use the latest Photoshop",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "secondary",
+   "event": "NYT 要求自由摄影师停用 Photoshop 2027：AI 功能以难以察觉的方式改动照片",
+   "source_pub_time": "2026-11-25T21:18Z"
+  },
+  {
+   "url": "https://deepmind.google/blog/from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity/",
+   "title": "Google DeepMind 官方博客：Mass Spec Skills for Google Antigravity（一手）",
+   "issue": "TECH-165",
+   "status": "published",
+   "published_on": "2026-11-26",
+   "role": "primary",
+   "event": "DeepMind 发布 Mass Spec Skills：Antigravity 智能体解析串联质谱，轻量模型达前沿检索精度",
+   "source_pub_time": "2026-11-24T13:07Z"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "OpenAI 客户案例：How Intentful uses dots",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "客户案例营销文排除（先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-24T00:00Z"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "title": "OpenAI 客户案例：Clay helps sales teams win",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "客户案例营销文排除（先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-24T00:00Z"
+  },
+  {
+   "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+   "title": "GitHub Blog：Art of play in the age of AI",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "企业文化文排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T16:00Z"
+  },
+  {
+   "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+   "title": "GitHub Blog：How to choose the next safe step in application modernization",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "方法论文位次不足排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T15:00Z"
+  },
+  {
+   "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+   "title": "GitHub Blog：These are the gifts developers will actually want",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "礼品指南排除（先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-24T16:00Z"
+  },
+  {
+   "url": "https://sierra.ai/blog/ai-agents-healthcare-hlth-2026",
+   "title": "Sierra：AI agents in healthcare - four lessons from HLTH 2026",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "行业会议营销回顾位次不足排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T14:08Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+   "title": "TechCrunch：Jensen Huang 违反行为准则，员工难以忘记",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Nvidia 事件链叙事跟进（TECH-159 已发布）排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T19:54Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+   "title": "TechCrunch：Dario Amodei 称交出人类控制权指控荒谬",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "叙事评论排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T19:44Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "title": "TechCrunch：OpenAI 合并 Chat 与 Work，重度用户或更早触顶",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "TECH-90 已发布事件（Chat/Work 合并与 12 月共享 token 池）转述跟进排除（TECH-93 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T20:03Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+   "title": "TechCrunch：AI 数据中心越建越难，neocloud 承压",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "行业分析文位次不足排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T15:41Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "title": "TechCrunch：Amazon 与 Meta 洽谈解除 Muse 封锁",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Muse 事件链（TECH-144/162 已发布）跟进排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T14:10Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+   "title": "TechCrunch：黄仁勋与 Nvidia 仍须回答的 Megaspeed 问题",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Nvidia/Megaspeed 事件链（TECH-159 已发布）排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T13:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/25/yales-sonnenfeld-nvidia-is-a-detriment-to-us-industrial-might-not-a-champion/",
+   "title": "TechCrunch：Sonnenfeld 称 Nvidia 损害美国工业实力",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "观点文排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T00:12Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+   "title": "TechCrunch：Maple 融资 $5.3M",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "小额融资位次不足排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-24T21:19Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
+   "title": "TechCrunch：Crusoe 投资人押注太阳能+储能",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "投资观点文排除",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-24T16:10Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/bankers-turning-tech-stock-volatility-cash",
+   "title": "TI：银行家把科技股波动变成现金",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "付费墙单源分析排除（METR 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T18:12Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-safety-advocates-sour-anthropic",
+   "title": "TI：AI 安全倡导者对 Anthropic 转冷",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "付费墙单源排除（METR 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T15:00Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/chinese-ai-firms-confront-dire-future-u-s-tightens-access-chips-tokens",
+   "title": "TI：中国 AI 公司面临芯片与 tokens 双重收紧",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "付费墙单源分析排除（METR 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T14:00Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-stocks-big-worry-chip-glut",
+   "title": "TI：AI 股大忧——芯片过剩",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "付费墙单源分析排除（METR 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T01:00Z"
+  },
+  {
+   "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+   "title": "GitHub 状态页：Investigating degraded experiences across GitHub products",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "关键级降级约 1 小时（11-25T15:55–16:52Z，Actions/PR/Issues/Pages/Git 操作等全产品线，数据库高负载）已恢复、无数据损失披露、RCA 未出，瞬时故障位次不足排除（Delta 先例）",
+   "evaluated_on": "2026-11-26",
+   "source_pub_time": "2026-11-25T15:55Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50646108",
+   "title": "HN 788/637：Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "观点文排除（Aaronson 博客随笔，非事件事实）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50643720",
+   "title": "HN 177/97：Investigating degraded experiences across GitHub products",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "GitHub 关键级降级事故约 1 小时（15:55–16:52Z）已恢复、无数据损失披露、RCA 未出，瞬时故障位次不足排除（Delta 先例）；与状态页条目同事件",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50643129",
+   "title": "HN 422/100：A few questions for the guy who went snorkeling in a Home Depot retention pond",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（社会新闻）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50642939",
+   "title": "HN 172/59：I checked Clojure's core with Lean and found unreported bugs",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50642496",
+   "title": "HN 153/187：U.S. jury convicts Huawei of fraud, Iran sanctions violations",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "长期司法案件裁定，无新增技术事实，位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50641171",
+   "title": "HN 305/172：Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人移植项目排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50639698",
+   "title": "HN 256/197：Smart people who give a shit use tools",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "观点文排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638647",
+   "title": "HN 145/44：Treasury CIO is too busy vibecoding instead of doing his job #147",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "单方指控/戏剧化 issue 排除（无法核实）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638503",
+   "title": "HN 330/73：Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（复古演示集）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638478",
+   "title": "HN 226/48：Taking over US Treasury subdomains for $3 each",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "安全研究文位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638320",
+   "title": "HN 214/165：Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个案趣闻/过拒答轶事排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638220",
+   "title": "HN 216/82：Marginalia Search, Money, C++, Rust, AI, Stuff",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人博客更新排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638070",
+   "title": "HN 127/20：Serving Qwen via AWS Lambdas for fun and 80x negative profit",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人实验项目排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50638032",
+   "title": "HN 838/131：Button Sounds – collection of professionally-recorded button clicks and presses",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（音效素材集）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637891",
+   "title": "HN 162/85：Macrohistory in Six Facts",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（经济史随笔）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637890",
+   "title": "HN 435/144：Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人技术技巧文排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637874",
+   "title": "HN 257/246：I've been drinking wine in my kitchen",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "观点/个人随笔排除（Aaronson，RH 叙事外围）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637686",
+   "title": "HN 447/191：Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "原文发布于 11-19（LessWrong），窗口外首发旧文回热排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50637056",
+   "title": "HN 391/77：PenGPT: A Generative Transformer for Handwriting and Sketches",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50635271",
+   "title": "HN 259/111：Heart attack and stroke risk detectable decades in advance",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（健康研究）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50634933",
+   "title": "HN 133/49：An unclassified CIA system was breached in a cyberattack",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除（单源 AP、细节有限）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50630245",
+   "title": "HN 128/69：Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Megaspeed 制裁为 TECH-159 事件1 已并入事实链，重复排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50629231",
+   "title": "HN 231/72：A training engine for your local model, using your idle compute",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "开源项目发布位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50629106",
+   "title": "HN 153/108：Splitting USB-C: USB 3 and USB 2 on one port",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "硬件改装文排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50627726",
+   "title": "HN 157/68：Getting old Java phones online again",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人项目排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50627079",
+   "title": "HN 136/33：The Shapes of Rivers",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50626861",
+   "title": "HN 289/166：Who in Washington owns and trades Nvidia stock",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "数据厂商自发布榜单/营销页排除（kadoa 先例）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50626413",
+   "title": "HN 239/47：Worshipping at the altar of Brendan Gregg",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "TECH-162 已排除项原位复评维持（个人随笔）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50625953",
+   "title": "HN 150/56：Just a Few Bugs",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人博客/趣味站排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50625265",
+   "title": "HN 144/48：Gödel Enigma",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "学术活动页位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50623515",
+   "title": "HN 178/74：Drone Maps of Salvage Yards",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50622934",
+   "title": "HN 175/58：Making a dumb TV just smart enough",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人项目排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50601280",
+   "title": "HN 196/57：GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "窗口外首发（11-23T06:04Z）旧事件回热排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648823",
+   "title": "HN 119/10：Jev is (probably) Qwen3.5-35B-A3B",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "模型身份传闻位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50589784",
+   "title": "HN 117/59：SSH is a GUI framework",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "窗口外首发（11-21）旧文回热排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50644980",
+   "title": "HN 111/28：The polynomial Hirsch conjecture is false [pdf]",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "数学结果未达跨平台热度，位次不足排除（T3 纪律）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50647158",
+   "title": "HN 107/49：72-Hour Fasting Can Reset Your Immune System, USC Study Shows",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（健康研究）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50635783",
+   "title": "HN 105/11：Predicting LoRA size for any dataset",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50634426",
+   "title": "HN 103/102：Launch HN: Versine (YC F26) – MCP to send and receive money",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Launch HN 小项目位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50643199",
+   "title": "HN 101/162：In C++, = default and {} are not the same constructor",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "工程深潜文位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50647181",
+   "title": "HN 95/32：Slow Ubuntu security response times",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50645074",
+   "title": "HN 87/18：Britain's ghost stations",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50625654",
+   "title": "HN 67/12：Pinocchio at 200: a tale of hunger, greed and Italy's culinary history",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50639929",
+   "title": "HN 66/101：The industrialization of noise: Automated proof-solving is the same old dead end [pdf]",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "反方观点文，作事件2/3背景不独立入选",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50647161",
+   "title": "HN 65/20：Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除（细节未获独立覆盖）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50611593",
+   "title": "HN 64/8：Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "Launch HN 位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648035",
+   "title": "HN 45/16：Defang Security Incident",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "小型供应商事件位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50624684",
+   "title": "HN 28/16：Show HN: Rchive – Every drive I've owned since the 90s, searchable in one window",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（个人归档工具）排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50619073",
+   "title": "HN 27/11：The undocumented 249-file limit for Googlebot rendering",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648365",
+   "title": "HN 21/0：Bare Metal Qwen",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648822",
+   "title": "HN 15/6：Duran Duran guitarist Andy Taylor dies aged 65",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50648323",
+   "title": "HN 13/0：Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50610682",
+   "title": "HN 13/1：A Beer Brewer's Noise Estimation",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50623028",
+   "title": "HN 11/1：A fast CAS with a focus on resolution of singularities",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50616937",
+   "title": "HN 4/0：Why \"all different\" Sets take 5x longer to find",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "位次不足排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50641323",
+   "title": "HN 1/None：Hazel (YC W24) Is Hiring a Product Designer",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "招聘帖非新闻排除",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50630809",
+   "title": "HN 437/335：Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "无法核实的单方指控讨论（TECH-162 位次记录沿用，本轮原位复评维持排除）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50630462",
+   "title": "HN 311/143：Jetty Pro",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人技术随笔位次不足排除（本轮原位复评补账）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50624446",
+   "title": "HN 213/85：Porting Rockbox to an undocumented $9 AliExpress 'YP3' MP3 player with LLMs",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "个人项目排除（本轮原位复评补账）",
+   "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50622638",
+   "title": "HN 381/710：GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
+   "issue": "TECH-165",
+   "status": "excluded",
+   "reason": "非行业（游戏模组 DMCA 戏剧），GTA6 系列先例排除（本轮原位复评补账）",
+   "evaluated_on": "2026-11-26"
   }
  ]
 }

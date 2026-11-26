@@ -1,8 +1,8 @@
 {
  "version": 1,
- "note": "来源健康台账：每次运行覆盖为最新一次采集结果；连续计数按 rules/collection.md 滚动。",
- "last_run": "2026-11-25T00:55:00+00:00",
- "issue": "TECH-162",
+ "note": "TechNews 来源健康台账：每次运行覆盖为最新一次采集结果；连续计数与维护决定见 rules/collection.md 与 maintenance-log.md",
+ "last_run": "2026-11-26T00:55:00+00:00",
+ "issue": "TECH-165",
  "sources": {
   "anthropic_news": {
    "tier": "T1",
@@ -11,7 +11,7 @@
    "entry_used": "https://www.anthropic.com/sitemap.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（597 URL）；/news 窗口内 0 条（sitemap lastmod 仅触及旧页）"
+   "notes": "200（598 URL）；/news 窗口内 0 条（sitemap lastmod 仅触及旧页）"
   },
   "anthropic_research": {
    "tier": "T1",
@@ -20,16 +20,16 @@
    "entry_used": "https://www.anthropic.com/sitemap.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；/research 窗口内 2 URL 均为旧文 lastmod 触碰（reward-tampering 2024-06、scaling-laws 2022-05），页面核实非新发布"
+   "notes": "200；/research 窗口内 0 条"
   },
   "openai": {
    "tier": "T1",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://openai.com/news/rss.xml",
-   "items_in_window": 8,
-   "items_published": 2,
-   "notes": "200；GPT-6 蛋白质设计入选事件2 primary；Astra 行星搜索与 4 条客户案例/产品营销位次不足排除"
+   "items_in_window": 5,
+   "items_published": 0,
+   "notes": "200；GPT-6 蛋白质设计为 TECH-162 已发布重复；Astra 行星搜索与 3 条客户案例位次不足排除"
   },
   "deepmind": {
    "tier": "T1",
@@ -37,8 +37,8 @@
    "method": "rss/atom",
    "entry_used": "https://deepmind.google/blog/rss.xml",
    "items_in_window": 1,
-   "items_published": 0,
-   "notes": "200；窗口内唯一条目（量子算法+形式验证）为 TECH-159 已发布事件重复"
+   "items_published": 1,
+   "notes": "200；Mass Spec Skills 入选事件10 primary；量子算法文 11-23 在窗口外"
   },
   "meta_ai": {
    "tier": "T1",
@@ -47,7 +47,7 @@
    "entry_used": "https://research.meta.ai/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（343KB SSR 页）；最新博文 Muse Ember 11-09、Muse 专项模型 11-06，窗口外；Muse 进 DM/沃尔玛合作为 TECH-144 已发布事件链（经 TC）"
+   "notes": "200（28.7KB SSR 页）；页面最新博文 11-09（Muse Ember）等，窗口外"
   },
   "msresearch": {
    "tier": "T1",
@@ -56,7 +56,7 @@
    "entry_used": "https://www.microsoft.com/en-us/research/blog/feed/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（10 条）；窗口内 0 条"
+   "notes": "200（10 条）；窗口内 0 条。恢复后连续第 7 轮正常"
   },
   "mistral": {
    "tier": "T1",
@@ -65,7 +65,7 @@
    "entry_used": "https://mistral.ai/rss.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（94 条）；窗口内 0 条；入口迁移后连续第 22 轮正常"
+   "notes": "200（94 条）；窗口内 0 条。rss.xml 入口连续第 23 轮正常"
   },
   "sierra": {
    "tier": "T1",
@@ -74,7 +74,7 @@
    "entry_used": "https://sierra.ai/rss.xml",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "200（149 条）；窗口内唯一条目 series-f-30b 为 TECH-159 已发布事件重复"
+   "notes": "200（150 条）；HLTH 2026 行业会议回顾位次不足排除。rss.xml 入口连续第 14 轮正常"
   },
   "scale": {
    "tier": "T1",
@@ -83,16 +83,16 @@
    "entry_used": "https://scale.com/blog",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "200；red-teaming-cyber-misuse 发布于 2026-11-25T02:01Z（详情页 datePublished 核实）在窗口内，方法/营销向位次不足排除"
+   "notes": "200；red-teaming-cyber-misuse（11-25T02:01Z）TECH-162 已排除项原位复评维持"
   },
   "github": {
    "tier": "T1",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://github.blog/feed/",
-   "items_in_window": 1,
+   "items_in_window": 3,
    "items_published": 0,
-   "notes": "200（10 条）；窗口内唯一条目为节日礼品指南，非行业排除"
+   "notes": "200；文化/方法论/礼品指南 3 条均排除；另记录官网 status 关键级降级事故（11-25T15:55–16:52Z，已恢复）位次不足排除"
   },
   "shopify": {
    "tier": "T1",
@@ -126,9 +126,9 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://stripe.com/blog/feed.rss",
-   "items_in_window": 1,
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（10 条）；窗口内 SaaS Platform Summit 产品营销排除"
+   "notes": "200（10 条）；窗口内 0 条"
   },
   "cloudflare": {
    "tier": "T1",
@@ -136,8 +136,8 @@
    "method": "rss/atom",
    "entry_used": "https://blog.cloudflare.com/rss/",
    "items_in_window": 1,
-   "items_published": 0,
-   "notes": "200（20 条）；Probing DNS at Cloudflare（11-23T14:00Z）工程方法文位次不足排除"
+   "items_published": 1,
+   "notes": "200；Search for Agents 入选事件8 primary；Probing DNS（11-23T14:00Z）在窗口外"
   },
   "vercel": {
    "tier": "T1",
@@ -155,16 +155,16 @@
    "entry_used": "https://cursor.com/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（396KB SSR 页）；最新博文 ISO 日期 11-13/11-10/11-06，窗口外"
+   "notes": "200（SSR 页）；最新博文 ISO 日期 11-13，窗口外"
   },
   "hn": {
    "tier": "T2",
    "status": "ok",
    "method": "algolia-api",
    "entry_used": "https://hn.algolia.com/api/v1/search_by_date (points>120) + front_page 并集",
-   "items_in_window": 54,
-   "items_published": 18,
-   "notes": "200；points>120 54 条 + 首页并集；入选讨论链接 18 条（Code Red 209、GPT-6 122、Bonsai 279、Tidal 314、破发 315、Stalwart 684、Quad9 336、GT13 251 等）；LeCun 推文 1981 属 Nvidia/Anthropic 叙事外围、2035 came early 949/LLM agents 875 观点或个人项目、GTA6/XNU/Win4wine 等非行业排除，其余见 processed-urls"
+   "items_in_window": 61,
+   "items_published": 6,
+   "notes": "200；points>120 61 条 + 首页并集；入选讨论链接 6 条（1Password 1046、ω=9/4 1019、Cogentic 432、分解传言 457、GRH 精简版 199、NYT Photoshop 135）；Button Sounds 838/Holy shit 788 观点或非行业、GitHub 事故 178 瞬时已恢复、GPT-6.2 Astra 196 窗口外回热等排除，其余见 processed-urls"
   },
   "techcrunch_ai": {
    "tier": "T2",
@@ -172,17 +172,17 @@
    "method": "rss/atom",
    "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
    "items_in_window": 20,
-   "items_published": 6,
-   "notes": "200（20 条窗口内）；入选 Tidal/Muse-DM(链)/破发/NCSC/ShellBench/Bonsai 相关 6 条，其余 Nvidia 事件链 2 条、Muse 事件链、Decart 分析（TECH-159 事件）、小融资 2 条、Pinterest/Crusoe 位次不足"
+   "items_published": 4,
+   "notes": "200；入选 4 条（S&P 降级观察、Character.AI 州总检察长、NY AI 玩具禁令、1Password TC）；Nvidia 事件链 5 条/Muse 链 2 条/已发布重复 4 条/观点文与分析文排除，其余见 processed-urls"
   },
   "theinformation": {
    "tier": "T2",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://www.theinformation.com/feed",
-   "items_in_window": 20,
+   "items_in_window": 14,
    "items_published": 2,
-   "notes": "200（20 条）；破发简报入选事件3 secondary；Nvidia all-hands/jobs 链 2 条、Athena/cyber 路线图/融资氧气/Grubhub/Dell/Rob Long/AMD 估值等付费单源分析沿用先例排除；正文仍付费墙"
+   "notes": "200（Atom）；S&P CreditWatch 2 条作为事件5 secondary；其余 12 条付费墙单源沿用 METR 先例排除。/feed 入口连续第 20 轮正常"
   },
   "a16z": {
    "tier": "T2",
@@ -191,34 +191,34 @@
    "entry_used": "https://a16z.com/ai/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（838KB）；页面最新日期 11-18，窗口外"
+   "notes": "200（136KB）；页面最新日期 11-18（EMBO/Linq 公告页），窗口外"
   },
   "arxiv_csai": {
    "tier": "T3",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.AI",
-   "items_in_window": 773,
+   "items_in_window": 447,
    "items_published": 0,
-   "notes": "200；周二正常批次（11-24T05:00Z 为主），无跨平台高热度论文，T3 按纪律 0 入选"
+   "notes": "200；11-25T05:00Z 正常批次 447 条；无跨平台高热度论文，T3 纪律 0 入选"
   },
   "arxiv_cscl": {
    "tier": "T3",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.CL",
-   "items_in_window": 334,
+   "items_in_window": 193,
    "items_published": 0,
-   "notes": "200；周二正常批次，无跨平台高热度论文，T3 按纪律 0 入选"
+   "notes": "200；11-25T05:00Z 批次 193 条；T3 纪律 0 入选"
   },
   "arxiv_cslg": {
    "tier": "T3",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.LG",
-   "items_in_window": 708,
+   "items_in_window": 391,
    "items_published": 0,
-   "notes": "200；周二正常批次，无跨平台高热度论文，T3 按纪律 0 入选"
+   "notes": "200；11-25T05:00Z 批次 391 条；T3 纪律 0 入选"
   },
   "hf_papers": {
    "tier": "T3",
