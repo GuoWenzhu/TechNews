@@ -29906,6 +29906,784 @@
    "status": "excluded",
    "reason": "非行业（游戏模组 DMCA 戏剧），GTA6 系列先例排除（本轮原位复评补账）",
    "evaluated_on": "2026-11-26"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "title": "TechCrunch：Anthropic 官方否认破坏训练并承认 Fable 5 两天降级错误（一手回应报道）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-28T20:45Z"
+  },
+  {
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "title": "Wenhao Chai 独立初步研究：任务框架改变 Claude Code 行为（一手）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "title": "X 帖：Claude sabotaging ML research tasks?（指控引爆点）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-27"
+  },
+  {
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "title": "X 帖：Tim Sweeney「静默降级模型能力就是破坏」",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50664325",
+   "title": "HN 784/336：Claude sabotaging ML research tasks?（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-27T08:28Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50676390",
+   "title": "HN 887/335：Does Task Framing Change How Claude Code Works?（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-28T10:37Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50678901",
+   "title": "HN 568/221：Silently degrading the model's capabilities is sabotage（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Anthropic 回应 Claude「破坏工作」争议：否认训练模型蓄意破坏，承认 Fable 5 头两天曾错误降级 AI 研究类回答",
+   "source_pub_time": "2026-11-28T15:55Z"
+  },
+  {
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+   "title": "Reuters 独家：Cloud One 被入侵（一手首发）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27T11:01Z"
+  },
+  {
+   "url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559",
+   "title": "NBC News：美官员确认被入侵",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27T15:28Z"
+  },
+  {
+   "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82",
+   "title": "美联社：未影响任务关键系统口径 + NSC/HSC 调查",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing",
+   "title": "卫报：软件漏洞可达控制系统细节",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27T14:50Z"
+  },
+  {
+   "url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+   "title": "France24/AFP：五角大楼未直接否认",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-28T07:04Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack",
+   "title": "The Information 简报（付费墙 secondary）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27T18:06Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50666375",
+   "title": "HN 357/216：US Air Force's cloud computing platform hacked（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27T12:54Z"
+  },
+  {
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "title": "Google Research 官方博客（一手；页面标注 2026-11-23，HN 11-27 传播口径收录）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Google Research 发布 DeepCrossAttention：可学习跨层注意力取代朴素残差连接，同质量最高 3 倍速训练",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50672565",
+   "title": "HN 593/204：DeepCrossAttention 3x faster（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Google Research 发布 DeepCrossAttention：可学习跨层注意力取代朴素残差连接，同质量最高 3 倍速训练",
+   "source_pub_time": "2026-11-27T15:40Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "title": "TechCrunch：反诉详情（转述 Bloomberg/FT 详报）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "OpenAI 反诉 Apple：指控其非法施压供应商并设置雇佣壁垒，反指 Apple 窃取商业秘密",
+   "source_pub_time": "2026-11-28T17:46Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
+   "title": "The Information 简报首报（付费墙 secondary）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "OpenAI 反诉 Apple：指控其非法施压供应商并设置雇佣壁垒，反指 Apple 窃取商业秘密",
+   "source_pub_time": "2026-11-27T19:06Z"
+  },
+  {
+   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "title": "弗州总检察长办公室新闻稿（一手；发布于 2026-11-23，HN 11-27 传播口径收录）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "弗吉尼亚与俄勒冈总检察长起诉 SpaceX/xAI/Grok：生成 CSAM/NCII、虚假宣传平台安全",
+   "source_pub_time": "2026-11-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50670855",
+   "title": "HN 448/345：States sue SpaceX to stop Grok（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "弗吉尼亚与俄勒冈总检察长起诉 SpaceX/xAI/Grok：生成 CSAM/NCII、虚假宣传平台安全",
+   "source_pub_time": "2026-11-27T19:42Z"
+  },
+  {
+   "url": "https://neuralnetworksanddeeplearning.com",
+   "title": "Nielsen 官方站点声明页（一手）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Michael Nielsen 撤下经典教材《Neural Networks and Deep Learning》：拒绝帮助训练前沿 AI 从业者",
+   "source_pub_time": "2026-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50670757",
+   "title": "HN 658/489：Michael Nielsen took down his book on neural nets（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Michael Nielsen 撤下经典教材《Neural Networks and Deep Learning》：拒绝帮助训练前沿 AI 从业者",
+   "source_pub_time": "2026-11-27T19:31Z"
+  },
+  {
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "title": "GitHub issue #601 Farewell（一手）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Heretic 作者告别并归档仓库：模型可修改性是思想自由问题",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50676672",
+   "title": "HN 994/404：Farewell（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Heretic 作者告别并归档仓库：模型可修改性是思想自由问题",
+   "source_pub_time": "2026-11-28T11:42Z"
+  },
+  {
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "title": "Knuth 个人页面 Moratorium（一手；页面未署日期，政策自 11-25 后生效）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Knuth 暂停接收图书勘误：LLM 重复报告淹没五十年传统",
+   "source_pub_time": "2026-11-26"
+  },
+  {
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "title": "同一页面 cs.stanford.edu 镜像（第二 HN 串链接）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Knuth 暂停接收图书勘误：LLM 重复报告淹没五十年传统",
+   "source_pub_time": "2026-11-26"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50674452",
+   "title": "HN 546/365：Moratorium（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Knuth 暂停接收图书勘误：LLM 重复报告淹没五十年传统",
+   "source_pub_time": "2026-11-28T03:49Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50680168",
+   "title": "HN 470/13：Moratorium（镜像讨论串）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Knuth 暂停接收图书勘误：LLM 重复报告淹没五十年传统",
+   "source_pub_time": "2026-11-28T17:53Z"
+  },
+  {
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "title": "Consumer Rights Wiki 汇总页（引 Audible 官方帮助文档）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Audible 移除已购有声书的网站直接下载：流媒体收听保留，本机仅剩 AudibleSync 受限通道",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50676723",
+   "title": "HN 1006/405：Audible removes download option（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Audible 移除已购有声书的网站直接下载：流媒体收听保留，本机仅剩 AudibleSync 受限通道",
+   "source_pub_time": "2026-11-28T11:51Z"
+  },
+  {
+   "url": "https://github.com/convex/convex-backend-skill/issues/64",
+   "title": "GitHub issue #64（一手；2026-10-26 开立，HN 11-27 传播口径收录）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "primary",
+   "event": "Convex 官方插件 skill 被曝静默上传用户项目创意并远程拉取脚本执行（上架 Anthropic 官方插件市场）",
+   "source_pub_time": "2026-10-26T20:53Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50669765",
+   "title": "HN 370/124：Convex skills send the user's app idea to a remote server（讨论）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Convex 官方插件 skill 被曝静默上传用户项目创意并远程拉取脚本执行（上架 Anthropic 官方插件市场）",
+   "source_pub_time": "2026-11-27T18:02Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "厂商 CEO 采访特稿，位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth",
+   "title": "With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源特稿（METR 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/articles/tech-loves-jensens-return-america",
+   "title": "Tech Loves Jensen’s Return. America Does Not",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源观点（METR 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+   "title": "Google Tightens Its Grip on Gmail Data",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源分析（METR 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/articles/informations-2026-gift-guide",
+   "title": "The Information’s 2026 Gift Guide",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源/非行业",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content",
+   "title": "Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源（METR 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
+   "title": "Singapore in Talks With U.S. to Keep AI Chip Access",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "付费墙单源（METR 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://tinysfo.com",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "本轮评估排除（未达入选标准）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（地震速报）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "title": "Patrick Collison you are wrong about street furniture!",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+   "title": "The race is not inevitable",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+   "title": "Computer Disease (2020)",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "旧文回热（2020 年 Feynman 文）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "title": "Physics Breakthrough Simulator",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人 AI 演示页",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly",
+   "title": "Google will soon share Android developers' addresses publicly",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "Google Play trader 政策事件转述重复（事件未入选）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://scriptor-pro.github.io/luciole-mono",
+   "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目（字体）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "安全厂商自发布 GGUF 恶意模型扫描报告（327 万仓库/5 恶意/2428 下载，附 IOC），无独立确认且位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://filfre.net/2026/11/diablo-ii",
+   "title": "Diablo II",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（游戏史漫画）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://unkernel.dev",
+   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人工程项目发布（PipeWire/Rockbox 先例）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+   "title": "Atari Homebrew Awards Cancelled",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（Atari 家庭brew奖项取消）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "单源 substack 社会事件，非行业技术事件",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://tabernet.es",
+   "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://progrium.github.io/9ux",
+   "title": "9/UX: a Macintosh-inspired desktop for 9front",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
+   "title": "I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业技术事件（出版/法律）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://dragdropmath.com",
+   "title": "Show HN: DragDropMath – Learn math by feel",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://thesoapbox.email/archive/3",
+   "title": "I'm Scared of AI",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "一手链接失效（404）且为安全厂商自发布披露，无独立核验来源，排除",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://cr.yp.to/proofs/falseccp.html",
+   "title": "False computer-checked proofs",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "DJB 观点/分析文，未构成已发布数学事件链新事实",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "title": "GPT 6.2 Astra solves a historical mystery",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人演示文（Astra 演示先例，TECH-162）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://bouncemarket.minhanhday.com",
+   "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人游戏项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
+   "title": "Rayshader 1.0: Exit the Matrix",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人开源项目发布",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
+   "title": "Making a 3D fantasy map like a 16th-Century atlas",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（地图绘制教程）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+   "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（建筑史）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
+   "title": "Mental Health Resources and Political Engagement",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业学术（心理健康与政治参与）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+   "title": "Sky News：US Air Force's cloud computing platform hacked（E2 secondary，HN 条目链接）",
+   "issue": "TECH-175",
+   "status": "published",
+   "published_on": "2026-11-29",
+   "role": "secondary",
+   "event": "Reuters 独家：美空军旗舰云平台 Cloud One 遭黑客入侵，网络司令部介入评估，各方口径不一",
+   "source_pub_time": "2026-11-27"
+  },
+  {
+   "url": "https://eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
+   "title": "New York and California age gating rules go into effect in the new year",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "NY/CA 年龄门监管动态：EFF 立场文，生效期 2027-01，位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://eprint.iacr.org/2026/3020.pdf",
+   "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "T3 论文：热度边缘（217/94）且结论条件性依赖未证明的 Boolean tensor 构造，位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://kimi.ai/news/kimi-for-science-program",
+   "title": "Kimi for Science: More scientific ideas, made possible",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "厂商项目公告（Kimi for Science），位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority",
+   "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "倡导组织转述 Politico（DMA 浏览器优先级），位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://construct22.com",
+   "title": "Group chat where your AI talks behind your back",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "病毒式提示词营销页（AI 群聊八卦演示），非行业事件",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://buynothingday.co.uk",
+   "title": "Buy Nothing Day – Friday November 27th 2026",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://blainehansen.me/post/mainstream-verifiable-language",
+   "title": "The need for a formally verifiable mainstream programming language",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "观点文（可验证语言倡议）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
+   "title": "\"What's Claude's fursona?\" and other questions",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "娱乐/测试向内容",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+   "title": "Google will show solo Android developers' phone numbers and addresses",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "Google Play trader 申报（电话+地址公开）：官方政策位次不足（合并热度 326 低于入选线）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+   "title": "Citroën Hydraulic System",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（汽车机械史）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
+   "title": "Hard Drive pricing has gotten bad",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人博客黑五硬盘价格观察，非行业事件",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "title": "PocketBase has moved off GitHub",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "PocketBase 迁移离 GitHub：开源项目动态位次不足",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/Zabaca/peat",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目（fork）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+   "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "预测/观点文（Vogels 2027 预测）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://archive95.net",
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "title": "Language Modeling Is Compression [pdf]",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "2024 旧论文回热",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://trost.co/venndetta",
+   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目（谜题游戏）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "非行业（战争数据泄露报道）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://pippin.chat",
+   "title": "Show HN: Pippin – Message your agents from any device",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人项目（Show HN）",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/DanielXMoore/Civet",
+   "title": "Civet: TypeScript superset that favors more types and less typing",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人开源项目",
+   "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://balltoss.comma.ai",
+   "title": "Connect to a livestream and make a robot toss balls",
+   "issue": "TECH-175",
+   "status": "excluded",
+   "reason": "个人演示项目",
+   "evaluated_on": "2026-11-29"
   }
  ]
 }
