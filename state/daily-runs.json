@@ -481,6 +481,16 @@
    "items_published": 10,
    "git_branch": "main",
    "dedup_basis": "state/processed-urls.json v1"
+  },
+  {
+   "date": "2026-11-30",
+   "issue": "TECH-178",
+   "issue_id": "01a229c1-0811-79e4-aaa4-cf3f0edb256f",
+   "status": "published",
+   "briefing_file": "reports/digest-2026-11-30.md",
+   "items_published": 10,
+   "git_branch": "main",
+   "dedup_basis": "state/processed-urls.json v1"
   }
  ]
 }

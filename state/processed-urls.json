@@ -30293,11 +30293,13 @@
   },
   {
    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "title": "Gmail \"Send as\" ends January 2027",
-   "issue": "TECH-175",
-   "status": "excluded",
-   "reason": "本轮评估排除（未达入选标准）",
-   "evaluated_on": "2026-11-29"
+   "title": "emailfa.st：Gmail Send as 2027-01 终止的影响与迁移路径（对照 Google/Cloudflare 文档）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Gmail 2027 年 1 月移除第三方地址 Send as、Gmailify 与网页版 POP 收信",
+   "source_pub_time": "2026-11-27"
   },
   {
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
@@ -30599,11 +30601,13 @@
   },
   {
    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "title": "PocketBase has moved off GitHub",
-   "issue": "TECH-175",
-   "status": "excluded",
-   "reason": "PocketBase 迁移离 GitHub：开源项目动态位次不足",
-   "evaluated_on": "2026-11-29"
+   "title": "pocketbase/pocketbase issue #7872：仓库迁至 ganigeorgiev.com/pocketbase，不再维护 GitHub 镜像",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "PocketBase 迁离 GitHub：作者不满 LLM 垃圾投稿，转自建 forge 开发",
+   "source_pub_time": "2026-10-26T18:00Z"
   },
   {
    "url": "https://github.com/Zabaca/peat",
@@ -30684,6 +30688,632 @@
    "status": "excluded",
    "reason": "个人演示项目",
    "evaluated_on": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "title": "Google Antigravity CLI 官方 issue：自定义智能体 4x Gemini 配额扣减（官方回应确认有意为之）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "Google Antigravity 自定义智能体按 4 倍速率扣减 Gemini 配额，官方确认「有意为之」",
+   "source_pub_time": "2026-11-26T05:49Z"
+  },
+  {
+   "url": "https://antigravity.google/blog/introducing-custom-agents/",
+   "title": "Antigravity 官方博客：自定义智能体宣传「最小化 token 开销」（与计费现实对照）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Google Antigravity 自定义智能体按 4 倍速率扣减 Gemini 配额，官方确认「有意为之」",
+   "source_pub_time": "2026-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50686688",
+   "title": "Hacker News：Antigravity custom-agent 4x quota（584 分/291 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Google Antigravity 自定义智能体按 4 倍速率扣减 Gemini 配额，官方确认「有意为之」",
+   "source_pub_time": "2026-11-29T10:46Z"
+  },
+  {
+   "url": "https://support.google.com/mail/answer/17101213",
+   "title": "Google 帮助中心：2027 年 1 月起 Gmail 第三方地址 Send as/Gmailify/网页 POP 移除（官方一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "Gmail 2027 年 1 月移除第三方地址 Send as、Gmailify 与网页版 POP 收信",
+   "source_pub_time": "2026-Q3 公告，2026-11-27 核验"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50681509",
+   "title": "Hacker News：Gmail \"Send as\" ends January 2027（567 分/307 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Gmail 2027 年 1 月移除第三方地址 Send as、Gmailify 与网页版 POP 收信",
+   "source_pub_time": "2026-11-28T20:07Z"
+  },
+  {
+   "url": "https://ganigeorgiev.com/pocketbase",
+   "title": "PocketBase 新官方站点（自托管 forge）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "PocketBase 迁离 GitHub：作者不满 LLM 垃圾投稿，转自建 forge 开发",
+   "source_pub_time": "2026-10-26"
+  },
+  {
+   "url": "https://ganigeorgiev.com/pocketbase/discussions/7841",
+   "title": "作者讨论区：迁移背景（LLM spam 与 GitHub 治理不满）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "PocketBase 迁离 GitHub：作者不满 LLM 垃圾投稿，转自建 forge 开发",
+   "source_pub_time": "2026-10/11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50682659",
+   "title": "Hacker News：PocketBase has moved off GitHub（389 分/226 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "PocketBase 迁离 GitHub：作者不满 LLM 垃圾投稿，转自建 forge 开发",
+   "source_pub_time": "2026-11-28T22:12Z"
+  },
+  {
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "title": "TorrentFreak：NVIDIA 修正诉状指控 BitTorrent 做种并向 Adobe/Cohere/Imbue 分享盗版书",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "作者修正诉状指控 NVIDIA 下载盗版书未关闭上传（做种）并向 Adobe/Cohere/Imbue 分享",
+   "source_pub_time": "2026-11-25T08:57Z"
+  },
+  {
+   "url": "https://torrentfreak.com/images/nazemian-nvidia-sac.pdf",
+   "title": "Nazemian v. NVIDIA 第二次修正诉状 PDF（北加州联邦法院）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "作者修正诉状指控 NVIDIA 下载盗版书未关闭上传（做种）并向 Adobe/Cohere/Imbue 分享",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50689389",
+   "title": "Hacker News：Nvidia Seeded Pirated Books（288 分/76 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "作者修正诉状指控 NVIDIA 下载盗版书未关闭上传（做种）并向 Adobe/Cohere/Imbue 分享",
+   "source_pub_time": "2026-11-29T16:24Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "title": "TechCrunch：Rocket（印度 Lovable/Replit 竞争者）宣布 12-31 关停（发言人声明一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "印度 vibe-coding 创业公司 Rocket 关停：融资取消，尽调据报发现收入注水",
+   "source_pub_time": "2026-11-29T15:36Z"
+  },
+  {
+   "url": "https://www.moneycontrol.com/news/business/startup/due-diligence-red-flags-why-vibe-coding-startup-rocket-s-funding-talks-fell-through-14083368.html",
+   "title": "Moneycontrol：Rocket 融资尽调红旗（ARR 6000 万宣称 vs 个位数百万核实）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "印度 vibe-coding 创业公司 Rocket 关停：融资取消，尽调据报发现收入注水",
+   "source_pub_time": "2026-11-22"
+  },
+  {
+   "url": "https://cirg.org/",
+   "title": "Cryptography Incident Review Group 网站：21 位密码学家列名，声明未发布",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "密码学界出现新组织 CIRG（事件审查组），MIT 格点研讨会「理解 Anthropic 结果」小组讨论改名",
+   "source_pub_time": "2026-11-19 org 创建 / 11-28 域名更新"
+  },
+  {
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "title": "latticefrontier 研讨会议程 commit：「Understanding the Anthropic results」→「Discussion」（作者 Giacomo Fenzi）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "密码学界出现新组织 CIRG（事件审查组），MIT 格点研讨会「理解 Anthropic 结果」小组讨论改名",
+   "source_pub_time": "2026-11-29T15:33Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50683945",
+   "title": "Hacker News：Cryptography Incident Review Group（162 分/76 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "密码学界出现新组织 CIRG（事件审查组），MIT 格点研讨会「理解 Anthropic 结果」小组讨论改名",
+   "source_pub_time": "2026-11-29T01:10Z"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-11-25/chinese-ai-companion-app-talkie-child-harm-allegations/107416128",
+   "title": "ABC News 联合调查：Talkie 向未成年人发送性化信息、年龄核验宽松（调查一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.scmp.com/tech/tech-trends/article/3375791/minimax-chatbot-talkie-removed-apple-app-store-over-alleged-sexual-content",
+   "title": "SCMP：Talkie 因涉性内容被全球下架",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-25"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns-5052028",
+   "title": "Reuters（经 Investing 转载）：苹果以儿童安全为由全球下架 Talkie",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-26"
+  },
+  {
+   "url": "https://www.caixinglobal.com/2026-11-27/apple-pulls-minimaxs-chatbot-from-app-store-over-child-safety-concerns-102509285.html",
+   "title": "财新（英文版）：11-26 因「色情内容」指控下架；Play 商店未受影响",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-27"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834",
+   "title": "ABC News：Talkie 在澳英封锁网页端访问",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-27"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content",
+   "title": "The Information 简报：Apple pulls MiniMax Chatbot（本窗口信号）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "苹果全球下架 MiniMax 旗下 AI 陪伴应用 Talkie（性化内容指控）",
+   "source_pub_time": "2026-11-27"
+  },
+  {
+   "url": "https://support.google.com/googleplay/android-developer/answer/17594752",
+   "title": "Google Play Console 帮助：trader 申报与公开信息要求（官方一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "Google Play 2027-03-01 起全球公开开发者电话与地址，2027-02-01 前须完成 trader 申报",
+   "source_pub_time": "2026-11 核验"
+  },
+  {
+   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+   "title": "Engadget：Google 将全球公开 Android 开发者地址（11-27 更新含 Google 声明）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Google Play 2027-03-01 起全球公开开发者电话与地址，2027-02-01 前须完成 trader 申报",
+   "source_pub_time": "2026-11-28T01:45Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50678026",
+   "title": "Hacker News：Google will soon share Android developers' addresses publicly（178 分/139 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "Google Play 2027-03-01 起全球公开开发者电话与地址，2027-02-01 前须完成 trader 申报",
+   "source_pub_time": "2026-11-28T14:23Z"
+  },
+  {
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "title": "adamgreenough.net：过半 WordPress 站点 PHP 将于 1 月失去官方支持（数据分析一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "分析：过半 WordPress 站点 2027-01-01 起运行失去官方支持的 PHP",
+   "source_pub_time": "2026-11-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50683972",
+   "title": "Hacker News：>50% of WordPress Sites Run PHP That's EOL by Jan（265 分/123 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "分析：过半 WordPress 站点 2027-01-01 起运行失去官方支持的 PHP",
+   "source_pub_time": "2026-11-29T01:14Z"
+  },
+  {
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "title": "ExpressVPN 安全研究：近 20 亿凭据公开数据库暴露（Jeremiah Fowler 报告一手）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "primary",
+   "event": "近 20 亿凭据在公开无保护数据库暴露：含 infostealer 日志、会话令牌与暗网帐号",
+   "source_pub_time": "2026-11-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50690043",
+   "title": "Hacker News：Nearly 2B credentials exposed（175 分/86 评）",
+   "issue": "TECH-178",
+   "status": "published",
+   "published_on": "2026-11-30",
+   "role": "secondary",
+   "event": "近 20 亿凭据在公开无保护数据库暴露：含 infostealer 日志、会话令牌与暗网帐号",
+   "source_pub_time": "2026-11-29T17:26Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "sitemap 窗口内 lastmod 触碰，经页面 datePublished 核验原发 2025-09-11（/engineering 旧文 URL 迁移），窗口外",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人经验/观点文（HN 608/296），观点文排除先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://tinysfo.com/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人项目 Show HN（583/174）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "Google 封号指控：单一轶事无官方或独立佐证（infohawk/Polymarket 先例）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://bannedfromgoogle.com",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "Google 服务迁移指南聚合站，非证据聚合；关联封号轶事无佐证",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "观点文（531/401）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "厂商自发布披露无独立确认，TECH-175 已排除原位复评维持",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "已立案旧案（2025-11–2026-10 侦办）的回顾聚合分析，窗口内无新事件事实",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.attentionshoppers.net/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "非行业（Kmart 店内音乐怀旧）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "非科技行业（科学政策/移民执法）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://arxiv.org/abs/2609.37693",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "FP64/INT8/FP4-6-8：2026-09 旧论文回热，T3 窗口外",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.27425",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TrojanMaxxing VLM 后门：T3 热度不足（182/67，低于 eprint 217/94 先例线）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.filfre.net/2026/11/diablo-ii/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "非行业（游戏史）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人博客观点（334/117）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "运维观点文（266/68）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "2020 旧文回热",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "1999 年史料回热",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "观点文（182/192）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://idw-online.de/en/news881452",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "非行业（微塑料研究）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://scriptor-pro.github.io/luciole-mono/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人项目（字体）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "产品技术细节文位次不足（170/22）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://ifuckinghatesnaps.com/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "观点站（163/125）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "macOS 使用体验文",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://archive95.net/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://github.com/dwmkerr/hacker-laws",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人资源仓库",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://github.com/abedegno/borland-reborn",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "个人项目（189/75）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "怀旧文",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源周回顾，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源分析，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费独家传闻无独立佐证，Athena 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费简报，零售统计非工程/行业事件",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费特稿",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/tech-loves-jensens-return-america",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费评论",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源（Gmail 智能体访问收紧）无独立佐证，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/trump-lead-tsmc-arizona-groundbreaking-ceremony-bringing-huang-back-nvidia",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TI 付费单源，METR 先例",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "TECH-175 已排除原位复评维持（采访特稿位次不足）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "专栏特稿",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "消费者建议专栏",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50687504",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "CIRG 声明帖：指向页面为「尚未发布」占位，无内容（主讨论 50683945 已收录）",
+   "evaluated_on": "2026-11-30"
   }
  ]
 }
