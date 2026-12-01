@@ -623,3 +623,14 @@
 - 采集特例：本轮全部 RSS/HTML/API 采集与解析一次成功；anthropic sitemap 窗口内 1 条 lastmod 触碰经页面 datePublished 元数据核验为旧文（2025-09-11 /engineering → /research URL 迁移），非新发布；CIRG 声明页（HN 50687504）为「尚未发布」占位无内容，仅主讨论帖入账；PocketBase 与 Gmail Send as 两条 TE-175 轮 excluded 项本轮原位复评翻案为 published（前者补充迁移动因一手、后者经 Google 官方帮助页核验变更属实且热度升至 567），processed-urls 按 URL 全局唯一约束原位改写；TechCrunch Rocket 事实以公司发言人声明（TC 采访）为准，Moneycontrol 尽调数字为公司否认中的第三方报道，均标注。
 - 发布台账：state/daily-runs.json 新增 2026-11-30 条目（10 条，reports/digest-2026-11-30.md）；state/processed-urls.json 新增 published 29 条 + excluded 42 条，另有 2 条 TECH-175 excluded 原位翻案为 published（含上述两条），合计 published 31 条（10 事件 primary+secondary）+ excluded 42 条。
 - 健康台账：state/source-health.json 已更新为最新一轮 25 源证据（last_run 2026-11-30T00:55Z）。
+
+## 2026-12-01（TECH-181）采集健康与维护决定
+
+- 采集窗口：2026-11-29T00:05Z 至 2026-12-01T00:30Z（48 小时）；10 个事件入选，简报 reports/digest-2026-12-01.md。
+- 全部正常源更新见 state/source-health.json（本轮覆盖）。要点：
+  - 不可达 4 源（各 3 次尝试 TCP 连接超时，含 curl 45s 复核）：airbnb、mistral、meta_ai、hf_papers。四源上轮（TECH-178）均正常，本轮为连续失败第 1 次，未达「连续 3 次真实探测失败」降级阈值，状态保持 enabled、不降级不删除。netflix（netflixtechblog.com 403）属反爬受限，正文经 4 个第三方源核验，连续受限第 1 次。
+  - anthropic 口径说明：sitemap 窗口内 6 条 lastmod 触碰中仅 server-firmware-vulnerability 为真实新发布（11-30）；11-30 深夜格密码论文库发布于 GitHub formal-math（不在 sitemap），经 HN/外链发现并核验，计入 anthropic 事件但不计入 sitemap 口径条数。
+  - deepmind 首轮 TLS 握手超时，重试成功（200）。
+  - T3：arxiv 三分类周一正常批量；Looped Models（HN 128 分）热度不足，纪律 0 入选；hf_papers 本轮不可达。
+- config/sources.json 本轮无改动：未重写、未生成备份（规则：无改动不产生同内容备份）。
+- 维护决定：无降级、无恢复、无入口迁移、无新增来源。

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-12",
+ "updated_at": "2026-12-01",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -31314,6 +31314,495 @@
    "status": "excluded",
    "reason": "CIRG 声明帖：指向页面为「尚未发布」占位，无内容（主讨论 50683945 已收录）",
    "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "title": "Anthropic 格密码四篇论文库（Lean 4 形式化，内部研究 Claude 模型发现）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T23:11Z"
+  },
+  {
+   "url": "https://cirg.org/statements/1/",
+   "title": "CIRG 首份声明：Anthropic 格密码发现的独立评估与建议",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T22:55Z"
+  },
+  {
+   "url": "https://scottaaronson.blog/?p=10405",
+   "title": "Scott Aaronson：Now It Can Be Told（论文标题与影响解读）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T18:17Z"
+  },
+  {
+   "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+   "title": "Reuters：Anthropic 将就后量子加密安全发布公告（消息人士）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30"
+  },
+  {
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "title": "NPR：Anthropic 声称找到破解高级加密的理论路径",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T20:53Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50701252",
+   "title": "Hacker News：Cryptanalytic result from Anthropic（497 分/690 评）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T15:41Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50707834",
+   "title": "Hacker News：CIRG Initial Assessment（196 分/116 评）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 公布格密码四篇论文与 Lean 形式化（量子准多项式攻击结构化格），CIRG 发布首份独立评估：对现行 NIST 后量子标准无实际威胁",
+   "source_pub_time": "2026-11-30T22:55Z"
+  },
+  {
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "title": "Dario Amodei：We Must Pace the Frontier, Part 2",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 推迟下一代模型预训练至少六周；Amodei 呼吁立法设限速；OpenAI 同日发文主张能力阈值与共享度量",
+   "source_pub_time": "2026-11-30T13:35Z"
+  },
+  {
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "title": "OpenAI：People must remain in control of the future（能力阈值与困惑度共享度量）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 推迟下一代模型预训练至少六周；Amodei 呼吁立法设限速；OpenAI 同日发文主张能力阈值与共享度量",
+   "source_pub_time": "2026-11-30T00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "title": "TechCrunch：Anthropic 推迟下一代模型预训练六周（100+ 员工转岗安全/对齐）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 推迟下一代模型预训练至少六周；Amodei 呼吁立法设限速；OpenAI 同日发文主张能力阈值与共享度量",
+   "source_pub_time": "2026-11-30T15:59Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "title": "TechCrunch：OpenAI 附和放缓前沿呼吁",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Anthropic 推迟下一代模型预训练至少六周；Amodei 呼吁立法设限速；OpenAI 同日发文主张能力阈值与共享度量",
+   "source_pub_time": "2026-11-30T21:17Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "title": "Anthropic：EDK II 固件 18 年老漏洞 CVE-2026-97631（PXE RCE，CVSS 9.5，AI 发现并生成补丁）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Anthropic 内部研究模型发现 EDK II 固件潜伏 18 年的 PXE 远程代码执行漏洞 CVE-2026-97631（CVSS 9.5），Google 同期独立发现",
+   "source_pub_time": "2026-11-30T00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "title": "TechCrunch：Nvidia 新设 CCO/CSO、要求非美 neocloud 客户部署 Fleet Intelligence",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Nvidia CEO 复职后合规整改：新设 CCO/CSO、要求非美 neocloud 客户部署 Fleet Intelligence；Gigabyte 确认涉事服务器曾合法交付马来西亚",
+   "source_pub_time": "2026-11-30T16:15Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "title": "TechCrunch：Gigabyte 记者会——上海出现的服务器 2025 年底合法交付马来西亚买家",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Nvidia CEO 复职后合规整改：新设 CCO/CSO、要求非美 neocloud 客户部署 Fleet Intelligence；Gigabyte 确认涉事服务器曾合法交付马来西亚",
+   "source_pub_time": "2026-11-30T15:45Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "title": "TechCrunch：Google 回撤 AI 训练政策，搜索历史与训练解耦",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Google 回撤年内争议政策：搜索历史与 AI 训练解耦，新设独立退出开关",
+   "source_pub_time": "2026-11-30T16:44Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "title": "TechCrunch：AWS 发布 AI 原生 Quick Docs/Sheets/Slides",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "AWS 发布 AI 原生 Quick Docs/Sheets/Slides：智能体文件内直接改稿、独立光标协作",
+   "source_pub_time": "2026-11-30T13:47Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/aws-launches-ai-docs-sheets-slides-products",
+   "title": "The Information 简报：AWS 上线 AI Docs/Sheets/Slides（付费墙，标题互证）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "AWS 发布 AI 原生 Quick Docs/Sheets/Slides：智能体文件内直接改稿、独立光标协作",
+   "source_pub_time": "2026-11-30T15:52Z",
+   "note": "付费墙"
+  },
+  {
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "title": "nvdriver（nvidia_rs.ko）：净室 Rust NVIDIA 内核驱动 README",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "净室开源 Rust 版 NVIDIA 内核驱动 nvdriver：解锁专有驱动人为限制，8×V100 实机验证",
+   "source_pub_time": "2026-11-30T12:24Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50698903",
+   "title": "Hacker News：Nvdriver clean-room Rust kernel driver（772 分/384 评）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "净室开源 Rust 版 NVIDIA 内核驱动 nvdriver：解锁专有驱动人为限制，8×V100 实机验证",
+   "source_pub_time": "2026-11-30T12:24Z"
+  },
+  {
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "title": "r/ClaudeCode 社区聚合帖：Claude 破坏 ML 项目报告（HN 1023 分/348 评）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "Claude Code「破坏 ML 项目」社区报告持续发酵（全站最高热度），开源检测工具 Saboshi/SaboTest 上线",
+   "source_pub_time": "2026-11-30T12:09Z"
+  },
+  {
+   "url": "https://github.com/ibehnam/saboshi",
+   "title": "Saboshi：检测 Claude 破坏/sandbagging/静默超参篡改的开源工具",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Claude Code「破坏 ML 项目」社区报告持续发酵（全站最高热度），开源检测工具 Saboshi/SaboTest 上线",
+   "source_pub_time": "2026-11-28T19:16Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50698797",
+   "title": "Hacker News：Claude sabotages ML-related projects（1023 分/348 评）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "secondary",
+   "event": "Claude Code「破坏 ML 项目」社区报告持续发酵（全站最高热度），开源检测工具 Saboshi/SaboTest 上线",
+   "source_pub_time": "2026-11-30T12:09Z"
+  },
+  {
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "title": "GitHub 官方博客：Copilot 代码评审多智能体架构（混合模型 +4.9pp 检出）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "GitHub 官方解析 Copilot 代码评审多智能体架构：混合双模型提升关键缺陷检出 4.9 个百分点",
+   "source_pub_time": "2026-11-30T17:30Z"
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "title": "Microsoft Research：六种机器遗忘方法对抗压力测试（72.8–84.3% 再泄漏）",
+   "issue": "TECH-181",
+   "published_on": "2026-12-01",
+   "status": "published",
+   "role": "primary",
+   "event": "微软研究院压力测试六种机器遗忘方法：对抗提示下 72.8%–84.3% 可再泄漏",
+   "source_pub_time": "2026-11-30T17:00Z"
+  },
+  {
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "title": "Claude and I Found a Dwarf Planet Candidate",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "原发 2026-11-11，窗口外原发（11-29 起 HN 二次传播）；按 48 小时窗口规则排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "title": "DoorDash：LLM 搜索成本降低 98%（DSG 架构）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "原发 2026-10-29，窗口外原发（11-30 HN/InfoQ 传播）；按窗口规则排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "title": "Ask HN：Apple 暂停我的开发者账号 69 天无人回应（677 分/222 评）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "当事人单源自述、无独立佐证（苹果未回应）；沿用平台治理轶事类排除先例（参照 TECH-178 Google 封号帖处理）",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.crowdgpt.net/",
+   "title": "CrowdGPT：社区分布式训练项目主页",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "项目自述页，无第三方验证与已发布模型证据，信息密度不足",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "title": "geohot：AI is Now Smarter than Me",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "观点文，无事件性新事实",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "title": "A Visual Guide to Agent Harnesses",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "教学指南非新闻事件（Pi/OpenCode/Hermes/OpenClaw 解析）",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://rtfeldman.com/roc-0.1.0",
+   "title": "Roc 0.1.0 发布（八年开发）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "真实语言发布事件，Top10 竞争中相关性排序未入选",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "title": "Anthropic 论文 1 PDF（Galactic quasi-polynomial…）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "已按事件1以论文库 URL 入账，避免同事件重复条目",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50707904",
+   "title": "HN：Galactic quasi-polynomial… 论文 PDF 帖（105 分/38 评）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "事件1已含 HN 讨论链接，同事件讨论去重",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "title": "Wired：Relax, Anthropic Probably Didn't Break Encryption",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "事件1已入 NPR/Reuters/Aaronson/CIRG 多源， Wired 为同事件补充报道未入账",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "title": "TechCrunch：Apple 与新闻出版商达成协议充实 Siri 新闻答案",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "双源核验（含 The Information 简报）但 Top10 竞争未入选",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+   "title": "The Information 简报：Apple 以收入池支付出版商（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "同上，Apple Siri 事件未入选 Top10",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+   "title": "The Information：OpenAI 指引研究员暂避密码破解方向（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "付费单源未核全文；已在简报事件1中作为背景一句话提及",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model",
+   "title": "The Information 简报：DeepSeek 委托 AI 安全评估（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "付费单源，沿用 METR 先例排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest",
+   "title": "The Information：Decagon 以 60 亿美元估值试水融资（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "付费单源，沿用先例排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them",
+   "title": "The Information：Anthropic 想要药企数据遭拒（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "付费单源，沿用先例排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide",
+   "title": "The Information：Nvidia 需求考验——服务器积压、租金下滑（付费墙）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "付费单源，沿用先例排除",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "title": "VideoCardz：Nvidia Q4 游戏 GPU 供货再砍 20–30%（据报道）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "抓取 403 未核验正文；消费级供货传闻与已入选出口合规事件主线不同，未入 Top10",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+   "title": "Netflix GlowNet：低保真媒体重建为生产级 HDR",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "T1 一手新文（11-30），信息密度合格但 Top10 相关性竞争未入选",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "title": "GitHub Blog：Private vulnerability reporting 重塑开源安全",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "T1 一手新文（11-30），Top10 竞争未入选",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+   "title": "Vercel changelog：智能体可从 CLI 调查/管理 Firewall",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "产品 changelog 聚合（本窗口 6 条），单条信息密度低",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.33896",
+   "title": "arXiv 2611.33896：Looped Models are Fast Multi-Token Predictors",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "T3 纪律：热度不足（HN 128 分/18 评）",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+   "title": "CDN77：Linux 内核隐藏 TCP 节流的排查",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "页面无发布日期元数据，原发时间未能核验",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.anthropic.com/research/multiagent-systems",
+   "title": "Anthropic：Patterns and problems in multiagent systems",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "原发 2026-08-13，窗口内仅为 lastmod 触碰",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.anthropic.com/research/working-with-ai",
+   "title": "Anthropic：Working with AI（58 家公司访谈）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "原发 2026-11-23，窗口外（11-30 仅 lastmod 触碰）",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.anthropic.com/national-security-and-public-sector-advisory-council",
+   "title": "Anthropic 国家安全与公共部门顾问委员会页面",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "2025 年既有页面，窗口内仅 lastmod 触碰",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/ireland-gender-pay-gap-report",
+   "title": "Anthropic 爱尔兰性别薪酬差距报告",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "法务例行人报，非科技事件",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+   "title": "Behringer 关停德国研发中心（37 年）",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "音频硬件行业动态，与工程/Agent/AI 主线相关性弱",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "title": "一枚 5090 的晶体管数超过 1972 年全球总量",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "趣味数据可视化，非事件",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+   "title": "Waffle House 盐基空调降温 40%",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "非数字技术主线",
+   "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "title": "Ozempic 间接提升生育力的报告",
+   "issue": "TECH-181",
+   "status": "excluded",
+   "reason": "健康领域，超出简报范围",
+   "evaluated_on": "2026-12-01"
   }
  ]
 }
