@@ -31803,6 +31803,560 @@
    "status": "excluded",
    "reason": "健康领域，超出简报范围",
    "evaluated_on": "2026-12-01"
+  },
+  {
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "title": "NSA：建议立即向后量子密码迁移（保护国家系统）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T15:52Z"
+  },
+  {
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "title": "WireGuard 官方邮件：Post Quantum WireGuard、WireGuard v2 与过渡方案（Jason Donenfeld）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T21:05Z"
+  },
+  {
+   "url": "https://www.openssh.org/pq.html",
+   "title": "OpenSSH 官方 PQC 页：10.1 将对非 PQ 连接发出警告",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "title": "Cloudflare：Post-quantum cryptography is still safe",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-01T01:04Z"
+  },
+  {
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "title": "Filippo Valsorda：What to Make of the NSA Advisory（P-256/X25519 前景重估解读）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50730738",
+   "title": "HN：NSA advises immediate transition to PQC（1496 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T15:52Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50734452",
+   "title": "HN：What to Make of the NSA Advisory（448 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T19:24Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50736464",
+   "title": "HN：Post Quantum WireGuard, WireGuard v2（327 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T21:26Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50734745",
+   "title": "HN：OpenSSH Post-Quantum Cryptography（162 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T19:42Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-to-post-quantum-cryptography-after-ai-findings",
+   "title": "The Information 简报：NSA Advises Immediate Switch to PQC After AI Findings（付费墙）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nsa-pqc-advisory",
+   "source_pub_time": "2026-12-02T22:17Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "title": "TechCrunch：Amazon 发布首个自研开放权重模型 Ergo（1.1T 参数；AWS 芯片副总裁专访一手）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "amazon-ergo-open-weights",
+   "source_pub_time": "2026-12-01T17:45Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50718402",
+   "title": "HN：Amazon Ergo: A fast, cost-effective open-weights model（1774 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "amazon-ergo-open-weights",
+   "source_pub_time": "2026-12-01T17:52Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model",
+   "title": "The Information 简报：Amazon Launches Open-Weight AI Model（付费墙，标题互证）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "amazon-ergo-open-weights",
+   "source_pub_time": "2026-12-01T21:03Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50718410",
+   "title": "HN：Amazon releases its first open-weight model, Ergo（177 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "amazon-ergo-open-weights",
+   "source_pub_time": "2026-12-01T17:52Z"
+  },
+  {
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI：与 AWS 在 re:Invent 扩大合作（Cyber 模型上 Bedrock、Daybreak、$25M credits）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "aws-reinvent-claude-onprem-openai",
+   "source_pub_time": "2026-12-01T16:30Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "title": "TechCrunch：AWS 让 Claude 首次可本地部署（AI Factories + Bedrock + Nitro v7）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "aws-reinvent-claude-onprem-openai",
+   "source_pub_time": "2026-12-02T14:00Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/aws-helps-openai-and-anthropic-models-run-in-private-data-centers",
+   "title": "The Information 简报：AWS Helps OpenAI and Anthropic Models Run in Private Data Centers（付费墙）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "aws-reinvent-claude-onprem-openai",
+   "source_pub_time": "2026-12-02T22:18Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-system-that-boosts-ai-response-times",
+   "title": "The Information 简报：AWS Unveils New Trainium3 Chip System（付费墙）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "aws-reinvent-claude-onprem-openai",
+   "source_pub_time": "2026-12-01T20:30Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "title": "Anthropic：Finding logic bugs without general-purpose bug oracles（Caliptra/macOS/eBPF/Rust 编译器 0-day）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "anthropic-logic-bugs",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "DeepMind：CellGemma 预测细胞响应加速癌症研究",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "cellgemma",
+   "source_pub_time": "2026-12-01T17:01Z"
+  },
+  {
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "title": "CellGemma 模型页",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "cellgemma",
+   "source_pub_time": "2026-12-01T17:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50726701",
+   "title": "HN：CellGemma（560 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "cellgemma",
+   "source_pub_time": "2026-12-02T08:41Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50717614",
+   "title": "HN：CellGemma 博客帖（303 分）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "cellgemma",
+   "source_pub_time": "2026-12-01T17:06Z"
+  },
+  {
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "title": "Perplexity 事后报告：击退自主 AI 攻击者（Cairn harness；峰值 13 分钟 4.8 万请求）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "perplexity-autonomous-attacker",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "title": "TechCrunch：Perplexity caught an autonomous AI hacker",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "perplexity-autonomous-attacker",
+   "source_pub_time": "2026-12-02T19:29Z"
+  },
+  {
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880/",
+   "title": "NextPlatform：Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-02T00:46Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "title": "TechCrunch：SpaceX 计划每年发射 190 亿美元芯片上天",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-01T21:31Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "title": "TechCrunch：黄仁勋国会听证实录",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-02T16:55Z"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "title": "NPR：Lawmakers describe 'willful blindness' by Nvidia's Huang",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-02T16:47Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "title": "TechCrunch：黄仁勋风波时间线",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-01T23:45Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-cfo-export-controls-wont-affect-revenue-growth-projection",
+   "title": "The Information 简报：Nvidia CFO 称出口管制不影响营收预期（付费墙）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-01T23:07Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-for-ai-training",
+   "title": "The Information：Nvidia 桌面芯片成为中国 AI 训练退路（付费墙）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-spacex-orbital-hearing",
+   "source_pub_time": "2026-12-02T16:30Z"
+  },
+  {
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "title": "Mistral：Keyrings/TextOrca 免失真水印与检测器（91–95% @0.1% FPR；机器校验证明）",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "mistral-watermark",
+   "source_pub_time": "2026-12-02T10:46Z"
+  },
+  {
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "title": "Mistral：生成式 AI 透明度的内容真实性与检测工具",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "mistral-watermark",
+   "source_pub_time": "2026-12-02T10:43Z"
+  },
+  {
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "OpenAI：Bringing dots to more people in ChatGPT",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "openai-dots-plus",
+   "source_pub_time": "2026-12-02T00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "title": "TechCrunch：OpenAI rolls out Dots agent to ChatGPT Plus",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "secondary",
+   "event": "openai-dots-plus",
+   "source_pub_time": "2026-12-02T14:35Z"
+  },
+  {
+   "url": "https://shopify.engineering/webmcp",
+   "title": "Shopify Engineering：Shipping WebMCP tools in storefronts and Checkout",
+   "issue": "TECH-187",
+   "published_on": "2026-12-03",
+   "status": "published",
+   "role": "primary",
+   "event": "shopify-webmcp",
+   "source_pub_time": "2026-12-01T18:39Z"
+  },
+  {
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "OpenAI 经济研究：前沿智能的需求（企业用户前沿模型请求 3.5x）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "T1 真实窗口内新发布；数据报告类，名额竞争未入选 Top10",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI 与 Salesforce 扩大合作",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "真实窗口内新发布；企业合作类，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+   "title": "DeepMind：Antigravity 科学数据治理与引文核验",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "真实窗口内新发布；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://scale.com/blog/hardening-nemotron-at-the-model-layer",
+   "title": "Scale：Hardening Nemotron at the model layer（12-01）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "T1 真实窗口内新发布；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://github.blog/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "title": "GitHub Blog：AI 代码增多时如何安全构建（12-02）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "T1 真实窗口内新发布；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+   "title": "Stripe：managed stablecoin card program（12-02）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "T1 真实窗口内新发布；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "title": "Mistral：GLM-5.4 day-zero 上线 Mistral Cloud",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "GLM-5.4 本体 11-23 发布（窗口外、HN 1189 分已广泛覆盖）；day-zero 分发信号，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "title": "Anthropic：Wellbeing and AI use（2,000 用户研究，12-02）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "T1 真实窗口内新发布；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "title": "TechCrunch：Sanders 称 AI 为国家紧急状态",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内；政策表态类，工程相关度低于入选项，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "title": "TechCrunch：Gray Swan 评测 OpenAI/Anthropic 智能体作弊率最低（GPT-6.2 Astra 0.8%）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内；第三方评测，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "title": "Dwarkesh：Anthropic and OpenAI should release their secret internal models（HN 437 分）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内高热度观点文；评论类不作为新闻本体，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "title": "HN：The bitter lesson ate your AI factory（334 分）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内观点文；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "title": "ATProto 私有数据协议 Spaces 公测（HN 403 分）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内；协议infra类，名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "title": "TechCrunch：破产 Character.AI 拟 1000 万美元出售用户数据",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "窗口内；名额竞争未入选",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/exclusive-openai-has-held-talks-to-buy-ai-agent-startup-cowboy-labs",
+   "title": "The Information 独家：OpenAI 洽购 AI Agent 创业公司 Cowboy Labs（付费墙）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "付费墙单源传闻，沿用先例排除（无法核验全文）",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/googles-gemini-becomes-hottest-distillation-target-in-china-after-rivals-crack-down",
+   "title": "The Information：Gemini 成为中国最热蒸馏目标（付费墙）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "付费墙单源，沿用先例排除",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-in-talks-to-put-its-jalapeno-ai-chips-in-sb-energy-data-center",
+   "title": "The Information：OpenAI 洽谈 Jalapeño 芯片入 SB Energy 数据中心（付费墙）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "付费墙单源，沿用先例排除",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "title": "HN：Warren Buffett has died（2069 分）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "非科技新闻，超出简报范围",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.anthropic.com/news/redeploying-fable-5",
+   "title": "Anthropic：Redeploying Claude Fable 5",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "datePublished 2026-06-30；12-02 sitemap lastmod 为站点导航更新触碰，非新发布",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+   "title": "Anthropic：Fable 5 cyber safeguards 与越狱框架",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "datePublished 2026-07-02；sitemap 触碰非新发布",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+   "title": "Anthropic：Introducing the Anthropic Cyber Mission",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "datePublished 2026-10-08；sitemap 12-02 批量触碰非新发布",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+   "title": "Anthropic 经济指数 Sonnet 3.7 洞察（12-01 sitemap 触碰）",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "旧报告页；12-01T13:2x 研究索引结构调整触碰非新发布",
+   "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+   "title": "Vercel changelog：MCP 运行 AI Gateway 模型",
+   "issue": "TECH-187",
+   "status": "excluded",
+   "reason": "changelog 群（窗口内 11 条），单条信息密度低整体排除；作为 Ergo/GLM-5.4 分发旁证",
+   "evaluated_on": "2026-12-03"
   }
  ]
 }

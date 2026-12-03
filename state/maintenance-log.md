@@ -634,3 +634,10 @@
   - T3：arxiv 三分类周一正常批量；Looped Models（HN 128 分）热度不足，纪律 0 入选；hf_papers 本轮不可达。
 - config/sources.json 本轮无改动：未重写、未生成备份（规则：无改动不产生同内容备份）。
 - 维护决定：无降级、无恢复、无入口迁移、无新增来源。
+
+## 2026-12-03（TECH-187）
+
+- 采集：24 个启用来源全部完成（HTTP 200）；上轮 4 个超时/受限来源（mistral、meta_ai、airbnb、hf_papers）本轮全部恢复，netflix 改用 feed/ 尾斜杠成功。无新增连续失败。
+- 产出：窗口（2026-12-01T00:00Z 起 48h）Top10 全部选满；processed-urls 新增 60 条（37 published / 23 excluded）。
+- 维护决定：config/sources.json 本轮无需改动（无连续 3 次探测失败来源、无 30 日无产出来源、无可验证新来源满足 3 条独立热点引用门槛），未修改、未生成备份。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测（候选不纳入常规采集）。
