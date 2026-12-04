@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01",
+ "updated_at": "2026-12-04",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -32357,6 +32357,488 @@
    "status": "excluded",
    "reason": "changelog 群（窗口内 11 条），单条信息密度低整体排除；作为 Ergo/GLM-5.4 分发旁证",
    "evaluated_on": "2026-12-03"
+  },
+  {
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "title": "Cloudflare 博客：Project Quantum Leap，全面 PQC 提前至 2027",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T12:13Z"
+  },
+  {
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "OpenAI：八大科技公司 PQC 联合声明（含 Anthropic/Apple/Google/Microsoft 等）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-02T08:00Z"
+  },
+  {
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "title": "Anthropic：PQC 联合声明签署页",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T23:14Z"
+  },
+  {
+   "url": "https://stripe.com/blog/pqc",
+   "title": "Stripe 博客：年底前 API/控制台支持 PQC 密钥交换",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T00:00Z"
+  },
+  {
+   "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+   "title": "Vercel：对 NSA PQC 指引的响应",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T05:00Z"
+  },
+  {
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "title": "Tailscale：v1.106 上线 PQC 密钥交换",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T18:29Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50744609",
+   "title": "HN：Cloudflare fully post-quantum in 2027（727 分）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "pqc-execution-wave",
+   "source_pub_time": "2026-12-03T12:26Z"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+   "title": "Anthropic：Claude Science 科研工作台 beta（changelog 12-03）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "claude-science",
+   "source_pub_time": "2026-12-03T23:47Z"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "title": "Mistral：Crash Dynamics（Crashtral）物理基础模型，2027-01 开放权重",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "mistral-crashtral",
+   "source_pub_time": "2026-12-03T12:00Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.04257",
+   "title": "arXiv 2612.04257：Crashtral 论文",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "mistral-crashtral",
+   "source_pub_time": "2026-12-03T12:00Z"
+  },
+  {
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "title": "Cognition 官方博客：$3B 融资 @ $78B 估值",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "cognition-78b",
+   "source_pub_time": "2026-12-03T20:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "title": "TechCrunch：Cognition 三个月估值 48B→78B",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "cognition-78b",
+   "source_pub_time": "2026-12-03T21:43Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation",
+   "title": "The Information：Cognition 融资简报",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "cognition-78b",
+   "source_pub_time": "2026-12-03T23:47Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture",
+   "title": "The Information：Meta 拟租 Crux AI（Blackstone-Alphabet）TPU",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "meta-tpu-crux",
+   "source_pub_time": "2026-12-03T00:29Z"
+  },
+  {
+   "url": "https://www.moneycontrol.com/news/business/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture-14094459.html",
+   "title": "Moneycontrol（Bloomberg 通稿）：Meta 近 375MW TPU 五年租约",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "meta-tpu-crux",
+   "source_pub_time": "2026-12-02T16:00Z"
+  },
+  {
+   "url": "https://www.siliconreport.com/meta-nears-deal-to-lease-about-375mw-of-google-tpus-bloomberg-reports",
+   "title": "Silicon Report：375MW/五年/占 Crux 明年 500MW 的 75%",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "meta-tpu-crux",
+   "source_pub_time": "2026-12-03T00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "title": "TechCrunch：黄仁勋听证自述 11-12 主动辞职、11 天后复职",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "huang-senate-hearing",
+   "source_pub_time": "2026-12-03T17:36Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "title": "TechCrunch：黄仁勋把走私漏洞归因供应链泄漏",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "huang-senate-hearing",
+   "source_pub_time": "2026-12-03T19:52Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "title": "TechCrunch：黄仁勋解释 2025-06 封禁 Megaspeed",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "huang-senate-hearing",
+   "source_pub_time": "2026-12-03T16:40Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-in-doubt",
+   "title": "The Information：前后不一陈述令出口合规存疑",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "huang-senate-hearing",
+   "source_pub_time": "2026-12-03T22:47Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+   "title": "The Information：Tesla 取消车载 AI4.5 芯片",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "tesla-ai45-cancel",
+   "source_pub_time": "2026-12-03T00:28Z"
+  },
+  {
+   "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+   "title": "Electrek：AI4.5 取消细节（内存带宽、AI5 让位 Optimus）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "tesla-ai45-cancel",
+   "source_pub_time": "2026-12-03T16:10Z"
+  },
+  {
+   "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+   "title": "TrendForce：评估 Intel 代工作备份",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "tesla-ai45-cancel",
+   "source_pub_time": "2026-12-03T00:00Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "title": "Anthropic Research：蜜标+推理钩子截停 93% 智能体逃逸",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "anthropic-honeytokens",
+   "source_pub_time": "2026-12-03T16:05Z"
+  },
+  {
+   "url": "https://github.com/anthropics/honeytokens",
+   "title": "GitHub：anthropics/honeytokens 开源 Rust 实现",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "anthropic-honeytokens",
+   "source_pub_time": "2026-12-03T16:05Z"
+  },
+  {
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "OpenAI：How we measure alignment（静态评测/生产观测/对抗审计）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "openai-alignment-measurement",
+   "source_pub_time": "2026-12-03T12:00Z"
+  },
+  {
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "title": "MiniMax-M4 官方仓库与技术报告：2.74T MoE / 66B 激活 / 1M 上下文",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "primary",
+   "event": "minimax-m4",
+   "source_pub_time": "2026-12-03T15:52Z"
+  },
+  {
+   "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+   "title": "Vercel changelog：MiniMax M4 上线 AI Gateway",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "minimax-m4",
+   "source_pub_time": "2026-12-03T00:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50747624",
+   "title": "HN：MiniMax-M4 发布（382 分）",
+   "issue": "TECH-190",
+   "published_on": "2026-12-04",
+   "status": "published",
+   "role": "secondary",
+   "event": "minimax-m4",
+   "source_pub_time": "2026-12-03T15:52Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "title": "Anthropic Research：AI 与 2026 中期选举",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "真实新研究（12-03 19:05 触碰），主题为选举完整性，工程/Agent 相关性低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "title": "GitHub Blog：AI 写代码时代如何安全构建",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "行业观点文（12-02 18:30），非产品/研究新发布",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://shopify.engineering/treewalker",
+   "title": "Shopify Engineering：TreeWalker 行/树去冗余计算",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "工程实践文（12-02 14:22），密度低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://shopify.engineering/bfcm-skate-game",
+   "title": "Shopify Engineering：2026 BFCM 滑板游戏",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "工程实践文（12-02 16:22）",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on",
+   "title": "Sierra：Agent 底座 Pinecone 演进",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "供应商工程案例（12-03 20:36）",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "title": "Cloudflare：Varlock 加入 Cloudflare",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "收购动态（12-02 14:00），密度低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://vercel.com/blog/ai-sdk-7-1",
+   "title": "Vercel：AI SDK 7.1",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "SDK 版本发布（12-03），密度低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+   "title": "Vercel changelog：MAI-Transcribe-2.5 上线 Gateway",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "changelog 群",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+   "title": "Vercel changelog：构建初始化提速 14s",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "changelog 群",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+   "title": "Vercel changelog：CDN 框架缓存绕过规则",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "changelog 群",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "title": "OpenEuroLLM：Prelude 9B 欧盟开放模型首发",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "T3 高热度模型发布（HN 750 分）；9B base 未后训练，工程影响评估低于 MiniMax-M4，未入 Top10",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "title": "TechCrunch：OpenAI 与 SpaceX 新约后恢复 Cursor 供应",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "cursor-spacex 事件族的后续报道（主事件已发布），不单列",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "title": "TechCrunch：Instagram 收紧未标注 AI 内容",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "平台政策动态",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "title": "TechCrunch：Ora 融 7500 万美元做 Agent Web",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "融资动态，密度低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "title": "TechCrunch：Aikido 估值 40 亿美元",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "融资动态",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "title": "TechCrunch：Motional 拉斯维加斯全无人运营",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "Robotaxi 运营动态",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "title": "Raschka：开放权重模型落后多远",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "分析随笔（HN 470 分）",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://ai-killchain.airwars.org",
+   "title": "Airwars：AI 链式攻击叙事演示",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "叙事性演示项目（HN 531 分），非新闻事件",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+   "title": "The Information：Gemini 成中国最热蒸馏目标",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "付费墙独家，单一信源，未能多源互证",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-developers-renting-servers-need",
+   "title": "The Information：AI 开发商转租闲置服务器",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "行业动态（算力转租），密度低于入选线",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
+   "title": "The Information：OpenAI 洽购 Cowboy Labs",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "洽谈传闻，未成交",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/why-snowflake-is-winning-the-ai-trade-salesforce",
+   "title": "The Information：Snowflake 与 Salesforce 的 AI 叙事分化",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "财报/市场分析群（含 12-02 两条 briefings），非工程事件",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "title": "OpenAI 客户案例：Intuit NightFalcon",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "客户案例群（含 Leave a Nest、Pillsbury），非新能力发布",
+   "evaluated_on": "2026-12-04"
+  },
+  {
+   "url": "https://www.anthropic.com/glasswing",
+   "title": "Anthropic：Glasswing 页面",
+   "issue": "TECH-190",
+   "status": "excluded",
+   "reason": "产品页 sitemap 触碰簇，非新发布",
+   "evaluated_on": "2026-12-04"
   }
  ]
 }

@@ -641,3 +641,12 @@
 - 产出：窗口（2026-12-01T00:00Z 起 48h）Top10 全部选满；processed-urls 新增 60 条（37 published / 23 excluded）。
 - 维护决定：config/sources.json 本轮无需改动（无连续 3 次探测失败来源、无 30 日无产出来源、无可验证新来源满足 3 条独立热点引用门槛），未修改、未生成备份。
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测（候选不纳入常规采集）。
+
+
+## 2026-12-04（TECH-190）采集健康与维护
+
+- 采集：25 个启用来源全部按清单入口访问，全部 HTTP 200（RSS/Atom 17、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；窗口 2026-12-02T00:05Z 起 48 小时。
+- 窗口内产出：T1 真实新发布 10 条候选事件入账（PQC 执行波、Claude Science、Crashtral、Cognition、Meta TPU、Huang 听证、Tesla AI4.5、honeytokens、alignment 度量、MiniMax-M4）；30 条评估后排除（changelog/客户案例/动态类，逐条见 state/processed-urls.json）。
+- 单源 0 产出（deepmind/msresearch/netflix/airbnb/scale/cursor/a16z/meta_ai 窗口内无新文、hf_papers 日期粒度窗口外）：按规则不降级、记录健康状态。
+- 维护决定：config/sources.json 无改动（无来源达到降级阈值，无替代入口变化，无满足纳入条件的新来源）；故不生成备份、不重写展示版。
+- 台账更新：processed-urls.json +29 published / +24 excluded；source-health.json 25 源覆盖为最新采集结果；daily-runs.json 追加 2026-12-04 发布记录（简报 reports/digest-2026-12-04.md，10 条）。
