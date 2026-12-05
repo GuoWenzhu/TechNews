@@ -650,3 +650,10 @@
 - 单源 0 产出（deepmind/msresearch/netflix/airbnb/scale/cursor/a16z/meta_ai 窗口内无新文、hf_papers 日期粒度窗口外）：按规则不降级、记录健康状态。
 - 维护决定：config/sources.json 无改动（无来源达到降级阈值，无替代入口变化，无满足纳入条件的新来源）；故不生成备份、不重写展示版。
 - 台账更新：processed-urls.json +29 published / +24 excluded；source-health.json 25 源覆盖为最新采集结果；daily-runs.json 追加 2026-12-04 发布记录（简报 reports/digest-2026-12-04.md，10 条）。
+
+## 2026-12-05（TECH-193）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-03T00:05Z 起 48 小时）；无不可达、无解析失败、无新增付费墙变化。
+- 来源清单：**无改动**。无来源触发连续失败降级（全部单轮成功）；无来源触发 30 个成功日无产出降级；无新来源满足纳入条件（T2 中引用线索：Superlogical Rex 经 HN 1069 分出现，但为单一产品发布、非 3 条独立热点引用，维持候选观察不纳入）。config/sources.json 不重写、不备份。
+- 备选入口核验：无变化（meta_ai/scale/cursor/a16z HTML 入口均 200 可解析；mistral/sierra/theinformation/shopify 已迁移 feed 正常）。
+- 健康证据：state/source-health.json 已覆盖为本轮结果（items_in_window 合计约 1110，其中 arXiv 971 条按 T3 规则不做全量）。

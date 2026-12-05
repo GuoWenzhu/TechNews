@@ -1,35 +1,35 @@
 {
  "version": 1,
  "note": "TechNews 来源健康台账：每次运行覆盖为最新一次采集结果；连续计数与维护决定见 rules/collection.md 与 maintenance-log.md",
- "last_run": "2026-12-04T00:25Z",
- "issue": "TECH-190",
+ "last_run": "2026-12-05T00:25Z",
+ "issue": "TECH-193",
  "sources": {
   "anthropic_news": {
    "tier": "T1",
    "status": "ok",
    "method": "sitemap+页面核验",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "items_in_window": 31,
-   "items_published": 2,
-   "notes": "200（sitemap 606 URL，31 条窗口内 lastmod）；02:29/03:00/17:21 产品页触碰簇按既往同模式排除；真实新发布：claude-science-ai-workbench（12-03 23:47，事件2 primary）、joint-statement-post-quantum-cryptography（事件1 secondary）、research/honeytokens 与 2026-midterms（计入 research）；官网页面 changelog 核验 Claude Science 为 12-03 上线"
+   "items_in_window": 8,
+   "items_published": 0,
+   "notes": "200（sitemap 607 URL，8 条窗口内 lastmod）；claude-science-ai-workbench（TECH-190 已发布，12-04 19:59 页面触碰）；joint-statement（TECH-190 已发布）；claude-corps/glasswing 17:21 同秒产品页触碰簇排除；新增真实内容仅 research/measuring-capabilities-pacing-frontier（计入 research 源）"
   },
   "anthropic_research": {
    "tier": "T1",
    "status": "ok",
    "method": "sitemap+页面核验",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "items_in_window": 5,
+   "items_in_window": 4,
    "items_published": 1,
-   "notes": "窗口内 5 条 lastmod：honeytokens（12-03 16:05，事件8 primary，页面全文核验）、finding-logic-bugs（12-02，TECH-187 已发布）、2026-midterms（排除）、accelerating-scientific-research（排除）、wellbeing-ai-use（12-02 触碰，TECH-187 已评估）"
+   "notes": "200；measuring-capabilities-pacing-frontier（12-04 19:19，事件2 primary，页面全文核验：Kaplan 署名回应 Pachocki 提案）；honeytokens/2026-midterms（TECH-190 已发布/已排除）；team/economics 团队页排除"
   },
   "openai": {
    "tier": "T1",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://openai.com/news/rss.xml",
-   "items_in_window": 7,
+   "items_in_window": 5,
    "items_published": 2,
-   "notes": "200（feed 1444 条）；窗口内 7 条：how-we-measure-alignment（事件9 primary）、joint-statement-post-quantum-cryptography（事件1 secondary）、3 条客户案例（排除）、2 条 TECH-187 已发布"
+   "notes": "200（feed 1446 条）；sierra-internal-ai-codex（事件8 primary）与 expanding-ai-access-california-government（评估后位次排除）入账；pillsbury/intuit 客户案例排除；how-we-measure-alignment（TECH-190 已发布）"
   },
   "deepmind": {
    "tier": "T1",
@@ -38,7 +38,7 @@
    "entry_used": "https://deepmind.google/blog/rss.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 100 条，最新 12-01T17:01 在窗口外）；CellGemma 已于 TECH-187 发布"
+   "notes": "200（feed 100 条，最新 12-01T17:01 在窗口外）"
   },
   "meta_ai": {
    "tier": "T1",
@@ -47,7 +47,7 @@
    "entry_used": "https://research.meta.ai/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 256KB，页面可解析）；博客列表最新 2026-11-09，窗口内无新文"
+   "notes": "200（HTML 257KB，页面可解析）；无窗口内新文"
   },
   "msresearch": {
    "tier": "T1",
@@ -63,9 +63,9 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://mistral.ai/rss.xml",
-   "items_in_window": 4,
-   "items_published": 1,
-   "notes": "200（feed 100 条）；窗口内 4 条：mistral-crash-dynamics（事件3 primary）、content-authenticity（排除）、glm-5-4 与 keyrings-textorca（TECH-187 已发布）"
+   "items_in_window": 1,
+   "items_published": 0,
+   "notes": "200（feed 100 条）；mistral-crash-dynamics（TECH-190 已发布，本窗重叠段）"
   },
   "sierra": {
    "tier": "T1",
@@ -74,25 +74,25 @@
    "entry_used": "https://sierra.ai/rss.xml",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "200（feed 151 条）；evolving-pinecone（12-03 20:36）排除"
+   "notes": "200（feed 151 条）；evolving-pinecone（TECH-190 已评估排除；同故事今日经 OpenAI 官方案例页以一手数据发布）"
   },
   "scale": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://scale.com/blog",
-   "items_in_window": 0,
+   "items_in_window": 2,
    "items_published": 0,
-   "notes": "200（HTML 187KB）；列表无窗口内新文可核验"
+   "notes": "200（HTML 187KB，页面内嵌 JSON 日期可核验）；simpson-thacher 客户案例与 scale-at-gtc-dc 活动回顾（12-03）均排除"
   },
   "github": {
    "tier": "T1",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://github.blog/feed/",
-   "items_in_window": 1,
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；AI 安全观点文排除"
+   "notes": "200（feed 10 条，最新 12-02T18:30 在窗口外）"
   },
   "shopify": {
    "tier": "T1",
@@ -100,8 +100,8 @@
    "method": "rss/atom",
    "entry_used": "https://shopify.engineering/blog.atom",
    "items_in_window": 2,
-   "items_published": 0,
-   "notes": "200（feed 444 条）；TreeWalker 与 BFCM 滑板游戏 2 条工程文排除"
+   "items_published": 1,
+   "notes": "200（feed 446 条）；option-standardization（事件9 primary）；bfcm-war-room 工程文化文排除"
   },
   "netflix": {
    "tier": "T1",
@@ -126,18 +126,18 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://stripe.com/blog/feed.rss",
-   "items_in_window": 1,
-   "items_published": 1,
-   "notes": "200；blog/pqc（12-03）入账事件1 secondary"
+   "items_in_window": 0,
+   "items_published": 0,
+   "notes": "200（feed 10 条，最新 12-03 在窗口外起点附近）"
   },
   "cloudflare": {
    "tier": "T1",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://blog.cloudflare.com/rss/",
-   "items_in_window": 2,
-   "items_published": 1,
-   "notes": "200；project-quantum-leap（12-03 12:13，事件1 primary，页面 datePublished 核验）；varlock 收购动态排除"
+   "items_in_window": 1,
+   "items_published": 0,
+   "notes": "200；project-quantum-leap（TECH-190 已发布，本窗重叠段 lastmod 12-03T12:13）"
   },
   "vercel": {
    "tier": "T1",
@@ -145,8 +145,8 @@
    "method": "rss/atom",
    "entry_used": "https://vercel.com/atom",
    "items_in_window": 7,
-   "items_published": 2,
-   "notes": "200；pqc-response（事件1 secondary）与 minimax-m4 gateway changelog（事件10 secondary）入账；AI SDK 7.1 与 changelog 群排除"
+   "items_published": 0,
+   "notes": "200；pqc-response（TECH-190 已发布）+ 6 条常规 changelog 排除"
   },
   "cursor": {
    "tier": "T1",
@@ -155,25 +155,25 @@
    "entry_used": "https://cursor.com/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 280KB）；列表最新 joining-spacex（TECH-187 已发布）"
+   "notes": "200（HTML 275KB）；列表无窗口内新文"
   },
   "hn": {
    "tier": "T2",
    "status": "ok",
    "method": "algolia-api",
    "entry_used": "https://hn.algolia.com/api/v1/search_by_date",
-   "items_in_window": 64,
-   "items_published": 0,
-   "notes": "200；>120 分窗口内 64 条，HN 30 前页另取；热点线索已并入事件1（Cloudflare PQC 727 分）、事件10（M4 382 分）；Prelude 9B 750 分与多篇高热评论/随笔评估后排除"
+   "items_in_window": 63,
+   "items_published": 5,
+   "notes": "200；>120 分窗口内 63 条，前页 30 条另取；热点并入事件1（Chrome 502 分/ECC 分析 706 分）、事件5（Qwen4 964 分）、事件10（Rex 1069 分）；P-256 破解传言（Schneier 199 分）与随笔/PSA/趣物 30 余条评估后排除"
   },
   "techcrunch_ai": {
    "tier": "T2",
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
-   "items_in_window": 20,
-   "items_published": 2,
-   "notes": "200；cognition-78b（事件4 secondary）与黄仁勋听证系列（事件6 primary+2 secondary）入账；其余动态类报道排除"
+   "items_in_window": 16,
+   "items_published": 1,
+   "notes": "200；tsmc-arizona（事件4 secondary）入账；黄仁勋听证后续 4 条（事件已发布）与浏览器/并购/融资/专栏 6 条排除"
   },
   "theinformation": {
    "tier": "T2",
@@ -181,8 +181,8 @@
    "method": "rss/atom",
    "entry_used": "https://www.theinformation.com/feed",
    "items_in_window": 20,
-   "items_published": 4,
-   "notes": "200；meta-tpu（事件5 primary）、tesla-ai45（事件7 primary）、huang 出口合规（事件6 secondary）、cognition（事件4 secondary）入账；其余为付费墙简报/传闻/市场分析，逐条排除"
+   "items_published": 5,
+   "notes": "200；ecc-p256-fallout 2 条 + anthropic-pacing 1 条 + nvidia-10q 1 条（事件1/2/3 secondary）入账；Amazon TPU 芯片与 DeepSeek 风险条件 2 条单源付费墙简报未获独立核验排除；其余传闻/分析/人事逐条排除"
   },
   "a16z": {
    "tier": "T2",
@@ -198,7 +198,7 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.AI",
-   "items_in_window": 408,
+   "items_in_window": 419,
    "items_published": 0,
    "notes": "200（常规最新论文流）；按 T3 规则不做全量，本窗无高热度入选"
   },
@@ -207,7 +207,7 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.CL",
-   "items_in_window": 289,
+   "items_in_window": 184,
    "items_published": 0,
    "notes": "200；同上"
   },
@@ -216,9 +216,9 @@
    "status": "ok",
    "method": "rss/atom",
    "entry_used": "https://rss.arxiv.org/rss/cs.LG",
-   "items_in_window": 351,
+   "items_in_window": 368,
    "items_published": 0,
-   "notes": "200；同上；Crashtral 论文经 Mistral 官方发布入账（事件3 secondary）"
+   "notes": "200；同上"
   },
   "hf_papers": {
    "tier": "T3",
@@ -227,7 +227,7 @@
    "entry_used": "https://huggingface.co/api/daily_papers",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；daily papers 按日期粒度（最新 2026-12-02T00:00Z），窗口起点 00:05 之外，无损失"
+   "notes": "200；daily papers 按日期粒度（最新 2026-12-03T00:00Z 在窗口起点边界），无损失；Qwen4-35B-A3B 经 HF 官方仓库直接采集入账"
   }
  }
 }
