@@ -657,3 +657,15 @@
 - 来源清单：**无改动**。无来源触发连续失败降级（全部单轮成功）；无来源触发 30 个成功日无产出降级；无新来源满足纳入条件（T2 中引用线索：Superlogical Rex 经 HN 1069 分出现，但为单一产品发布、非 3 条独立热点引用，维持候选观察不纳入）。config/sources.json 不重写、不备份。
 - 备选入口核验：无变化（meta_ai/scale/cursor/a16z HTML 入口均 200 可解析；mistral/sierra/theinformation/shopify 已迁移 feed 正常）。
 - 健康证据：state/source-health.json 已覆盖为本轮结果（items_in_window 合计约 1110，其中 arXiv 971 条按 T3 规则不做全量）。
+
+## 2026-12-06（TECH-197）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-04T00:00Z 起 48 小时；RSS/Atom 17、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败、无新增付费墙变化。
+- 窗口内产出：10 个事件入选（labs-crypto-joint-statement、dot-autonomous-discovery、openai-four-spheres、freehand-harness、youtube-ai-payouts、bank-forms-pixel-leak、california-ab1609、mmm-bench、nvidia-10q-filing-detail、play-integrity-lockout），简报 reports/digest-2026-12-06.md；processed-urls 新增 27 published / 26 excluded。
+- 窗口边界特例：scale 的 NDM Bench（Scale×CSIS 核政策基准）页面日期 2026-12-03T17:00Z（12-04 01:00 CST），在本窗口起点前约 7 小时，上轮（TECH-193）窗口内亦未达位次线，按窗口纪律排除并入账 excluded（scale 页面内嵌列表日期字段与条目相邻易误读，已核验页面 datePublished）。
+- T3：arXiv 三通道周末空批（skipDays 周六/日正常排程）；hf_papers 最新 12-02 在窗口外；FreeHand（arXiv 2612.02442）原发 12-01 在窗口外、HN 12-05 起 379 分广泛讨论，按"高热度/被广泛讨论"条款收录并标注传播口径。
+- 厂商页更名核验：mistral.ai/products/vibe 页标题现为 "Vibe (formerly Le Chat)"（HN 300 分），无带日期官方公告、feed 无对应条目，事件时间无法核验，评估后排除； thunderbird 官宣维持 TECH-193 排除决定。
+- 维护决定：config/sources.json 本轮无改动（无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 echo.ls/andonlabs/consumerrights.wiki/melurna.com/leginfo.ca.gov/arstechnica.com 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 26 轮正常；sierra（rss.xml）连续第 17 轮正常；theinformation（/feed，Atom）连续第 23 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +27 published / +26 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-06T00:45Z）；daily-runs.json 追加 2026-12-06 发布记录（简报 reports/digest-2026-12-06.md，10 条）。

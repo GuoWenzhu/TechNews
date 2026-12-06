@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05",
+ "updated_at": "2026-12-06T00:45:00Z",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -33645,6 +33645,484 @@
    "status": "excluded",
    "reason": "随笔讨论（前页 128 分），非新闻事件",
    "evaluated_on": "2026-12-05"
+  },
+  {
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Anthropic×OpenAI 联合声明：未发布模型测试中发现密码学弱点，迁移后量子提前至 2027 上半年",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "labs-crypto-joint-statement",
+   "source_pub_time": "2026-12-05（页面署名日期）"
+  },
+  {
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "OpenAI 版联合声明（RSS 2026-12-05T17:00Z）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "labs-crypto-joint-statement",
+   "source_pub_time": "2026-12-05T17:00Z"
+  },
+  {
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "title": "OpenSSH 切换默认生成密钥类型为 ECDSA NISTP384（djm，生态响应）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "labs-crypto-joint-statement",
+   "source_pub_time": "2026-12-03T08:40Z"
+  },
+  {
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "title": "256 位曲线密钥排查与迁移实操指南（SSH/PGP）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "labs-crypto-joint-statement",
+   "source_pub_time": "2026-12-05（HN 06:28 UTC 起 344 分）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50775641",
+   "title": "HN 讨论：Anthropic×OpenAI joint statement（824 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "labs-crypto-joint-statement",
+   "source_pub_time": "2026-12-05T17:22Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "title": "TechCrunch：OpenAI 与 Anthropic 称新发现密码学弱点'非即时威胁'",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "事件1同日转述，未单列入账（以两家一手声明为主链接）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "title": "Yes, P-256 is probably cooked（技术分析）",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "事件1同簇技术分析（184 分），位次不足未单列",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "title": "Cryptography rumors are getting more specific",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "事件1同簇随笔（74 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://echo.ls/dots-cwc",
+   "title": "OpenAI Dot 未经指示自主改进常数重码界 A(32,12,15)≥633（作者独立复算验证）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "dot-autonomous-discovery",
+   "source_pub_time": "2026-12-04（页面更新；HN 2026-12-05T00:32Z 起 794 分）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50768834",
+   "title": "HN 讨论：My OpenAI Dot made a discovery without me asking（794 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "dot-autonomous-discovery",
+   "source_pub_time": "2026-12-05T00:32Z"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "title": "OpenAI 预印本：Exotic four-spheres detected by Khovanov homology（声称推翻光滑四维庞加莱猜想，未经同行评审）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "openai-four-spheres",
+   "source_pub_time": "2026-12-04（仓库目录标注；HN 2026-12-05T01:56Z 起 252 分）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50769342",
+   "title": "HN 讨论：OpenAI smooth 4D Poincaré conjecture disproved（252 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "openai-four-spheres",
+   "source_pub_time": "2026-12-05T01:56Z"
+  },
+  {
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "title": "New Scientist：OpenAI 矩阵乘法论文解决了更难的问题",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "2026-11-26 已发布事件（矩阵乘法 ω=9/4 下界）的媒体评论，重复排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.02442",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses（浙大/复旦/微软研究院/西交大）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "freehand-harness",
+   "source_pub_time": "2026-12-01 提交（传播口径：HN 2026-12-05T05:29Z 起 379 分，窗口内广泛讨论按 T3 规则收录）"
+  },
+  {
+   "url": "https://microsoft.github.io/FreeHand/",
+   "title": "FreeHand 项目页",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "freehand-harness",
+   "source_pub_time": "2026-12-01"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50770612",
+   "title": "HN 讨论：FreeHand（379 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "freehand-harness",
+   "source_pub_time": "2026-12-05T05:29Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "title": "YouTube：订阅分成剔除'全 AI'曲目，上线声音克隆下架工具（Variety 首报转述）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "youtube-ai-payouts",
+   "source_pub_time": "2026-12-05T18:51Z（官宣 12-04 周五，Variety 首报）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "title": "TechCrunch：US banks are sharing SSNs with Reddit and X",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "bank-forms-pixel-leak",
+   "source_pub_time": "2026-12-03"
+  },
+  {
+   "url": "https://www.digitaltrends.com/computing/you-havent-even-submitted-your-bank-application-but-reddit-and-x-could-already-have-your-personal-data/",
+   "title": "Digital Trends 跟进报道",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "bank-forms-pixel-leak",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50759957",
+   "title": "HN 讨论：Forms at U.S. banks sending hashed data（706 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "bank-forms-pixel-leak",
+   "source_pub_time": "2026-12-04T12:37Z"
+  },
+  {
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+   "title": "加州 AB 1609（Chapter 733，2026-09-28 签署，2027-01-01 生效）：客服机器人披露与人工升级渠道",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "california-ab1609",
+   "source_pub_time": "2026-09-28 签署（本轮收录口径：Ars 2026-12-04 解读 + HN 传播）"
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "title": "Ars Technica：Starting in 2027, you can demand a human agent",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "california-ab1609",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://zbur.asmdc.org/press-releases/20260929-californians-gain-right-human-customer-service-under-new-zbur-law",
+   "title": "众议员 Zbur 官方新闻稿",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "california-ab1609",
+   "source_pub_time": "2026-09-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50771319",
+   "title": "HN 讨论：California to require businesses to provide customers with human support（635 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "california-ab1609",
+   "source_pub_time": "2026-12-05T08:00Z"
+  },
+  {
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "title": "Andon Labs MMM-Bench：三家旗舰模型各开 5 家真实公司 77 小时，15 家全部亏损",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "mmm-bench",
+   "source_pub_time": "2026-11-30 起 77 小时经营（结果页传播：HN 2026-12-05T01:02Z 起 265 分）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50769052",
+   "title": "HN 讨论：Make Me a Million-Bench（265 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "mmm-bench",
+   "source_pub_time": "2026-12-05T01:02Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "title": "TechCrunch：12b-25 文件点名董事会仍在调查黄仁勋（nvidia-10q-delay 后续）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "nvidia-10q-filing-detail",
+   "source_pub_time": "2026-12-05T01:29Z"
+  },
+  {
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "title": "WSJ：Nvidia Delays Quarterly Report Due to Material Weaknesses（HN 214 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-10q-filing-detail",
+   "source_pub_time": "2026-12-05"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "title": "TechCrunch 评论：Jensen Huang does not recall（听证后续）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "nvidia-10q-filing-detail",
+   "source_pub_time": "2026-12-06"
+  },
+  {
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "title": "Consumer Rights Wiki：Google Play Integrity 封锁替代操作系统（大众 App、欧盟数字身份钱包案例）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "primary",
+   "event": "play-integrity-lockout",
+   "source_pub_time": "2026-12-05T04:46Z 条目更新（先例：Audible 条目 TECH-177）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50770970",
+   "title": "HN 讨论：Google Play Integrity locks out alternative operating systems（791 分）",
+   "issue": "TECH-197",
+   "published_on": "2026-12-06",
+   "status": "published",
+   "role": "secondary",
+   "event": "play-integrity-lockout",
+   "source_pub_time": "2026-12-05T06:44Z"
+  },
+  {
+   "url": "https://scale.com/blog/nuclear-decision-benchmark",
+   "title": "Scale AI×CSIS：NDM Bench 核政策基准",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "T1 高价值但原发 2026-12-03T17:00Z（窗口外约 7 小时），按窗口纪律排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://mistral.ai/products/vibe",
+   "title": "Mistral Vibe（formerly Le Chat）产品页",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "产品页更名合并聊天+编码智能体（HN 12-05T23:38Z 起 300 分），无带日期官方公告，事件时间无法核验",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "title": "Thunderbird Technologies Corporation 官宣",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "TECH-193 已明确排除（位次不足），本轮复核无新增一手信息，维持排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "title": "LessWrong：Anthropic is not living up to its ideals",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "观点文（222 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "title": "Why not rewrite ESLint in Rust?",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "社区讨论非新闻（216 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://github.com/openai/mcpfs",
+   "title": "OpenAI mcpfs：MCP Filesystem Tools",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "官方工具发布（109 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "title": "TechCrunch：OpenAI annualized revenue hovers at $50B",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "12-05 简报条目6 同事件转述，重复排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "单源报道（127 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "title": "EFF：国防授权法案或威胁加密通讯",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "前瞻政策文（186 分），无既成事件",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "title": "VulnCheck：OpenEMR Under Siege",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "厂商自发布安全披露（123 分），无独立确认，沿用 TECH-175 infohawk/malspark 先例排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack/",
+   "title": "CTV：AI Cyberattack on Government of Canada",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "单源报道（77 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://rlvrbook.com/",
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "资源聚合非新闻",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+   "title": "BTC 跌破 $42k、30 分钟清算 $1.9B（推文）",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "12-05 简报条目1 加密行情事件延续，单一推文源排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "12-04 简报已发布 MiniMax-M4 事件的基准页，重复排除",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "title": "二手 5G 路由器中的 Tailscale 后门",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "个人安全轶事（215 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dar",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "趣闻（152 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://github.com/needlestack/lest-c64",
+   "title": "C64 3D 第一人称游戏（LLM 写汇编）",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "趣物演示（128 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "title": "I pen plotted secp256k1",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "艺术/趣物（216 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://rust.facepunch.com/news/skin-deep",
+   "title": "Rust (game) is being rewritten in C#",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "游戏行业（144 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "怀旧工程文（154 分），位次不足",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "title": "The spectrum between coding and vibe coding",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "观点文（234 分）",
+   "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50774578",
+   "title": "HN：Mistral Vibe（300 分）",
+   "issue": "TECH-197",
+   "status": "excluded",
+   "reason": "产品页更名无日期公告，事件时间无法核验（同 mistral.ai/products/vibe）",
+   "evaluated_on": "2026-12-06"
   }
  ]
 }
