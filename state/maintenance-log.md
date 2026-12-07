@@ -669,3 +669,16 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 26 轮正常；sierra（rss.xml）连续第 17 轮正常；theinformation（/feed，Atom）连续第 23 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +27 published / +26 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-06T00:45Z）；daily-runs.json 追加 2026-12-06 发布记录（简报 reports/digest-2026-12-06.md，10 条）。
+
+## 2026-12-07（TECH-200）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-05T00:02Z 起 48 小时；RSS/Atom 17、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败。注：anthropic/shopify/vercel/hf_papers 直连时本机 urllib 报头解析异常（invalid literal for int()），经 curl --compressed 复核均为 200 正常数据，判定为本地库问题而非来源故障。
+- 窗口内产出：10 个事件入选（tencent-hymath-open-math、ai-viral-launch-industry、openssh-composite-pqc、mai-transcribe-2-5、agent-memory-bitter-lesson、nvidia-doj-response、intel-ht-errata、openai-revenue-ads、eff-stop-csam、anything-shutdown），简报 reports/digest-2026-12-07.md；processed-urls 新增 31 published / 58 excluded（另有 18 条 URL 已在册自动跳过；含 Anthropic 15 条 sitemap 触碰逐一核验排除与 HN 60 分桶逐条评估）。
+- 窗口边界特例：EFF 行动文（12-05T00:04:57Z）在窗口起点后约 3 分钟，按窗口内收录；TC OpenAI $50B（12-05T00:14Z）窗口内；int08h P-256 分析（12-04T22:22Z，起点前 1.6h）与 Minisign 2（12-03T23:00Z）按窗口外原发 + HN 传播口径收录并标注；腾讯 HyMath（原发 12-02、中文传播 12-04 均窗口外）经 HN 12-06 起 734 分/280 评论广泛讨论按传播条款收录。
+- Anthropic 口径说明：sitemap 窗口内 15 条 lastmod 触碰全部经页面 datePublished/正文核验为旧文触碰（opus-4-7=2026-04-16、opus-4-8=2026-05-28、fable-5/mythos-5=2026-06-09 等；glasswing 为 2026-04-07 发布、10-06 扩展的既有计划页），非新发布；无遗漏一手发布。
+- 厂商页复评：mistral.ai/products/vibe（HN 481 分）第二次评估仍无带日期公告，维持排除（事件时间无法核验）。
+- T3：arXiv 三通道周日空批（lastBuildDate 12-06T05:00Z，skipDays 正常排程）；hf_papers 窗口内 0 条；窗口内 HN 出现的 arXiv 相关讨论均并入已入选事件或未达入选线。
+- 维护决定：config/sources.json 本轮无改动（25 源全部可达，无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 hy.tencent.ai、tornikeo.com、int08h.com、ecdlp.live、hatchery.build、microsoft.ai、videocardz.com、adweek.com、eff.org、anything.com 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 27 轮正常；sierra（rss.xml）连续第 18 轮正常；theinformation（/feed，Atom）连续第 24 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +31 published / +58 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-07T00:55Z）；daily-runs.json 追加 2026-12-07 发布记录（简报 reports/digest-2026-12-07.md，10 条）。

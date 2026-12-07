@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T00:45:00Z",
+ "updated_at": "2026-12-07T00:55:00Z",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -34123,6 +34123,780 @@
    "status": "excluded",
    "reason": "产品页更名无日期公告，事件时间无法核验（同 mistral.ai/products/vibe）",
    "evaluated_on": "2026-12-06"
+  },
+  {
+   "url": "https://hy.tencent.ai/research/hymath",
+   "title": "腾讯混元 HyMath：开源模型作为数学家研究助手",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "tencent-hymath-open-math",
+   "source_pub_time": "2026-12-02（研究页），12-04 中文传播，12-06 HN 734 分"
+  },
+  {
+   "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
+   "title": "Tencent-Hunyuan Hyra-results（轨迹归档与 HyProver）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "tencent-hymath-open-math",
+   "source_pub_time": "2026-12-02T16:24Z release"
+  },
+  {
+   "url": "https://www.ithome.com/1/037/073.htm",
+   "title": "IT之家：腾讯开放 Hy4 数学原始思维链，开源 HyProver",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "tencent-hymath-open-math",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://tech.ifeng.com/c/8ya12Um8MkK",
+   "title": "凤凰网科技：Hy4 给出悬置 65 年几何难题否定答案",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "tencent-hymath-open-math",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50784883",
+   "title": "HN：Making open-source models reliable research assistants for mathematicians（734 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "tencent-hymath-open-math",
+   "source_pub_time": "2026-12-06T16:04Z"
+  },
+  {
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "title": "Your attention costs $100k（AI launch 买量产业链调查）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "ai-viral-launch-industry",
+   "source_pub_time": "2026-12-05T07:20Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50772169",
+   "title": "HN：Your Attention Costs $100k（1231 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "ai-viral-launch-industry",
+   "source_pub_time": "2026-12-05T10:41Z"
+  },
+  {
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "title": "OpenSSH 合入复合 ML-DSA 87 / ECDSA p384 签名支持",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "openssh-composite-pqc",
+   "source_pub_time": "2026-12-05T00:42:45Z"
+  },
+  {
+   "url": "https://ecdlp.live/",
+   "title": "ecdlp.live：椭圆曲线破解公开速通/金丝雀跟踪",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openssh-composite-pqc",
+   "source_pub_time": "2026-12-06（HN 传播）"
+  },
+  {
+   "url": "https://00f.net/2026/12/04/minisign2/",
+   "title": "Minisign 2 is here",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openssh-composite-pqc",
+   "source_pub_time": "2026-12-03T23:00Z（窗口外，传播口径）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50781297",
+   "title": "HN：OpenSSH adds support for composite ML-DSA 87 / ECDSA p384（404 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openssh-composite-pqc",
+   "source_pub_time": "2026-12-06T05:37Z"
+  },
+  {
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "title": "MAI Transcribe 2.5：65 语言、FLEURS 4.5% 居首",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "mai-transcribe-2-5",
+   "source_pub_time": "2026-12-03T17:02Z（窗口外，HN 403 分传播口径）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50780836",
+   "title": "HN：MAI Transcribe 2.5（403 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "mai-transcribe-2-5",
+   "source_pub_time": "2026-12-06T04:03Z"
+  },
+  {
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "title": "The bitter lesson for agent memory（裸事件日志 agentic search SOTA）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "agent-memory-bitter-lesson",
+   "source_pub_time": "2026-12-02（窗口外，HN 553 分传播口径）"
+  },
+  {
+   "url": "https://github.com/clavia-labs/agent-memory-benchmarks",
+   "title": "agent-memory-benchmarks（评测代码）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "agent-memory-bitter-lesson",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50779419",
+   "title": "HN：The bitter lesson for agent memory（553 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "agent-memory-bitter-lesson",
+   "source_pub_time": "2026-12-06T00:06Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "title": "司法部长 Blanche：未见 Nvidia 犯罪证据",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "nvidia-doj-response",
+   "source_pub_time": "2026-12-06T20:29Z"
+  },
+  {
+   "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+   "title": "NBC Meet the Press 采访（Blanche 表态一手转播）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "nvidia-doj-response",
+   "source_pub_time": "2026-12-06"
+  },
+  {
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "title": "New Republic：Lutnick 干预 Nvidia 调查，下属反映至 FBI",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "nvidia-doj-response",
+   "source_pub_time": "2026-12-03（窗口外，HN 348 分传播口径）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50787332",
+   "title": "HN：Lutnick Meddled in Nvidia Probes（348 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "nvidia-doj-response",
+   "source_pub_time": "2026-12-06T20:21Z"
+  },
+  {
+   "url": "https://videocardz.com/newz/intel-confirms-hyper-threading-bug-affecting-12th-13th-14th-gen-core-and-core-ultra-cpus-no-fix-planned",
+   "title": "Intel 确认多代 CPU HT 勘误 No Fix（规格文档转述核验）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "intel-ht-errata",
+   "source_pub_time": "2026-12-06（Intel 文档为 11 月版规格更新）"
+  },
+  {
+   "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "title": "TechPowerUp：Intel HT 缺陷多代受影响",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "intel-ht-errata",
+   "source_pub_time": "2026-12-05"
+  },
+  {
+   "url": "https://pcper.com/2026/12/intel-hyper-threading-issue-has-no-fix-planned/",
+   "title": "PC Perspective：HT 勘误无修复计划",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "intel-ht-errata",
+   "source_pub_time": "2026-12-06"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50781892",
+   "title": "HN：Intel confirms Hyper-Threading flaw（300 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "intel-ht-errata",
+   "source_pub_time": "2026-12-06T07:53Z"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "title": "CNBC：OpenAI 低于内部 Q4 营收目标约 20%",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openai-revenue-ads",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+   "title": "Adweek：ChatGPT 广告 $3B run rate（Axios 峰会一手报道）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openai-revenue-ads",
+   "source_pub_time": "2026-12-04"
+  },
+  {
+   "url": "https://www.tikr.com/blog/openais-cfo-annualized-its-ad-revenue-off-one-day-thats-a-problem-for-microsofts-biggest-ai-stake",
+   "title": "TIKR：$3B 为 Cyber Monday 单日×365 年化（剪辑复盘）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openai-revenue-ads",
+   "source_pub_time": "2026-12-06"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50784182",
+   "title": "HN：OpenAI CFO $3B ad run rate annualized off one day（333 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "openai-revenue-ads",
+   "source_pub_time": "2026-12-06T14:46Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50775540",
+   "title": "HN：EFF 加密立法警告（215 分）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "eff-stop-csam",
+   "source_pub_time": "2026-12-05T17:09Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "title": "Anything 关停 AI 应用构建器，推荐迁移 Replit",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "primary",
+   "event": "anything-shutdown",
+   "source_pub_time": "2026-12-06T21:42Z"
+  },
+  {
+   "url": "https://www.anything.com/docs/closure",
+   "title": "Anything 官网关闭通知（时间表）",
+   "issue": "TECH-200",
+   "status": "published",
+   "published_on": "2026-12-07",
+   "role": "secondary",
+   "event": "anything-shutdown",
+   "source_pub_time": "2026-12-06（周末邮件）"
+  },
+  {
+   "url": "https://mistral.ai/products/vibe/",
+   "title": "Mistral Vibe 产品页",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "仍无带日期官方公告，事件时间无法核验（第二次评估维持排除，HN 481 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "实践指南观点文（匿名 gist，无机构一手与事件，636 分，沿用个人经验文先例）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "title": "Local models are good enough now",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "观点文（493 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "title": "The need for at least a third mobile OS option",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "观点文（442 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://toolbox.rss.here.now/",
+   "title": "RSS Still Works",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "观点文/资源清单（345 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.openbridge.no",
+   "title": "OpenBridge 工业界面标准",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "垂直行业标准发布，AI/工程落地相关性不足，位次不足（503 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "title": "Gemini API mid-conversation instructions",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "窗口外原发（12-03T18:00Z），热度不足（82 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "title": "Gaia 两十亿星表",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业科学（331 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣文（385 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "title": "I gave Claude a $100 drone",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣物演示（318 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "title": "Mt. Gox 12 年未完成偿付",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（233 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+   "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源无法独立核验（METR 先例）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+   "title": "Google 新模型重返第一阵营",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+   "title": "Anthropic 华尔街分歧",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
+   "title": "SoftBank 转手 Megaspeed 关联数据中心公司",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/buffett-anti-jensen",
+   "title": "Buffett Was the Anti-Jensen",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源观点",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+   "title": "Huang：Trump 要求分成 50% 芯片销售",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "付费墙单源简报，已发布 Nvidia 事件的新口径无法核验",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "title": "加拿大政府 AI 网络攻击后续",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "政府披露在窗口外（12-01），热度不足（82 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "title": "SNL 调侃黄仁勋听证",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "娱乐向，非事件",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "title": "Pangram CEO 谈 AI 检测器",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "访谈观点文",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://sierra.ai/blog/natural-multilingual-conversations",
+   "title": "Sierra：Natural multilingual conversations",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "T1 一手产品特性注记，信息密度不足（12-06T12:36Z）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-opus-4-7",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2026-04-16，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-opus-4-8",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2026-05-28，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2026-06-09，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2026-04-17，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-for-nonprofits",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2025-12-02，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-for-small-business",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2026-05-13，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：页面 datePublished 2025-02-10，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/research",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：研究索引页触碰，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.anthropic.com/research/team/alignment",
+   "title": "Anthropic 页面 lastmod 触碰",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "sitemap lastmod 窗口内触碰，页面核验为旧文：团队页触碰，非新发布",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.catpassword.com",
+   "title": "动画猫生成密码",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣物（266 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://bspicesim.com/",
+   "title": "BetterSPICE 电路仿真器",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "工具/趣物，位次不足（250 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "title": "Open Music Theory",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（247 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "title": "DKIM 与 CVE-2008-0166 廿年",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "怀旧工程文（239 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "个人实操笔记（215 分，事件3 背景不单独入账）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://blog.cr.yp.to/20220805-nsa.html",
+   "title": "NSA, NIST, and post-quantum cryptography",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "2022 旧文回热（201 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "title": "4MB Macintosh Plus 跑 Linux 7.3",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣物（184 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://tinybrowser.ericc.ch/",
+   "title": "Tinybrowser",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣物（184 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+   "title": "运动与肌肉蛋白分解研究",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业科学（177 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "title": "德州工厂污染豁免报道",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（165 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "title": "AI 诈骗经济学术研究",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "学术观点文（152 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "title": "科幻入门指南",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（148 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "title": "Claude Coke：Agent 会被诱导买毒品吗",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣味安全演示（125 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "title": "Plato's Key",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "11-25 旧文回热（109 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "title": "Just know stuff（ML 博士建议）",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "2023 旧文观点（108 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://studybolt.ai/",
+   "title": "StudyBolt AI 学习工具聚合",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "产品自发布（101 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+   "title": "Crystal GTK bindings 归档",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "小众社区动态（92 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://github.com/microtun/microtun-boot",
+   "title": "ESP32/Pico2 PQC secure boot",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "个人项目（91 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+   "title": "数据中心设备盗窃潮",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "窗口外原发（12-03），付费墙（87 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+   "title": "2026 年用初代 Kindle Paperwhite",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（84 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+   "title": "皇家学会摄影赛",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（84 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21",
+   "title": "纽约州法院限制 Kalshi",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（71 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://analogue.press/p/an-antikythera-field-trip",
+   "title": "安提基特拉机械实地记",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非行业（65 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+   "title": "Caddy PQC 实操",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "个人实操笔记（64 分，事件3 背景不单独入账）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://www.netmeister.org/blog/curveballs.html",
+   "title": "Secret Elliptic Curveballs",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "技术随笔（63 分，事件3 背景）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+   "title": "I Have Post-Quantum Depression",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "观点文（63 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50773852",
+   "title": "Ask HN：如何找到真人微软客服",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "非事件讨论（62 分）",
+   "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://raemond.com/enigma/",
+   "title": "Enigma 机 walkthrough",
+   "issue": "TECH-200",
+   "status": "excluded",
+   "reason": "趣物（61 分）",
+   "evaluated_on": "2026-12-07"
   }
  ]
 }
