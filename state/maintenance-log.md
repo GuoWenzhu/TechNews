@@ -682,3 +682,16 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 27 轮正常；sierra（rss.xml）连续第 18 轮正常；theinformation（/feed，Atom）连续第 24 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +31 published / +58 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-07T00:55Z）；daily-runs.json 追加 2026-12-07 发布记录（简报 reports/digest-2026-12-07.md，10 条）。
+
+
+## 2026-12-08（TECH-203）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-06T00:01Z 起 48 小时；RSS/Atom 14、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败。mistral/shopify/vercel/anthropic sitemap 首轮直连异常，经 curl --compressed 复核均为 200 正常数据。
+- 窗口内产出：10 个事件入选（tesla-spacex-merger-cancelled、doordash-breach-274m、nsa-ai-crypto-restrictions、github-copilot-fusion、cohere-transcribe-2、nvidia-mellanox-china-clause、blue-origin-series-a、coreweave-financing-2027、teamviewer-tv-2026-1017、linux-tcp-port-hijack），简报 reports/digest-2026-12-08.md；processed-urls 新增 35 published / 42 excluded（另 10 条 URL 已在册自动跳过；含 HN >60 分桶逐条评估、The Information 付费墙单源评估排除、Anthropic sitemap 触碰核验）。
+- Anthropic 口径说明：sitemap 窗口内 6 条 lastmod 触碰核验——claude-design-anthropic-labs 页面 datePublished 2026-04-17 为旧文触碰（新排除入账）；opus-4-7/4-8、glasswing、joint-statement-cryptography、research/accelerating-scientific-research 均已在册（旧文触碰或已发布事件），无遗漏一手发布。
+- 付费墙口径：The Information 窗口内 13 条中 8 条为付费墙单源（jpmorgan agent 支付、white house、google models、kalshi SCOTUS、letterboxd、permitting、nvidia worsening、anthropic wallstreet），按 METR 先例逐一排除；blue-origin/coreweave 两简讯因官方一手新闻稿/IR 公告核验通过而作为 secondary 收录。
+- T3：arXiv 三通道 12-07 正常批次（cs.AI 339/cs.CL 141/cs.LG 371），无高热度单篇入选；hf_papers 窗口内 0 条。
+- 维护决定：config/sources.json 本轮无改动（25 源全部可达，无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 cohere.com、haveibeenpwned.com、help.doordash.com、teamviewer.com、openwall.com、blueorigin.com、investors.coreweave.com、reuters.com、ft.com、wsj.com 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 28 轮正常；sierra（rss.xml）连续第 19 轮正常；theinformation（/feed，Atom）连续第 25 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +35 published / +55 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-08T00:20Z）；daily-runs.json 追加 2026-12-08 发布记录（简报 reports/digest-2026-12-08.md，10 条）。

@@ -1,44 +1,44 @@
 {
  "version": 1,
  "note": "TechNews 来源健康台账：每次运行覆盖为最新一次采集结果；连续计数与维护决定见 rules/collection.md 与 maintenance-log.md",
- "last_run": "2026-12-07T00:55:00Z",
- "issue": "TECH-200",
+ "last_run": "2026-12-08T00:20:00Z",
+ "issue": "TECH-203",
  "sources": {
   "anthropic_news": {
    "tier": "T1",
    "status": "ok",
-   "method": "sitemap+页面核验",
+   "method": "sitemap",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "items_in_window": 9,
+   "items_in_window": 5,
    "items_published": 0,
-   "notes": "200（sitemap 608 URL，9 条窗口内 lastmod 触碰）；逐一页面核验 datePublished 均为旧文（opus-4-7=2026-04-16、opus-4-8=2026-05-28、fable-5/mythos-5=2026-06-09、design=2026-04-17、nonprofits=2025-12-02、small-business=2026-05-13、safeguards=2026-09-01、claude-corps/glasswing 为 4 月发布 10 月扩展的既有计划页），非新发布，全部 excluded；urllib 头解析异常经 curl 复核正常"
+   "notes": "200；窗口内 5 条 lastmod 触碰：claude-design-anthropic-labs 经页面核验 datePublished 2026-04-17 为旧文（排除），opus-4-7/4-8 与 glasswing、joint-statement-cryptography 均已在册（旧文触碰/已发布），无遗漏一手发布"
   },
   "anthropic_research": {
    "tier": "T1",
    "status": "ok",
-   "method": "sitemap+页面核验",
+   "method": "sitemap",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "items_in_window": 6,
+   "items_in_window": 1,
    "items_published": 0,
-   "notes": "200（同 sitemap）；research 首页、accelerating-scientific-research（2026-01-15）、finding-logic-bugs（2026-12-02）、honeytokens（已发布条目触碰）、economic-index（2025-02-10）、team/alignment 团队页，均为旧文触碰"
+   "notes": "200；accelerating-scientific-research 为 lastmod 触碰，已在册（TECH-200 前核验为旧文）"
   },
   "openai": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://openai.com/news/rss.xml",
-   "items_in_window": 1,
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 1447 条）；joint-statement（12-05 已发布事件）窗口内重叠段"
+   "notes": "200；feed 最新 2026-12-05T09:00Z，窗口外"
   },
   "deepmind": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://deepmind.google/blog/rss.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 100 条，最新 12-01T17:01Z 在窗口外）"
+   "notes": "200；feed 最新 2026-12-01T17:01Z，窗口外"
   },
   "meta_ai": {
    "tier": "T1",
@@ -47,34 +47,34 @@
    "entry_used": "https://research.meta.ai/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 257KB）；页面最新日期 11-09，无窗口内新文"
+   "notes": "200 可解析；页面最新日期 2026-11-09（muse-ember），窗口内无新内容"
   },
   "msresearch": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://www.microsoft.com/en-us/research/blog/feed/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 10 条，最新 11-30T17:00Z）"
+   "notes": "200；feed 最新 2026-11-30T17:00Z，窗口外"
   },
   "mistral": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss-curl",
    "entry_used": "https://mistral.ai/rss.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 100 条，最新 12-03T12:00Z 在窗口外）；products/vibe 本轮 HN 481 分再次评估，页面仍无带日期公告，第二次维持排除"
+   "notes": "200（curl 兜底）；feed 最新 2026-12-03T12:00Z，窗口外"
   },
   "sierra": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://sierra.ai/rss.xml",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "200（feed 152 条）；natural-multilingual-conversations（12-06T12:36Z）一手产品注记，信息密度不足评估后排除"
+   "notes": "200；12-06 natural-multilingual-conversations 评估排除（产品博文）"
   },
   "scale": {
    "tier": "T1",
@@ -83,70 +83,70 @@
    "entry_used": "https://scale.com/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 188KB）；内嵌列表无窗口内新文"
+   "notes": "200 可解析；页面链接无带日期窗口内条目"
   },
   "github": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://github.blog/feed/",
-   "items_in_window": 0,
-   "items_published": 0,
-   "notes": "200（feed 10 条，最新 12-02T18:30Z）"
+   "items_in_window": 1,
+   "items_published": 1,
+   "notes": "200；copilot-fusion 入选发布"
   },
   "shopify": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss-curl",
    "entry_used": "https://shopify.engineering/blog.atom",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 446 条，最新 12-04T16:25Z 在窗口外）；urllib 头解析异常属本机库问题，curl 复核正常"
+   "notes": "200（curl 兜底）；feed 最新 2026-12-04T16:25Z，窗口外"
   },
   "netflix": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://netflixtechblog.com/feed",
-   "items_in_window": 0,
+   "items_in_window": 1,
    "items_published": 0,
-   "notes": "200（feed 10 条，最新 11-30T17:01Z）"
+   "notes": "200；to-catch-an-uplift 评估排除（度量方法文）"
   },
   "airbnb": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://medium.com/feed/airbnb-engineering",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 10 条，最新 11-17T18:01Z）"
+   "notes": "200；feed 最新 2026-11-17，窗口外"
   },
   "stripe": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://stripe.com/blog/feed.rss",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 10 条，最新 12-03T00:00Z 在窗口外）"
+   "notes": "200；feed 最新 2026-12-03，窗口外"
   },
   "cloudflare": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://blog.cloudflare.com/rss/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（feed 20 条，最新 12-03T12:13Z 在窗口外）"
+   "notes": "200；feed 最新 2026-12-03，窗口外"
   },
   "vercel": {
    "tier": "T1",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss-curl",
    "entry_used": "https://vercel.com/atom",
-   "items_in_window": 0,
+   "items_in_window": 2,
    "items_published": 0,
-   "notes": "200（atom 100 条，最新 12-04T21:22Z 在窗口外）；urllib 异常经 curl 复核正常，changelog 类沿用先例"
+   "notes": "200（curl 兜底）；2 条 changelog 评估排除（小更新）"
   },
   "cursor": {
    "tier": "T1",
@@ -155,68 +155,59 @@
    "entry_used": "https://cursor.com/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 275KB）；列表无 12-05+ 日期新文"
-  },
-  "hn": {
-   "tier": "T2",
-   "status": "ok",
-   "method": "algolia-api",
-   "entry_used": "https://hn.algolia.com/api/v1/search_by_date",
-   "items_in_window": 75,
-   "items_published": 10,
-   "notes": "200；>60 分窗口内 75 条（含 >120 桶）；热点并入事件1（HyMath 734）、事件2（买量曝光 1231，窗口最高分）、事件3（OpenSSH 复合签名 404、P-256 分析 402、DLP 传闻 265、ecdlp 205、Minisign2 201）、事件4（MAI 403）、事件5（agent memory 553）、事件6（Lutnick 348）、事件7（Intel HT 300）、事件8（CFO 口径 333）、事件9（EFF 215）；636 分 LLM UI smells 及 493/442/397/345 等观点文、503 OpenBridge、331 Gaia、385 趣文等排除"
-  },
-  "techcrunch_ai": {
-   "tier": "T2",
-   "status": "ok",
-   "method": "rss/atom",
-   "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
-   "items_in_window": 9,
-   "items_published": 2,
-   "notes": "200；blanche（事件6 primary）与 anything-shutdown（事件10 primary）入账；joint statement/YouTube/Jensen 听证/SEC filing 4 条为已发布事件转述重复排除；pangram 访谈、SNL 娱乐向排除"
-  },
-  "theinformation": {
-   "tier": "T2",
-   "status": "ok",
-   "method": "rss/atom",
-   "entry_used": "https://www.theinformation.com/feed",
-   "items_in_window": 9,
-   "items_published": 0,
-   "notes": "200；joint statement 与 nvidia filing 简报为已发布事件重叠；NSA 拟限制 AI 密码学研究、Google 新模型、Anthropic 华尔街、SoftBank/Megaspeed、Buffett、Huang 50% 分成 6 条付费墙单源排除（METR 先例）"
+   "notes": "200 可解析；页面链接无带日期窗口内条目"
   },
   "a16z": {
-   "tier": "T2",
+   "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://a16z.com/ai/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（HTML 838KB）；页面无窗口内带日期新文"
+   "notes": "200 可解析；页面无带日期窗口内新内容"
+  },
+  "techcrunch_ai": {
+   "tier": "T2",
+   "status": "ok",
+   "method": "rss",
+   "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
+   "items_in_window": 11,
+   "items_published": 3,
+   "notes": "200；tesla-spacex-merger-cancelled、nvidia-mellanox-china-clause、cohere-transcribe-2 发布；instinct-doordash/suno/openai-lawsuits/qiz/snl/pangram 排除；doordash-breach 的 TechCrunch 文章经站内搜索补充核验（不在 feed 窗口内）"
+  },
+  "theinformation": {
+   "tier": "T2",
+   "status": "ok",
+   "method": "rss",
+   "entry_used": "https://www.theinformation.com/feed",
+   "items_in_window": 13,
+   "items_published": 2,
+   "notes": "200；blue-origin/coreweave 两简讯作为已发布事件 secondary；kalshi/jpmorgan/white-house/letterboxd/permitting/nvidia-worsening/anthropic-wallstreet/google-models 共 8 条付费墙单源评估排除（其中 2 条已在册跳过）"
   },
   "arxiv_csai": {
    "tier": "T3",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.AI",
-   "items_in_window": 0,
+   "items_in_window": 339,
    "items_published": 0,
-   "notes": "200；周日空批（lastBuildDate 12-06T05:00Z，skipDays 正常排程），按 T3 规则不做全量"
+   "notes": "200；lastBuildDate 12-07T05:00Z；按 T3 规则不做全量，本轮无高热度单篇入选"
   },
   "arxiv_cscl": {
    "tier": "T3",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.CL",
-   "items_in_window": 0,
+   "items_in_window": 141,
    "items_published": 0,
    "notes": "200；同上"
   },
   "arxiv_cslg": {
    "tier": "T3",
    "status": "ok",
-   "method": "rss/atom",
+   "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.LG",
-   "items_in_window": 0,
+   "items_in_window": 371,
    "items_published": 0,
    "notes": "200；同上"
   },
@@ -227,7 +218,16 @@
    "entry_used": "https://huggingface.co/api/daily_papers",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200（50 条）；窗口内 0 条新论文；urllib 异常经 curl 复核正常"
+   "notes": "200；API 返回 50 篇窗口内 0 条"
+  },
+  "hn": {
+   "tier": "T2",
+   "status": "ok",
+   "method": "algolia-api",
+   "entry_used": "https://hn.algolia.com/api/v1/search_by_date",
+   "items_in_window": 83,
+   "items_published": 6,
+   "notes": "200；>60 分窗口内 83 条（含 >120 桶）；热点并入事件：tesla-spacex（FT 299/WSJ 170）、doordash-breach（507）、nsa-ai-crypto（471）、copilot-fusion 经 T1 feed、cohere-transcribe-2（204）、teamviewer（515）、linux-tcp（315）；其余 60+ 分桶逐条评估排除（趣物/观点文/单推/付费墙单源/非科技等 55 条入账）"
   }
  }
 }

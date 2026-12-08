@@ -34897,6 +34897,692 @@
    "status": "excluded",
    "reason": "趣物（61 分）",
    "evaluated_on": "2026-12-07"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "title": "Tesla、SpaceX 确认合并谈判终止（监管文件：估值分歧）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "tesla-spacex-merger-cancelled",
+   "source_pub_time": "2026-12-07T14:09Z"
+  },
+  {
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "title": "FT：Tesla and SpaceX end talks over merger",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "tesla-spacex-merger-cancelled",
+   "source_pub_time": "2026-12-07（周一）"
+  },
+  {
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks",
+   "title": "WSJ：Tesla, SpaceX Call Off Merger Talks",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "tesla-spacex-merger-cancelled",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/spacex-tesla-call-merger-talks",
+   "title": "The Information：SpaceX and Tesla Call Off Merger Talks",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "tesla-spacex-merger-cancelled",
+   "source_pub_time": "2026-12-07T12:50Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50794287",
+   "title": "Hacker News（WSJ 卡片，170 分）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "tesla-spacex-merger-cancelled",
+   "source_pub_time": "2026-12-07T12:18Z（提交）"
+  },
+  {
+   "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+   "title": "DoorDash 官方安全事件 FAQ",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12 上周发布（11 月发现攻击）"
+  },
+  {
+   "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+   "title": "Have I Been Pwned：DoorDash (2026) 数据泄露入库页",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12-07（入库）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "title": "TechCrunch：DoorDash 数据泄露波及超 2.73 亿用户地址",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12-07T14:33Z"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
+   "title": "CNBC/Reuters：2.74 亿邮箱规模确认",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12-07T15:20Z"
+  },
+  {
+   "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+   "title": "The Register：273.9M 邮箱与通知争议",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12-07T17:42Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50795410",
+   "title": "Hacker News（Ask HN，507 分）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "doordash-breach-274m",
+   "source_pub_time": "2026-12-07T14:06Z（提交）"
+  },
+  {
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "title": "Reuters：NSA 拟限制 AI 密码学研究（Raphael Satter）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "nsa-ai-crypto-restrictions",
+   "source_pub_time": "2026-12-06T22:41Z"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+   "title": "CNBC 全文转载 Reuters 报道",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "nsa-ai-crypto-restrictions",
+   "source_pub_time": "2026-12-06T22:41Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50787397",
+   "title": "Hacker News（471 分/487 评论）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "nsa-ai-crypto-restrictions",
+   "source_pub_time": "2026-12-06（HN 20:29 UTC 提交）"
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "title": "GitHub Blog：Copilot Fusion 正式可用（T1）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "github-copilot-fusion",
+   "source_pub_time": "2026-12-07T16:54Z"
+  },
+  {
+   "url": "https://cohere.com/blog/transcribe-2",
+   "title": "Cohere 官方博客：Transcribe 2 / Nano 发布",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "cohere-transcribe-2",
+   "source_pub_time": "2026-12-07（HN 19:49 UTC 提交）"
+  },
+  {
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "title": "Hugging Face：Transcribe 2 权重页",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "cohere-transcribe-2",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "title": "TechCrunch：Cohere 更新开源转写模型并推出 nano 版",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "cohere-transcribe-2",
+   "source_pub_time": "2026-12-07T14:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50799662",
+   "title": "Hacker News（204 分）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "cohere-transcribe-2",
+   "source_pub_time": "2026-12-07T19:49Z（提交）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "title": "TechCrunch：Nvidia 对华非公开条款综合报道",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "nvidia-mellanox-china-clause",
+   "source_pub_time": "2026-12-07T21:23Z"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "title": "CBS News：首报 Mellanox 条款与 DeepSeek 关联",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "nvidia-mellanox-china-clause",
+   "source_pub_time": "2026-12（首报）"
+  },
+  {
+   "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+   "title": "Reuters：Mellanox 对华承诺条款（窗口外，综合口径）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "nvidia-mellanox-china-clause",
+   "source_pub_time": "2026-12-03"
+  },
+  {
+   "url": "https://dl.acm.org/doi/10.1145/3695053.3731412",
+   "title": "DeepSeek V3 技术报告（背景一手：InfiniBand 配置）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "nvidia-mellanox-china-clause",
+   "source_pub_time": "2025（论文）"
+  },
+  {
+   "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+   "title": "Blue Origin 官方新闻稿：超 $10B Series A",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "blue-origin-series-a",
+   "source_pub_time": "2026-12-06/07"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "title": "TechCrunch：Blue Origin $10B 融资报道",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "blue-origin-series-a",
+   "source_pub_time": "2026-12-07T18:37Z"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315",
+   "title": "Reuters（经 Investing.com）：首笔外部融资超 $10B",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "blue-origin-series-a",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/blue-origin-closes-10-billion-funding-round-140-billion-valuation",
+   "title": "The Information：Blue Origin $10B/$140B 简讯",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "blue-origin-series-a",
+   "source_pub_time": "2026-12-07T10:30Z"
+  },
+  {
+   "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+   "title": "CoreWeave IR：融资战略新闻稿",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "coreweave-financing-2027",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx",
+   "title": "CoreWeave IR：$3.0B 增发定价公告",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "coreweave-financing-2027",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/coreweave-sells-3-7-billion-equity-collects-1-5-billion-added-customer-prepayments-lock-2027-funding-needs",
+   "title": "The Information：CoreWeave $3.7B 股票+$1.5B 预付款简讯",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "coreweave-financing-2027",
+   "source_pub_time": "2026-12-07T15:57Z"
+  },
+  {
+   "url": "https://www.marketwatch.com/story/coreweave-secures-financing-to-fund-backlog-through-2027-update-187ed07f",
+   "title": "MarketWatch：CoreWeave 锁定 2027 资金",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "coreweave-financing-2027",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "title": "TeamViewer Trust Center 公告 TV-2026-1017（CVSS 10.0）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "teamviewer-tv-2026-1017",
+   "source_pub_time": "2026-12-07（公告）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50793983",
+   "title": "Hacker News（515 分）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "teamviewer-tv-2026-1017",
+   "source_pub_time": "2026-12-07T11:35Z（提交）"
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "title": "oss-security：CVE-2026-143532 披露（含 PoC）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "primary",
+   "event": "linux-tcp-port-hijack",
+   "source_pub_time": "2026-12-07T20:11Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50800677",
+   "title": "Hacker News（315 分）",
+   "issue": "TECH-203",
+   "status": "published",
+   "published_on": "2026-12-08",
+   "role": "secondary",
+   "event": "linux-tcp-port-hijack",
+   "source_pub_time": "2026-12-07T21:06Z（提交）"
+  },
+  {
+   "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "changelog 小更新（Workflow SDK 速率限制），未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "changelog 小更新（Sandbox 桌面串流），未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "工程博客广告增量度量方法文，未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "Agent 配送合作早期报道，信息密度不足",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "AI 音乐标签策略，未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "OpenAI 诉讼动议法律进展，未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "小额融资（$19M A 轮），未达收录线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/kalshi-asks-supreme-court-delay-review-prediction-markets-case",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙单源；监管连续剧新增未达线",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙单一匿名消息源无法独立核验（METR 先例）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙单源无法独立核验",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/ny-times-co-buy-letterboxd-film-site-330-million",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙单源；娱乐社区收购与科技主线相关性低",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙观点分析",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-worsening-weakness",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "付费墙分析，与已发布 nvidia-doj-response 事件重叠",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://chetaslua.github.io/pelican-ride/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "趣物（686 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.materia-ui.com/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "趣物（693 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "观点文（476 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "田野观点文（402 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "单一推文来源未核验（572 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "单一推文来源未核验（304 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "同事件 openai-revenue-ads 已于 TECH-200 发布（358 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "纯数学成果，与 AI/工程无直接关联（485 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "个人随笔（558 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://wasmdroid.dev/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "爱好者演示项目（298 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "教程文（254 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "评论文章，事件主体已于 TECH-200 发布（233 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "个人实验文（236 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.obdev.at/products/littlesnitch/index.html",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "小版本发布（213 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "小型开源项目（239 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "观点文（253 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "爱好者项目（488 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "开源版本发布，未达收录线（317 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "非科技（259 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "非科技（86 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50797817",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖（119 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.ics.com/blog/found-rce-on-google",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "个人披露文，厂商未确认，验证不足（117 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://arstechnica.com/security/2026/12/21-year-old-linux-kernel-flaw-enables-firewall-bypass/",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "安全文，热度与密度低于已收录安全事件（113 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://gothamist.com/news/nyc-schools-shut-off-ai-features-google-search",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "区域政策（111 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://www.maxwell.io/blog/deepseek-v4-1-flash-b200",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "第三方性能优化文，无一手核验（106 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://sqlite.org/forum/forumpost/last-human-release",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "社区观点文（103 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50791234",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "开发者发现文（99 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50790001",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "区域性事件（98 分）",
+   "evaluated_on": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50795000",
+   "title": "",
+   "issue": "TECH-203",
+   "status": "excluded",
+   "reason": "事故短讯（88 分）",
+   "evaluated_on": "2026-12-08"
   }
  ]
 }
