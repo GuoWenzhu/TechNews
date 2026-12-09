@@ -560,6 +560,16 @@
    "briefing_file": "reports/digest-2026-12-08.md",
    "items_published": 10,
    "git_branch": "main"
+  },
+  {
+   "date": "2026-12-09",
+   "issue": "TECH-206",
+   "issue_id": "01a2581a-31f1-7505-ad7c-b92f00423949",
+   "status": "published",
+   "briefing_file": "reports/digest-2026-12-09.md",
+   "items_published": 10,
+   "git_branch": "main",
+   "dedup_basis": "state/processed-urls.json v1"
   }
  ]
 }

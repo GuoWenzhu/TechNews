@@ -695,3 +695,17 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 28 轮正常；sierra（rss.xml）连续第 19 轮正常；theinformation（/feed，Atom）连续第 25 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +35 published / +55 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-08T00:20Z）；daily-runs.json 追加 2026-12-08 发布记录（简报 reports/digest-2026-12-08.md，10 条）。
+
+
+## 2026-12-09（TECH-206）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-07T00:00Z 起 48 小时；RSS/Atom 17、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败。
+- 窗口内产出：10 个事件入选（nano-banana-3、ai-crypto-vuln-response、anthropic-coding-agents-rct、hashicorp-ci-compromise、shopify-rust-storefront、openrouter-state-of-ai-2026、nyt-sues-spacexai-grok、zoom-codec-rce、sierra-agent-call-detection、knuth-claude-lecture），简报 reports/digest-2026-12-09.md；processed-urls 新增 23 published / 50 excluded。
+- T1 核验口径：Nano Banana 3 经 DeepMind 页面 datePublished（12-08T17:00Z）核验；OpenAI 漏洞响应/Anthropic 加密研究禁令经 OpenAI 博客（December 8, 2026）与 TC 引述政策更新核验，事件链上溯 12-02 NSA 建议与 12-05 联合声明（已在册）；Anthropic RCT（12-07）与工作论文 2026-03 同步核验；HashiCorp HCSEC-2026-64 官方公告（12-07 发布、12-08 更新）一手核验；Shopify Rust 文（Dec 8, 2026, Logan Martel）一手核验；OpenRouter State of AI 2026 一手报告 + Stripe 博客（Peter Walker, Head of Insights, OpenRouter）核验；Zoom RCE 经 mrbruh 一手披露核验（未修复、Informative 结案）；Sierra/Knuth（LessWrong 现场记 + HN 602 分）核验。
+- Anthropic 口径说明：sitemap 窗口内 3 条 research/ 触碰全部核验——social-science-rct 与 working-papers/2026-03 为新发布入选；new-dwarf-planet-hidden-in-public-data（12-08T19:53）核验为 11 月既有发现（joshuawolk.com 原发 11-11、TECH-181 已按窗口外排除；Smithsonian 报道 TECH-124 已按领域外排除）的官方复盘文，排除入账。news/ 路径 0 触碰。
+- 付费墙口径：The Information 窗口内 20 条中 14 条付费墙单源逐条评估排除（bytedance-ceo 亦未获独立来源核验）；crypto/nyt 两条经一手来源核验后作为事件 secondary 收录。
+- T3：arXiv 三通道 12-08 正常批次（cs.AI 901/cs.CL 375/cs.LG 927），无高热度单篇入选；hf_papers 12-07 批次 25 篇，Seoul Drive Model（105 赞）/LoopMax（63 赞）未达高热度入选线（排除入账）；MiniMax-M4 事件已在册（TECH-190），HF 重复列入不再入账。
+- 维护决定：config/sources.json 本轮无改动（25 源全部可达，无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 mrbruh.com、aikido.dev、openrouter.ai、lesswrong.com、blog.google 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 29 轮正常；sierra（rss.xml）连续第 20 轮正常；theinformation（/feed，Atom）连续第 26 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +23 published / +50 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-09T00:50Z）；daily-runs.json 追加 2026-12-09 发布记录（简报 reports/digest-2026-12-09.md，10 条）。
