@@ -709,3 +709,18 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 29 轮正常；sierra（rss.xml）连续第 20 轮正常；theinformation（/feed，Atom）连续第 26 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +23 published / +50 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-09T00:50Z）；daily-runs.json 追加 2026-12-09 发布记录（简报 reports/digest-2026-12-09.md，10 条）。
+
+
+## 2026-12-10（TECH-209）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-08T00:00Z 起 48 小时；RSS/Atom 17、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败。
+- 窗口内产出：10 个事件入选（nvidia-10q-filed-probes-disclosed、hashicorp-hcp-terraform-unauthorized-access、eu-chat-control-trilogue-collapse、aisi-kimi-k31-pro-cyber-ranges、anthropic-libgen-admission-settlement-payouts、anthropic-multi-agent-governance-research、google-anneal-lean4-rust-verification、theta-weights-foundation-model、quantum-ecc-distributed-attack-new-locks、cloudflare-security-audit-skill-v2），简报 reports/digest-2026-12-10.md；processed-urls 新增 28 published / 98 excluded（另 18 条 URL 已在册自动跳过；含 HN >60 分桶逐条评估、TI 付费墙逐条评估、Anthropic sitemap/legal 与 working-papers 触碰核验、scale/cursor/a16z/netflix HTML 窗口外核验、HF 12-08/09 批次逐条评估）。
+- 窗口边界特例：anthropic-libgen-admission-settlement-payouts 的诉状（12-04 递交）与 Bloomsbury 首笔付款公告（12-07）均为窗口外原发，按 12-08/09 报道与 HN 505 分广泛传播口径收录并标注；netflix to-catch-an-uplift 原发 12-07T17:01Z 窗口外（HN 提交滞后），排除入账。
+- Anthropic 口径说明：sitemap 窗口内 6 条 lastmod 触碰全部核验——multi-agent-governance（12-09 datePublished）为新发布入选；working-papers/2026-01（08-12 原发）与 2026-02（09-09 原发）为旧文触碰、legal/aup 为 TECH-206 已发布事件对应政策页、legal/korea-consent-notice 为法务文案、new-dwarf-planet 已在册，均排除/跳过。news/ 路径 0 触碰。
+- 付费墙口径：The Information 窗口内 20 条中 17 条付费墙单源逐条评估排除（nvidia 两简报的事实以 SEC 10-Q/8-K 一手文件与 Reuters/CNBC 核验收录；export-control-bill、amazon-rogue-agents 等政策类未经独立核验维持排除先例）；crypto/nyt 两条已在册。
+- T3：arXiv 三通道 12-09 正常批次（cs.AI 474/cs.CL 188/cs.LG 458），无高热度单篇入选（2612.13694 属 quant-ph，经 HN 渠道收录）；hf_papers 12-08 批 50 篇（Vidu S3 211 赞高热但综合位次未入 Top10）、12-09 批 50 篇（top 78 赞未达线），逐条评估排除入账；12-10 批次尚未发布（API 400）。
+- 已在册事件去重说明：microsoft-ai-laws（TECH-206 已排除）、muse-ember-1-1（TECH-206 已排除）、gh-secure（TECH-206 已排除）、tesla-spacex 合并（TECH-124 已发布）等本窗口再现条目均按在册口径跳过，未重复入账。
+- 维护决定：config/sources.json 本轮无改动（25 源全部可达，无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 sec.gov、cnbc.com、reuters.com、heise.de、patrick-breyer.de、cyberinsider.com、aisi.gov.uk、torrentfreak.com、bloomsbury-ir.co.uk、weightspacelabs.ai、github.com/google、arxiv.org、soghoian.net、decrypt.co 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 30 轮正常；sierra（rss.xml）连续第 21 轮正常；theinformation（/feed，Atom）连续第 27 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +28 published / +98 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-10T00:55Z）；daily-runs.json 追加 2026-12-10 发布记录（简报 reports/digest-2026-12-10.md，10 条）。

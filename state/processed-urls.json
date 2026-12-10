@@ -36213,6 +36213,1070 @@
    "status": "excluded",
    "reason": "既有发现（11 月，joshuawolk.com/MIT 并行发现）的官方复盘文；同事件先前已按领域外（天文）排除",
    "evaluated_on": "2026-12-09"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "title": "SEC：Nvidia FY27Q3 10-Q（12-09 递交）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "nvidia-10q-filed-probes-disclosed（延期的 10-Q 正式递交：披露 SEC/DOJ/商务部及多州调查——Megaspeed 客户关联、出口合规、黄仁勋个人关系与行为；风险披露新增治理条目）",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "title": "SEC：Nvidia 8-K（12-09 递交）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "nvidia-10q-filed-probes-disclosed",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "title": "CNBC：Nvidia files delayed 10-Q after Jensen Huang return",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "nvidia-10q-filed-probes-disclosed",
+   "source_pub_time": "2026-12-09T21:42Z"
+  },
+  {
+   "url": "https://www.reuters.com/5f374b32b07b/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
+   "title": "Reuters：Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "nvidia-10q-filed-probes-disclosed",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "title": "TechCrunch：Nvidia has reduced CEO Jensen Huang's salary to $1",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "nvidia-10q-filed-probes-disclosed",
+   "source_pub_time": "2026-12-09T21:48Z"
+  },
+  {
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "title": "HCSEC-2026-64 更新（12-09 16:13 UTC）：确认 HCP Terraform 未授权访问并暂停服务",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "hashicorp-hcp-terraform-unauthorized-access（TECH-206 hashicorp-ci-compromise 事件升级：云托管环境确认失陷）",
+   "source_pub_time": "2026-12-09T16:13Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50825254",
+   "title": "HN：HashiCorp has identified unauthorized access to HCP Terraform（369 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "hashicorp-hcp-terraform-unauthorized-access",
+   "source_pub_time": "2026-12-09T17:01Z"
+  },
+  {
+   "url": "https://www.heise.de/en/news/Chat-Control-2-0-on-the-brink-as-EU-talks-collapse-over-mass-scanning-11554958.html",
+   "title": "heise：Chat Control 2.0 on the brink as EU talks collapse over mass scanning",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "eu-chat-control-trilogue-collapse（CSAR 第七轮三方谈判 12-08 晚无协议；议会限嫌疑人扫描 vs 理事会保留自愿/客户端扫描；临时条例至 2028-04-03）",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.patrick-breyer.de/en/posts/chat-control/",
+   "title": "Patrick Breyer（欧洲议员）：Chat Control 专页（谈判结果与理事会文件）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "eu-chat-control-trilogue-collapse",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://cyberinsider.com/eu-chat-control-2-negotiations-end-without-agreement/",
+   "title": "Cyberinsider：EU's Chat Control 2.0 talks over mass message scanning collapse",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "eu-chat-control-trilogue-collapse",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "title": "AISI：Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "aisi-kimi-k31-pro-cyber-ranges（首个攻击性网络能力比肩 Claude Mythos 5 的开源权重模型；开源-闭源差距 4-7 个月口径维持）",
+   "source_pub_time": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50826435",
+   "title": "HN：AISI Kimi K3.1 Pro 评测（272 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "aisi-kimi-k31-pro-cyber-ranges",
+   "source_pub_time": "2026-12-09T18:24Z"
+  },
+  {
+   "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+   "title": "TorrentFreak：Anthropic CEO Admitted He Approved LibGen Torrenting",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "anthropic-libgen-admission-settlement-payouts（Concord 等第三修正诉状 12-04 附 11-02 承认请求答复：Amodei 批准 torrenting 获取 LibGen 约 500 万本；寻求个人责任）",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.bloomsbury-ir.co.uk/media/press_releases/2026/071226.asp",
+   "title": "Bloomsbury IR：收到 Bartz v. Anthropic 15 亿美元和解首笔 720 万英镑（930 万美元）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "anthropic-libgen-admission-settlement-payouts（和解执行：首批付款到账；公告 12-07 窗口外原发，12-08/09 广泛传播）",
+   "source_pub_time": "2026-12-07"
+  },
+  {
+   "url": "https://www.digitalmusicnews.com/2026/12/09/concord-anthropic-book-torrenting-amodei/",
+   "title": "Digital Music News：Anthropic CEO 'Personally' Approved Book Torrenting",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "anthropic-libgen-admission-settlement-payouts",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "title": "The Independent：Anthropic makes first payment in record £1.1bn settlement",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "anthropic-libgen-admission-settlement-payouts",
+   "source_pub_time": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50826766",
+   "title": "HN：Dario Amodei approved torrenting 5M books from LibGen（505 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "anthropic-libgen-admission-settlement-payouts",
+   "source_pub_time": "2026-12-09T18:43Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "title": "Anthropic：The political economy of multi-agent governance",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "anthropic-multi-agent-governance-research（五类集体失灵：公地悲剧/规则泛滥/协调失败/信息级联/搭便车，四类内部观察到；政治经济学制度工具箱受控复现）",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://github.com/google/anneal",
+   "title": "google/anneal：Formal verification for Rust programs in Lean 4",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "google-anneal-lean4-rust-verification（程序+规格+Lean 4 证明→receipt；扩展 safe Rust 内存安全承诺到 unsafe Rust 与其他正确性性质；alpha）",
+   "source_pub_time": "2026-12-09T03:30Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50818064",
+   "title": "HN：Anneal – Formal verification for Rust programs in Lean 4（743 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "google-anneal-lean4-rust-verification",
+   "source_pub_time": "2026-12-09T03:30Z"
+  },
+  {
+   "url": "https://weightspacelabs.ai/theta/",
+   "title": "Weight Space Labs：Introducing Theta（12-08 研究发布）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "theta-weights-foundation-model（首个直接以网络权重为数据模态的基础模型：3B 参数、5 万精选模型/320 万池、170B 权重 token；权重 latent 空间可微编辑）",
+   "source_pub_time": "2026-12-08"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50823377",
+   "title": "HN：Theta – A foundation model trained on neural network weights directly（462 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "theta-weights-foundation-model",
+   "source_pub_time": "2026-12-09T14:59Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.13694",
+   "title": "arXiv 2612.13694：Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "quantum-ecc-distributed-attack-new-locks（Google 量子团队：量子网络预纠缠 m/w 台机器，post-key 延迟降至 1 次窗口群运算，ECC 破解可入出块时间）",
+   "source_pub_time": "2026-12-08"
+  },
+  {
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "title": "Christopher Soghoian：The Internet Needs New Locks. Don't Let NSA Pick Them.",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "quantum-ecc-distributed-attack-new-locks（NSA 12-02 PQC 建议的批判性回应：推荐并非最安全选项、Dual_EC 前科、警告研究黑箱化外流；12-09 更新并入 NYT 细节）",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+   "title": "Decrypt：13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "quantum-ecc-distributed-attack-new-locks",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50826306",
+   "title": "HN：The internet needs new locks（629 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "quantum-ecc-distributed-attack-new-locks",
+   "source_pub_time": "2026-12-09T18:16Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50821821",
+   "title": "HN：Quantum attacks on ECC within the block times（138 分）",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "secondary",
+   "event": "quantum-ecc-distributed-attack-new-locks",
+   "source_pub_time": "2026-12-09T12:34Z"
+  },
+  {
+   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+   "title": "Cloudflare：Open-sourcing the new security-audit skill",
+   "issue": "TECH-209",
+   "status": "published",
+   "published_on": "2026-12-10",
+   "role": "primary",
+   "event": "cloudflare-security-audit-skill-v2（新版开源；初版 GitHub 安全类 skill 8 万+星；任意前沿模型可跑、单次审计 $15-100；'伪装成 skill 的 harness'）",
+   "source_pub_time": "2026-12-09T20:27Z"
+  },
+  {
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "title": "How much water and electricity does AI use?",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T1 一手透明度披露（中位查询 0.33Wh/数据中心水 0.002ml；报告全量），综合位次未入 Top10",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner on violence interventions",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "厂商安全干预公告（ChatGPT 新干预+Moonshot 合作），位次未入选；以背景并入 AISI 条目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "客户合作案例",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://sierra.ai/blog/full-stack-ai",
+   "title": "Full-stack AI: Why the whole system matters",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "公司方法论/观点文",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+   "title": "12 years of the GitHub Security Bug Bounty program",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "周年回顾",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+   "title": "Creative coding from algoraves to quantum computing",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "播客",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+   "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品更新",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+   "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "倡导/观点文",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+   "title": "The State of Production AI in 2026",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "年度报告（AI Gateway Production Index；与 TECH-206 已发布 OpenRouter 报告同主题），位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+   "title": "Vercel Board now supports MCP Events",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+   "title": "Add Vercel CI as a Deployment Check",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+   "title": "Create custom monitors for Speed Insights and Web Analytics",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品 changelog",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "title": "Foil trust infrastructure startup",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "title": "Valkai $1.5B",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "title": "World Mechanics $30M",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "融资简讯（机器人世界模型）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "title": "Hawley 数据中心暂停法案",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "政策立法动态（首例共和党数据中心暂停法案，一年期+五条件），位次未入选",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "title": "AI's Jevons paradox may be losing steam",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "分析评论",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "title": "Claude explore page",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品功能报道",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "title": "Gemini minis / Muse to Messenger",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "消费端产品动态（Muse 事件链后续，TECH-144/162 已发布；Gemini minis 产品发布位次不足）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "title": "ChatGPT top free app",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "榜单动态",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "title": "Vibe coding $41M",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "title": "Chamath Arizona DC",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "投资动态",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "title": "AgentPhone $4.5M",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "title": "Google Gemini minis",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "消费端产品发布，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "title": "Amazon pink gadget",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "消费评测",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "title": "Reflection Robotics",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "厂商模型公告，单源报道位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation",
+   "title": "TI：Jensen pay cut",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙简报（事实以 SEC 8-K/CNBC/TC 收录）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidias-delayed-filing-adds-risk-disclosures-leaves-financials-unchanged",
+   "title": "TI：Nvidia delayed filing adds risk disclosures",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙简报（事件以 SEC/Reuters/CNBC 收录）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/chip-designer-cerebras-teases-aws-partnership-expansion",
+   "title": "TI：Cerebras AWS",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth",
+   "title": "TI：Broadcom Q4",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙财报简讯",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/tethers-capital-cushion-squeezed-crypto-market-rout",
+   "title": "TI：Tether capital cushion",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙，加密金融",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute",
+   "title": "TI：Export control bill",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙单源（政策未经独立核验）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nscale-calls-anyscale-acquisition",
+   "title": "TI：Nscale-Anyscale falls apart",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙单源 M&A",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-companies-still-agree-pace",
+   "title": "TI：AI companies disagree on 'pace'",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙观点",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/star-brain-surgeon-takes-musks-neuralink-andreessen-horowitz-money",
+   "title": "TI：Brain surgeon vs Neuralink",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙，医疗领域",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents",
+   "title": "TI：Amazon diverges on rogue agents",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙单源（agent 安全政策，未能独立核验）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet",
+   "title": "TI：Funding tip sheet",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙汇总",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/elon-musk-part-coming-telecom-deal-era",
+   "title": "TI：Musk telecom era",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙专栏",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/aup",
+   "title": "Anthropic AUP 页面触碰（12-08T17:03）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "政策页面触碰；对应加密研究限制事件 TECH-206 已发布",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/korea-consent-notice",
+   "title": "Anthropic 韩国同意条款页面",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "法务文案页面",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.anthropic.com/research/working-papers/2026-01",
+   "title": "Working Paper 2026-01（Worker Retraining）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "旧文触碰（datePublished 2026-08-12）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.anthropic.com/research/working-papers/2026-02",
+   "title": "Working Paper 2026-02（Economic Scenarios for Transformative AI）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "旧文触碰（datePublished 2026-09-09）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "title": "HN：Ask HN: I'm burned out（1106 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "社区 META",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "title": "HN：Why are we taking AI executives seriously?（707 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "观点/讨论帖",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "title": "HN：Dario LibGen trending 聚合页（505 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "聚合页无正文；事件以法院文书/TorrentFreak/Bloomsbury IR 收录",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads/",
+   "title": "HN：Solitaire ads（495 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "消费产品",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "title": "HN：Un cri de Cœur chiffré——限制 LLM 密码研究之弊（492 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "观点文（对 TECH-206 已发布加密限制事件的学术回应）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "title": "HN：Carmack 反 AI 动机讨论（489 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "社媒讨论帖",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "title": "HN：Kodak 微缩胶片复活（474 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "领域边缘（存档介质）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary/",
+   "title": "HN：LibreOffice 欧洲转向（Register 323 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "同事件（社区动态，TECH-206 已评估口径）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+   "title": "HN：War Thunder 论坛关闭（301 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非行业",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price/",
+   "title": "HN：GameStop 清仓比特币（299 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非科技（金融）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar",
+   "title": "HN：法国 Monero/混币器入狱法案（227 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "加密政策，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://essenceia.github.io/projects/expresso/",
+   "title": "HN：自研网络交换 ASIC（227 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "title": "HN：奥克兰空气净化器（223 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "title": "HN：Cloudflare CLI (cf) 1.0 GA（262 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "产品 GA 公告，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+   "title": "HN：R2 2027 定价更新（213 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "定价公告",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "title": "HN/BBC：Anthropic tries to block Claude from cracking security systems（205 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "同事件（Anthropic 加密限制，TECH-206 已发布）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-part-1",
+   "title": "HN：聚变等离子体物理进展（198 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "科普",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://superspl.at/scene/5a0f9818",
+   "title": "HN：Gaussian Splat 蓝闪蝶（192 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "展示项目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+   "title": "HN：Hetzner 威胁锁定 BetterStack（190 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "商业纠纷，单源报道",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261209/",
+   "title": "HN：Australia Post 500 万客户数据（177 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "安全事件报道，单源未独立核验，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "title": "HN：Jeveration 冻结 VLM 单步 512px 生图（174 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文/demo，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://zhoujingyu.com/nedo/",
+   "title": "HN：Neural Deformable Optimizer 布料仿真（174 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "title": "HN：Intel 8087 对数微码（160 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "技术史博客",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://swiftcrossui.dev",
+   "title": "HN：SwiftCrossUI（157 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "开源项目发布",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+   "title": "HN：The Singularity（Woit，153 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "科普/观点",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://elm-lang.org/news/proofs-for-free",
+   "title": "HN：Proofs for Free（Elm，149 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "工程随笔，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+   "title": "HN：OnlyFans（140 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://olo-desktop.com/",
+   "title": "HN：Olo 桌面（138 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+   "title": "HN：AI made me quit my developer career（110 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+   "title": "HN：AMZN/MSFT/GOOG IPv4 超美军（108 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "数据报告，位次不足",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50808369",
+   "title": "HN：Ask HN: How do I make less mistakes?（107 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "社区 META",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+   "title": "HN：We Are All Playable Characters（102 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "随笔",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+   "title": "HN/FT：Nvidia 法务总监与客户审查切割（95 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "付费墙单源（Nvidia 事件链）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+   "title": "HN：伊朗战争海军自杀（87 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "title": "HN：TypeScript 证明黎曼猜想（86 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+   "title": "HN：ChatGPT 迎合青少年射击幻想（77 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "社媒单源个案",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://postbirdapp.com/",
+   "title": "HN：Postbird（82 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "项目发布",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+   "title": "HN：基础设施工具终将托管 Minecraft（80 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "趣文",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://wrapped.flockout.org",
+   "title": "HN：Flock Wrapped（79 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "项目",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+   "title": "HN：The Last Boring Slide（73 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "作品展示",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.slcyber.io/research/nemesiis",
+   "title": "HN：NemesIIS——IIS/ASP.NET 预认证 RCE（71 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "安全研究，位次不足（补丁 Tuesday 报道未单独入选）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.sqlite.org/changes.html",
+   "title": "HN：SQLite 3.55.0（67 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "例行版本发布",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "title": "HN：微软 12 月补丁 1300 项+Exchange 0day（64 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "月度补丁例行报道",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
+   "title": "HN：TikTok 和解金建拱门（64 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "非科技政治",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+   "title": "HN：iPhone 远程限制（62 分）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "消费产品",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://scale.com/blog/scaling-impact-how-specialized-ai-tools-are-transforming-public-experience",
+   "title": "Scale：Scaling impact",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "窗口外（datePublished 2026-12-06）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://a16z.com/upside-down-hiring/",
+   "title": "a16z：Upside-down hiring",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "窗口外（datePublished 2026-12-02）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://a16z.com/infinite-hands-healthcares-robotics-moment/",
+   "title": "a16z：Infinite Hands",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "窗口外（datePublished 2026-12-03）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://a16z.com/100-gen-ai-apps-7/",
+   "title": "a16z：Top 100 GenAI Apps (7th ed.)",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "窗口外（datePublished 2026-10-05）",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.05429",
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming（HF 211 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 高热度视频/交互模型，综合位次未入 Top10",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.05701",
+   "title": "Levels of Embodied Intelligence（HF 153 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 路线图/综述，热度未达入选线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.11702",
+   "title": "WorldRender（HF 79 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.09310",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation（HF 78 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.09708",
+   "title": "ZGCM-1.5-27B（HF 72 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.11567",
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure（HF 70 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.12838",
+   "title": "RSI-Exam 1.0（HF 69 赞）",
+   "issue": "TECH-209",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-10"
   }
  ]
 }
