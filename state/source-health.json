@@ -1,8 +1,8 @@
 {
  "version": 1,
  "note": "TechNews 来源健康台账：每次运行覆盖为最新一次采集结果；连续计数与维护决定见 rules/collection.md 与 maintenance-log.md",
- "last_run": "2026-12-10T00:55Z",
- "issue": "TECH-209",
+ "last_run": "2026-12-11T00:55Z",
+ "issue": "TECH-212",
  "sources": {
   "anthropic_news": {
    "tier": "T1",
@@ -11,43 +11,43 @@
    "entry_used": "https://www.anthropic.com/sitemap.xml",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；sitemap 共 616 URL，窗口内 6 条 lastmod 触碰：legal/aup（政策页，TECH-206 已发布事件）与 legal/korea-consent-notice（法务文案）排除入账；news/ 路径 0 新发布"
+   "notes": "200；sitemap 窗口内 10 条 lastmod 触碰：research/features 新页归 research 口径处理，news/ 路径 0 新发布；legal/privacy 与 working-papers/2026-04 触碰核验排除入账"
   },
   "anthropic_research": {
    "tier": "T1",
    "status": "ok",
    "method": "sitemap",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "items_in_window": 3,
-   "items_published": 1,
-   "notes": "200；窗口内 3 条 research/ 触碰：multi-agent-governance 为 12-09 新发布（入选）；working-papers/2026-01（08-12 原发）与 2026-02（09-09 原发）为旧文触碰，排除入账；new-dwarf-planet 已在册跳过"
+   "items_in_window": 2,
+   "items_published": 0,
+   "notes": "200；窗口内新页 2 条：acceleration-in-ai-capabilities（12-10 研究随笔）与 features/81k-interviews（institute 民意数据），评估排除入账；multi-agent-governance/new-dwarf-planet/working-papers 2026-01~03 已在册跳过"
   },
   "openai": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://openai.com/news/rss.xml",
-   "items_in_window": 6,
+   "items_in_window": 7,
    "items_published": 0,
-   "notes": "200；窗口内 6 条：vulnerability-response/millennium/perplexity 3 条已在册跳过；water-and-electricity、violence-interventions、mazda-astra 评估排除入账"
+   "notes": "200；窗口内 7 条：molecular-structures 评估排除；human-rights/investing-sf/au-privacy 排除入账；water-electricity/mazda/violence-interventions 已在册跳过；Merge Labs 投资为窗口外旧文"
   },
   "deepmind": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://deepmind.google/blog/rss.xml",
-   "items_in_window": 1,
-   "items_published": 0,
-   "notes": "200；窗口内 1 条（nano-banana-3，已在册跳过）；feed 最新 12-08T14:20Z"
+   "items_in_window": 2,
+   "items_published": 1,
+   "notes": "200；窗口内 2 条：gemini-transcribe（12-10T17:06Z）入选事件 8；alphafold-kinome（12-10T14:00Z）入选事件 10（计入 1 条 primary 口径）"
   },
   "meta_ai": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://research.meta.ai/blog",
-   "items_in_window": 1,
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "200 可解析；窗口内 muse-ember-1-1（12-08）已在册（TECH-206 排除口径维持），无新发布"
+   "notes": "200 可解析；最新 12-08 muse-ember-1-1（已在册），窗口内无新发布"
   },
   "msresearch": {
    "tier": "T1",
@@ -72,36 +72,36 @@
    "status": "ok",
    "method": "rss",
    "entry_used": "https://sierra.ai/rss.xml",
-   "items_in_window": 2,
+   "items_in_window": 1,
    "items_published": 0,
-   "notes": "200；窗口内 2 条：ai-agent-call-detection 已在册（TECH-206 已发布）；full-stack-ai 评估排除入账"
+   "notes": "200；窗口内 1 条：ship-the-experience-not-the-org-chart（12-10）厂商观点文排除入账；full-stack-ai 已在册跳过"
   },
   "scale": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://scale.com/blog",
-   "items_in_window": 0,
+   "items_in_window": 1,
    "items_published": 0,
-   "notes": "200 可解析；窗口内 0 条（最新 12-06 两篇窗口外，核验排除入账）"
+   "notes": "200 可解析；窗口内 1 条 scaling-impact（12-10T13:00Z，已在册排除口径维持），其余最新 12-06 窗口外"
   },
   "github": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://github.blog/feed/",
-   "items_in_window": 3,
-   "items_published": 0,
-   "notes": "200；窗口内 3 条：gh-secure 已在册（TECH-206 排除口径维持）；bug bounty 周年与播客评估排除入账"
+   "items_in_window": 4,
+   "items_published": 1,
+   "notes": "200；窗口内 4 条：may-2026-security-incident-update（12-10T22:01Z）入选事件 9；availability report 与播客排除入账；bug bounty 周年已在册跳过"
   },
   "shopify": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://shopify.engineering/blog.atom",
-   "items_in_window": 1,
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；窗口内 1 条（rust，TECH-206 已发布，跳过）"
+   "notes": "200；feed 最新 2026-12-08T13:57Z，窗口外"
   },
   "netflix": {
    "tier": "T1",
@@ -110,7 +110,7 @@
    "entry_used": "https://netflixtechblog.com/feed",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200；feed 最新 2026-12-07T17:01Z（to-catch-an-uplift 窗口外，HN 提交滞后；评估排除入账）"
+   "notes": "200；feed 最新 2026-12-07T17:01Z，窗口外"
   },
   "airbnb": {
    "tier": "T1",
@@ -126,27 +126,27 @@
    "status": "ok",
    "method": "rss",
    "entry_used": "https://stripe.com/blog/feed.rss",
-   "items_in_window": 1,
+   "items_in_window": 2,
    "items_published": 0,
-   "notes": "200；窗口内 1 条（openrouter 解读，TECH-206 已发布，跳过）"
+   "notes": "200；窗口内 2 条：claude-duet 集成与 100 fastest-growing AI companies 数据，厂商产品/数据动态评估排除入账"
   },
   "cloudflare": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://blog.cloudflare.com/rss/",
-   "items_in_window": 4,
-   "items_published": 1,
-   "notes": "200；窗口内 4 条：new-security-audit-skill 入选（第10条）；zaraz/freedom-on-the-net/ai-discovery 评估排除入账（ai-discovery 已在册）"
+   "items_in_window": 6,
+   "items_published": 2,
+   "notes": "200；窗口内 6 条：1111-withdrawal-from-belgium 入选事件 3、scaling-artifacts-to-40-million-repos 入选事件 6；workload-security 排除入账；security-audit-skill/zaraz/freedom-on-the-net 已在册跳过"
   },
   "vercel": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://vercel.com/atom",
-   "items_in_window": 9,
+   "items_in_window": 8,
    "items_published": 0,
-   "notes": "200；窗口内 9 条：state-of-production-ai 报告评估排除；new-grads-tokens 评估排除；5 条 changelog 评估排除（2 条已在册）；nano-banana-3/muse-ember-1-1 gateway 已在册跳过"
+   "notes": "200；窗口内 8 条：state-of-production-ai 已在册排除口径维持；7 条 changelog（gateway credits/CI check/monitors/mcp-events/happywan/passport-python/sha256）评估排除入账"
   },
   "cursor": {
    "tier": "T1",
@@ -155,34 +155,34 @@
    "entry_used": "https://cursor.com/blog",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200 可解析；窗口内 0 条（精选位 joining-spacex 08-14、git-at-any-scale 08-18，均旧文，核验排除入账）"
+   "notes": "200 可解析；最新列表日期 2026-12-07，窗口内 0 条"
   },
   "a16z": {
-   "tier": "T1",
+   "tier": "T2",
    "status": "ok",
    "method": "html",
    "entry_used": "https://a16z.com/ai/",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "200 可解析；窗口内 0 条（最新 12-03 infinite-hands，窗口外核验排除入账；100-gen-ai-apps-7 为 10-05）"
+   "notes": "200 可解析；列表与 12-10 一致（infinite-hands/upside-down-hiring/100-gen-ai-apps-7 均已在册排除），窗口内 0 条"
   },
   "hn": {
    "tier": "T2",
    "status": "ok",
    "method": "algolia-api",
    "entry_used": "https://hn.algolia.com/api/v1/search_by_date",
-   "items_in_window": 79,
-   "items_published": 7,
-   "notes": "200；>60 分窗口内 79 条；入选 7 条 HN 链接（hashicorp 369、aisi 272、libgen 505、anneal 743、theta 462、new-locks 629、arxiv-ecc 138）；其余并入已发布事件或在册跳过（nano-banana/knuth/hashicorp-796 等），逐条评估排除约 30 条（社区META/观点文/非科技/个人项目/付费墙单源等）入账"
+   "items_in_window": 96,
+   "items_published": 9,
+   "notes": "200；>60 分窗口内 96 条；9 条 HN 链接入选（trace-act 168、nemesiis-radar 336、fortinet 229、belgium 1070、deepseek 326、gitlab 324、qwen-svg 617、transcribe 384、kinome 259）；其余并入已发布事件或在册跳过，逐条评估排除约 40 条入账"
   },
   "techcrunch_ai": {
    "tier": "T2",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
-   "items_in_window": 20,
-   "items_published": 1,
-   "notes": "200；窗口内 20 条：nvidia-salary 入选事件1；microsoft/enron/anthropic-ban 3 条已在册跳过；其余 16 条逐条评估排除（融资简讯/消费产品/评论）入账"
+   "items_in_window": 21,
+   "items_published": 0,
+   "notes": "200；窗口内 21 条：nvidia-salary 已在册（TECH-209 已发布）跳过；jensen-plan/nscale-pause/hawley-moratorium/google-resign 等评估排除；其余消费产品/融资/评论逐条排除入账"
   },
   "theinformation": {
    "tier": "T2",
@@ -191,43 +191,43 @@
    "entry_used": "https://www.theinformation.com/feed",
    "items_in_window": 20,
    "items_published": 0,
-   "notes": "200；窗口内 20 条：17 条付费墙单源逐条评估排除（jensen-pay-cut/nvidia-filing 两简报事实以 SEC/CNBC/Reuters 收录；export-control-bill、amazon-rogue-agents 等未经独立核验）；3 条已在册跳过（crypto/nyt 已发布、bytedance/guide 已排除）"
+   "notes": "200；窗口内 20 条：12 条付费墙单源逐条评估排除（congress-export-control/nadella/thinking-machines-palantir 等未经独立核验）；nscale-anyscale/jensen-pay-cut/nvidia-filing/export-control-bill 已在册跳过；其余并入已核验事件口径"
   },
   "arxiv_csai": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.AI",
-   "items_in_window": 474,
+   "items_in_window": 406,
    "items_published": 0,
-   "notes": "200；12-09 正常批次（474 条），无高热度单篇入选；量子 ECC 论文属 quant-ph 经 HN 渠道收录"
+   "notes": "200；12-10 批次（406 条），无高热度单篇入选"
   },
   "arxiv_cscl": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.CL",
-   "items_in_window": 188,
+   "items_in_window": 155,
    "items_published": 0,
-   "notes": "200；12-09 正常批次（188 条），无高热度单篇入选"
+   "notes": "200；12-10 批次（155 条），无高热度单篇入选"
   },
   "arxiv_cslg": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.LG",
-   "items_in_window": 458,
+   "items_in_window": 388,
    "items_published": 0,
-   "notes": "200；12-09 正常批次（458 条），无高热度单篇入选"
+   "notes": "200；12-10 批次（388 条），无高热度单篇入选"
   },
   "hf_papers": {
    "tier": "T3",
    "status": "ok",
    "method": "api",
    "entry_used": "https://huggingface.co/api/daily_papers",
-   "items_in_window": 100,
+   "items_in_window": 20,
    "items_published": 0,
-   "notes": "200；12-08 批 50 篇（Vidu S3 211 赞高热但综合位次未入 Top10，评估排除）、12-09 批 50 篇（top 78 赞未达线）；12-10 批次 400 未发布；Seoul Drive/LoopMax 已在册跳过"
+   "notes": "200；12-09 批 20 篇（top WeMM-Embedding-Omni 52 赞未达线，Spec2Repo/SAMTok-v2 34 赞排除）；12-10/12-11 批次 API 未返回"
   }
  }
 }

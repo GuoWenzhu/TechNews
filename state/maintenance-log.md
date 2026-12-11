@@ -724,3 +724,19 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 30 轮正常；sierra（rss.xml）连续第 21 轮正常；theinformation（/feed，Atom）连续第 27 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +28 published / +98 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-10T00:55Z）；daily-runs.json 追加 2026-12-10 发布记录（简报 reports/digest-2026-12-10.md，10 条）。
+
+
+## 2026-12-11（TECH-212）来源维护
+
+- 采集：25/25 启用源全部 HTTP 200 成功采集（窗口 2026-12-09T00:00Z 起 48 小时；RSS/Atom 14、Algolia API 1、HF API 1、Anthropic sitemap 2 条目共用、HTML 4）；无不可达、无解析失败。首轮 deepmind 返回压缩体、techcrunch 反爬页、hn_algolia 参数误用，均复核修正后 200 正常数据；首轮部分后台任务文件误落仓库根目录，已移入 data/2026-12-11/，git status 保持干净。
+- 窗口内产出：10 个事件入选（us-open-weights-bills-trace-safe-ai、nemesiis-exploitation-fortinet-cisco-alerts、cloudflare-1111-belgium-withdrawal、deepseek-250b-ipo-star、gitlab-hidden-ai-context-injection、cloudflare-artifacts-ga-40m-repos、qwen-svg-unified-code-generation、gemini-transcribe-1-live-1、github-may-incident-final-report、alphafold-kinome-release），简报 reports/digest-2026-12-11.md；processed-urls 新增 30 published / 约 70 excluded（另约 25 条 URL 已在册自动跳过；含 HN >60 分桶逐条评估、TI 付费墙逐条评估、Anthropic sitemap/legal 与 working-papers 触碰核验、HF 12-09 批次逐条评估）。
+- 在册排除口径修正说明：NemesIIS（CVE-2026-142748）12-10 轮曾按低热度研究（71 分）排除；本轮 12-09 起事件实质升级（公开 PoC、Huntress 遥测约 3,247 台服务器受累、CISA 12-10 警报），按升级后事实重新收录为事件 2，与 Fortinet FG-IR-26-290、Cisco cisco-sa-esa-code-inj 合并为"披露即被扫"安全事件条目，均以官方 PSIRT/警报一手核验。
+- 窗口边界特例：qwen-svg 仓库 created_at 2026-12-08T14:10Z（窗口外），博客/报告与 HN 617 分传播在窗口内（12-10），按 LibGen 先例收录并标注；SAFE AI Act 讨论草案原发 12-02（窗口外），作为 TRACE Act（12-09 提出）同一立法主题的背景收录并标注。
+- 核验口径：TRACE Act 经 Congress.gov H.R.11301 与 Gottheimer 办公室公告一手核验（Semafor 佐证）；DeepSeek IPO 经 Reuters 独家（Straits Times/SCMP 转载）核验，估值与时间表标注"未最终确定"；GitLab ai-context 经原始博客+GitLab 文内回应+多源报道核验；Gemini Transcribe 经 blog.google/DeepMind 模型卡一手核验；AlphaFold Kinome 经 DeepMind 页面 datePublished（12-10T14:00Z）核验；GitHub 5 月事件最终报告经官方博客 datePublished（12-10T22:01Z）核验；Cloudflare 两篇经官方博客核验（belgium 12-10T10:00Z、artifacts 12-10T14:02Z）。
+- Anthropic 口径说明：sitemap 窗口内 10 条 lastmod 触碰全部核验——acceleration-in-ai-capabilities（12-10 datePublished）与 features/81k-interviews 为新页，评估排除入账；legal/privacy 与 working-papers/2026-04 触碰排除；2026-01~03、multi-agent-governance、new-dwarf-planet、korea-consent-notice 已在册。news/ 路径 0 触碰。
+- 付费墙口径：The Information 窗口内 20 条中 12 条付费墙单源逐条评估排除（congress-export-control、nadella-agent-controls、thinking-machines-palantir 等未经独立核验维持排除先例）；nscale-anyscale/jensen-pay-cut/nvidia-filing/export-control-bill 4 条已在册。
+- T3：arXiv 三通道 12-10 正常批次（cs.AI 406/cs.CL 155/cs.LG 388），无高热度单篇入选；hf_papers 12-09 批 20 篇（top 52 赞未达线）逐条评估排除，12-10/12-11 批次 API 未返回；Qwen-SVG（T3 模型发布）经 HN 617 分高热入选，Meta Universal Brain（329/217）综合位次未入排除入账。
+- 维护决定：config/sources.json 本轮无改动（25 源全部可达，无来源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛——本轮引用的 congress.gov、gottheimer.house.gov、sarajacobs.house.gov、cisa.gov、fortiguard.fortinet.com、cisco.com、blog.cloudflare.com、reuters.com（经转载核验）、blog.dera.page、github.com/QwenLM、blog.google、deepmind.google、github.blog 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 31 轮正常；sierra（rss.xml）连续第 22 轮正常；theinformation（/feed，Atom）连续第 28 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +30 published / +70 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-11T00:55Z）；daily-runs.json 追加 2026-12-11 发布记录（简报 reports/digest-2026-12-11.md，10 条）。

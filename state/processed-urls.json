@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T00:50:00Z",
+ "updated_at": "2026-12-11T01:00:00Z",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -37277,6 +37277,866 @@
    "status": "excluded",
    "reason": "T3 论文，热度未达线",
    "evaluated_on": "2026-12-10"
+  },
+  {
+   "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+   "title": "Gottheimer/Moolenaar 发布 TRACE Act（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "us-open-weights-bills-trace-safe-ai",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+   "title": "H.R.11301 TRACE Act 法案页",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "us-open-weights-bills-trace-safe-ai",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+   "title": "Semafor：Bipartisan duo wants to trace AI model use",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "us-open-weights-bills-trace-safe-ai",
+   "source_pub_time": "2026-12-09T09:53Z"
+  },
+  {
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "title": "SAFE AI Act 讨论草案 PDF（12-02 原发，窗口外背景）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "us-open-weights-bills-trace-safe-ai",
+   "source_pub_time": "2026-12-02"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50842509",
+   "title": "HN：Two House bills target open-weight AI（168 分/148 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "us-open-weights-bills-trace-safe-ai",
+   "source_pub_time": "2026-12-10T18:59Z"
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+   "title": "CISA 警报：ASP.NET/.NET（NemesIIS CVE-2026-142748）立即修复",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "title": "Unit42：NemesIIS 分析",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+   "title": "Huntress：3,247 台服务器在野受累遥测",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-09"
+  },
+  {
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+   "title": "Fortinet PSIRT FG-IR-26-290（CVE-2026-147577，CVSS 9.6，一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "title": "BleepingComputer：FortiManager 漏洞在野利用",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-esa-code-inj-8zUTerfW.html",
+   "title": "Cisco 安全通告 cisco-sa-esa-code-inj（CVE-2026-131530，一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-09T16:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50828804",
+   "title": "HN：.NET Framework flaw unauthenticated RCE（336 分/135 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-09T21:03Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50831882",
+   "title": "HN：Fortinet FortiManager auth bypass exploited（229 分/55 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "nemesiis-exploitation-fortinet-cisco-alerts",
+   "source_pub_time": "2026-12-10T01:10Z"
+  },
+  {
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "title": "Cloudflare：forced withdrawal of 1.1.1.1 from Belgium（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "cloudflare-1111-belgium-withdrawal",
+   "source_pub_time": "2026-12-10T10:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50836021",
+   "title": "HN：Cloudflare 1.1.1.1 Belgium（1070 分/653 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "cloudflare-1111-belgium-withdrawal",
+   "source_pub_time": "2026-12-10T10:10Z"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say",
+   "title": "Reuters 独家（Straits Times 转载）：DeepSeek $250B IPO",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "deepseek-250b-ipo-star",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+   "title": "SCMP 转载 Reuters：DeepSeek 上海 IPO",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "deepseek-250b-ipo-star",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50842707",
+   "title": "HN：DeepSeek $250B Shanghai IPO（326 分/191 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "deepseek-250b-ipo-star",
+   "source_pub_time": "2026-12-10T19:11Z"
+  },
+  {
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "title": "GitLab pushes a prompt injection to every instance（一手发现）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "gitlab-hidden-ai-context-injection",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50843712",
+   "title": "HN：GitLab pushes a prompt injection（324 分/191 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "gitlab-hidden-ai-context-injection",
+   "source_pub_time": "2026-12-10T20:13Z"
+  },
+  {
+   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+   "title": "Cloudflare Artifacts GA：scaling Git to 40M repos（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "cloudflare-artifacts-ga-40m-repos",
+   "source_pub_time": "2026-12-10T14:02Z"
+  },
+  {
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "title": "QwenLM/Qwen-SVG 官方仓库与技术报告（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "qwen-svg-unified-code-generation",
+   "source_pub_time": "2026-12-08T14:10Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50837516",
+   "title": "HN：Qwen-SVG（617 分/87 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "qwen-svg-unified-code-generation",
+   "source_pub_time": "2026-12-10T12:50Z"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "title": "Google：Gemini Transcribe 1（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "gemini-transcribe-1-live-1",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "DeepMind：Accurate, robust transcription（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "gemini-transcribe-1-live-1",
+   "source_pub_time": "2026-12-10T17:06Z"
+  },
+  {
+   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "title": "The Decoder：Gemini Transcribe 1 降价报道",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "gemini-transcribe-1-live-1",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50841026",
+   "title": "HN：Gemini Transcribe 1（384 分/218 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "gemini-transcribe-1-live-1",
+   "source_pub_time": "2026-12-10T17:17Z"
+  },
+  {
+   "url": "https://github.blog/security/update-on-the-may-2026-github-security-incident/",
+   "title": "GitHub：Update on the May 2026 security incident（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "github-may-incident-final-report",
+   "source_pub_time": "2026-12-10T22:01Z"
+  },
+  {
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "DeepMind：AlphaFold Kinome（一手）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "primary",
+   "event": "alphafold-kinome-release",
+   "source_pub_time": "2026-12-10T14:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50838361",
+   "title": "HN：AlphaFold Kinome（259 分/39 评）",
+   "issue": "TECH-212",
+   "status": "published",
+   "published_on": "2026-12-11",
+   "role": "secondary",
+   "event": "alphafold-kinome-release",
+   "source_pub_time": "2026-12-10T14:04Z"
+  },
+  {
+   "url": "https://www.anthropic.com/features/81k-interviews",
+   "title": "Anthropic：81k interviews（490k 用户反馈）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T1 一手但民意数据类，热度与信息密度未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "title": "Anthropic Institute：What 490k people told us（HN 87/136）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "同 81k-interviews 事件，未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "title": "Anthropic：Understanding the acceleration in AI capabilities（12-10）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "研究随笔，信息密度未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/privacy",
+   "title": "Anthropic legal/privacy 页面触碰",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "法务页面 lastmod 触碰，非新闻发布",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.anthropic.com/research/working-papers/2026-04",
+   "title": "Anthropic working paper：Recursive Self-Improvement",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "working-paper 页面 lastmod 触碰，原始发布未能确认为窗口内新发布",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://openai.com/policies/au-privacy-information",
+   "title": "OpenAI：Australian users 隐私信息页",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "政策页面，非新闻发布",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "title": "OpenAI：Honoring human rights defenders",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "公益/倡导动态，非工程/Agent 相关",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "title": "OpenAI：Investing in San Francisco housing",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "企业公益投资动态，非科技主业",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "OpenAI：Reconstructing molecular structures with AI",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T1 一手研究，基准结果增量为'simpler structures 上接近专家'，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "title": "TechCrunch：Jensen Huang 反走私计划（国会第三次作证）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "英伟达事件延续报道，让位于当日新增事件未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "title": "TechCrunch：Nscale 暂停 Anthropic 数据中心建设",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "产业单事件动态，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "title": "GitHub availability report: November 2026",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "平台可用性例行报告，非新闻",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+   "title": "Stripe：Claude Duet 集成",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "厂商产品集成动态，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+   "title": "Stripe：100 fastest-growing AI companies 数据",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "厂商数据洞察，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://sierra.ai/blog/ship-the-experience-not-the-org-chart",
+   "title": "Sierra：Ship the experience, not the org chart",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "厂商观点文，非新闻",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+   "title": "Cloudflare：Cloud Workload Security 产品发布",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "产品功能发布，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-d",
+   "title": "Grafana：open-weight observability models（HN 133/9）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "模型发布，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "title": "Zyphra：ZAYA1.5-8B-Diffusion（HN 64/40）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "模型发布，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "title": "Meta：Universal Brain Model（HN 329/217）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T3 研究发布，高热但综合位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://github.com/tiann/iDroid",
+   "title": "iDroid：Android 上以 App 形式运行 iOS 27（HN 502/176）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "极客/消费向项目，工程落地相关性低",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "title": "Apple tests locking iPhone apps over missed payments（HN 255/254）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-recor",
+   "title": "Kodak 复兴微缩胶片（HN 496/267）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "非 AI/工程/Agent 主业",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://maccus.fr/en/theta-danish-social-network/",
+   "title": "丹麦非营利社交网络两日达标（HN 869/377）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "社区/社会向，非科技工程相关",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "title": "GitHub Sponsors $1k 收费 bug（HN 2858/784）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "平台计费事件，非工程/Agent 相关",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-",
+   "title": "HN：LibreOffice 欧洲转向讨论（643 分）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "已在册事件（12-10 已排除）的 HN 讨论，排除口径维持",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking",
+   "title": "Backblaze 客户发现跟踪像素外传文件名（HN 323/75）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "隐私事件，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people",
+   "title": "ShinyHunters FBI 入侵波及 10 万人（HN 119/32）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "安全事件，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+   "title": "Attention really is all you need（HN 251/108）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "观点随笔",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+   "title": "Spafford：The vulnerability flood（HN 182/141）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "观点论文",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-cont",
+   "title": "Register：Claude silently change contracts（HN 81/14）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "单源行业观察，未独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia",
+   "title": "TI：Broadcom AI 芯片业务对英伟达意味着什么",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
+   "title": "TI：国会推动切断中国对美算力远程访问",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验；立法动态以 TRACE Act 官方一手收录",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/diagnose-repair-equipment-field-google-gemini",
+   "title": "TI：Gemini 现场设备诊断修复",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
+   "title": "TI：Nadella 投资与微软 agent 控件竞争的初创",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway",
+   "title": "TI：客户切换模型容易但仍选 Anthropic",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger",
+   "title": "TI：AI 初创更早更大额举债",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/several-fintech-crypto-firms-hit-bank-payment-disruptions",
+   "title": "TI：多家金融科技/加密公司遭银行支付中断",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber",
+   "title": "TI：OpenAI 从 Uber 招募新 CMO",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir",
+   "title": "TI：Thinking Machines 与 Palantir 达成合作",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-po",
+   "title": "Reuters/Ipsos：美国公众对黄仁勋与 AI 转冷淡（HN 117/176）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "民调动态，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible",
+   "title": "Google AI Ultra plan in eligible coding agents（HN 94/102）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "产品订阅计划动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "title": "TechCrunch：Gemini in Chrome 自动应用 AI skills",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "title": "TechCrunch：Muse 集成 Adobe/HubSpot",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "title": "TechCrunch：Instinct agent 进驻 Google Messages",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "title": "TechCrunch：Sunflower AI 邮件应用",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-r/",
+   "title": "TechCrunch：World Mechanics 获 3000 万美元",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequo/",
+   "title": "TechCrunch：Valkai 估值 15 亿美元",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "title": "TechCrunch：Palantir 系创业公司估值 13.5 亿",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "融资简讯",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "title": "TechCrunch：Nothing 的 AI 可穿戴计划",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费产品访谈",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-rep/",
+   "title": "TechCrunch：Hawley 提出数据中心暂停法案",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "政策动态，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "title": "TechCrunch：Google 工程师因 AI 步速辞职",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "个人声明/行业观察",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://whyileftgoogle.ai/",
+   "title": "whyileftgoogle.ai：辞职声明原文（HN 80/133）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "个人声明，行业观察",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/claude-s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag",
+   "title": "TechCrunch：Claude Explore 页面",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "产品动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "title": "Anthropic：Explore artifacts 发布（HN 157/116）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "产品动态，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50829443",
+   "title": "HN：Anthropic Explore artifacts（157 分/116 评）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "同 Explore 产品事件，未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+   "title": "x86-64 levels 与硬件不匹配（HN 102/70）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "技术随笔",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://zed.dev/blog/gpui-own-repository",
+   "title": "GPUI 独立仓库（HN 293/98）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "开发工具动态，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-",
+   "title": "Windows 11 纸牌广告（HN 551/379）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "消费软件动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-use",
+   "title": "法国法案拟对 Monero 用户入刑（HN 242/234）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "加密政策，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at",
+   "title": "GameStop 清仓比特币（HN 307/214）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "加密财务动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-12356723",
+   "title": "Vevo 停止运营（HN 252/128）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "媒体产业动态",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-int",
+   "title": "LessWrong：智能爆炸 2027 时间线更新（HN 273/450）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "预测/观点讨论",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50820868",
+   "title": "Ask HN：写作资源（408/243）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "社区 META",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+   "title": "macOS Golden Gate 疑似无视设置发送分析（HN 130/17）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "隐私发现，位次未入 Top10",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://app.ekkow.com/1503513640285438903",
+   "title": "中国聚变装置等离子体稳定 3 小时（HN 78/10）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "科学快讯，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://awill.co/uwb-pt1",
+   "title": "Show HN：UWB 原理（64/18）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://daemonless.io/",
+   "title": "Daemonless：160+ FreeBSD OCI 容器（121/20）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "个人项目",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.huggingface.co/papers/2612.15097",
+   "title": "HF：WeMM-Embedding-Omni（52 赞）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.huggingface.co/papers/2612.13254",
+   "title": "HF：Spec2Repo coding agents 基准（34 赞）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://www.huggingface.co/papers/2612.14240",
+   "title": "HF：SAMTok-v2（34 赞）",
+   "issue": "TECH-212",
+   "status": "excluded",
+   "reason": "T3 论文，热度未达线",
+   "evaluated_on": "2026-12-11"
   }
  ]
 }
