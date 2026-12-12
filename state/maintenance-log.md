@@ -740,3 +740,11 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 31 轮正常；sierra（rss.xml）连续第 22 轮正常；theinformation（/feed，Atom）连续第 28 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +30 published / +70 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-11T00:55Z）；daily-runs.json 追加 2026-12-11 发布记录（简报 reports/digest-2026-12-11.md，10 条）。
+
+## 2026-12-12（TECH-215）采集轮维护
+
+- 采集窗口 2026-12-10T00:00Z 起 48h；25 个启用源全部探测，全部可达（HTTP 200）。原始抓取存本地 data/2026-12-12/（不入 Git）。
+- 深度轮异常记录：deepmind RSS 首轮解析报 invalid token，原始字节重抓后解析成功（内容正常，入口不变，非降级信号）；meta_ai/scale/cursor/a16z 为 HTML 机读，无窗口内可发布条目（cursor 最新 lastmod 12-07 在窗口外）。
+- HF Daily Papers API 返回 50 条，批次跨度 12-04~12-09，12-10/12-11 批次连续两日未返回（与 TECH-212 轮一致）；不作为源故障，继续观察。
+- 维护决定：**config/sources.json 本轮无需改动**——无源触发降级/恢复阈值，无新入口迁移，无新来源达到纳入评估条件；不重写清单、不生成同内容备份。健康明细见 state/source-health.json（本轮覆盖）。
+- 去重与转正：本日新增 published 24 条、excluded 34 条；acceleration-in-ai-capabilities、working-papers/2026-04（TECH-212 曾以"原发日期未确认"排除）、stripe-claude-duet（TECH-212 位次排除）三 URL 由 excluded 转为 TECH-215 published（同 URL 唯一，最新决定覆盖，无重复条目）；TECH-212 既有 excluded 条目（jensen-plan、nscale、google-resign 等）保持不变，事件升级内容以新 URL 发布。

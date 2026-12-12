@@ -37597,10 +37597,12 @@
   {
    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
    "title": "Anthropic：Understanding the acceleration in AI capabilities（12-10）",
-   "issue": "TECH-212",
-   "status": "excluded",
-   "reason": "研究随笔，信息密度未入 Top10",
-   "evaluated_on": "2026-12-11"
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "anthropic-risk-update-pacing-acceleration",
+   "source_pub_time": "2026-12-10T22:18Z"
   },
   {
    "url": "https://www.anthropic.com/legal/privacy",
@@ -37612,11 +37614,13 @@
   },
   {
    "url": "https://www.anthropic.com/research/working-papers/2026-04",
-   "title": "Anthropic working paper：Recursive Self-Improvement",
-   "issue": "TECH-212",
-   "status": "excluded",
-   "reason": "working-paper 页面 lastmod 触碰，原始发布未能确认为窗口内新发布",
-   "evaluated_on": "2026-12-11"
+   "title": "Anthropic 工作论文 2026-04（加速建模全文）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "anthropic-risk-update-pacing-acceleration",
+   "source_pub_time": "2026-12-10T22:02Z"
   },
   {
    "url": "https://openai.com/policies/au-privacy-information",
@@ -37677,10 +37681,12 @@
   {
    "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
    "title": "Stripe：Claude Duet 集成",
-   "issue": "TECH-212",
-   "status": "excluded",
-   "reason": "厂商产品集成动态，位次未入 Top10",
-   "evaluated_on": "2026-12-11"
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "stripe-claude-duet-provisioning",
+   "source_pub_time": "2026-12-10"
   },
   {
    "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
@@ -38137,6 +38143,488 @@
    "status": "excluded",
    "reason": "T3 论文，热度未达线",
    "evaluated_on": "2026-12-11"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "OpenAI：Introducing GPT-6.3 Astra（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "gpt63-astra-flagship-release",
+   "source_pub_time": "2026-12-11T19:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50857431",
+   "title": "HN：GPT-6.3 Astra（978 分/551 评）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "gpt63-astra-flagship-release",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "title": "Artificial Analysis：Astra 新智能第二、成本约 1/4",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "gpt63-astra-flagship-release",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50859326",
+   "title": "HN：Astra 距 Fable 5.2 仅 1 分、成本约 1/4（155 分/57 评）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "gpt63-astra-flagship-release",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "title": "Federal Register 预公布：关键量子与半导体技术管制规则（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "bis-quantum-semiconductor-export-controls",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html",
+   "title": "KPMG：BIS 全球许可要求解析",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "bis-quantum-semiconductor-export-controls",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296",
+   "title": "CNA：美对量子/半导体技术实施全球出口许可（含受控四类清单）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "bis-quantum-semiconductor-export-controls",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.bloomberglaw.com/international-trade/us-to-impose-export-curbs-on-technology-in-quantum-computing-1",
+   "title": "Bloomberg Law：量子技术出口管制（付费墙，标题/导语核验）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "bis-quantum-semiconductor-export-controls",
+   "source_pub_time": "2026-12-11T20:30Z"
+  },
+  {
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "title": "impidev：TRACE 法案与 Anthropic 资金/政策联系梳理（附 FEC 申报）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "trace-act-anthropic-links-backlash",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50852005",
+   "title": "HN：TRACE/Amodei 分析（1758 分/868 评，全日第一）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "trace-act-anthropic-links-backlash",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://openface.co/",
+   "title": "OpenFace：开源模型去中心化永久归档（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "openface-open-weights-archive",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50850418",
+   "title": "HN：OpenFace（847 分/171 评）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "openface-open-weights-archive",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "title": "TechCrunch：黄仁勋众议院情报委员会闭门听证受挫（含端到端合规模式陈述）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "nvidia-end-to-end-compliance-house-hearing",
+   "source_pub_time": "2026-12-11T15:59Z"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "title": "CNBC：黄仁勋闭门听证，Crenshaw 表态",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "nvidia-end-to-end-compliance-house-hearing",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "title": "Anthropic：8 月风险报告更新（错位 low↑、自动化 R&D uncertain）（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "anthropic-risk-update-pacing-acceleration",
+   "source_pub_time": "2026-12-11T00:24Z"
+  },
+  {
+   "url": "https://cryptography-letter.ai",
+   "title": "密码学家联名声明：要求开放模型用于密码研究（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "ai-crypto-weakness-pqc-response",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "title": "Cloudflare：Ahead of the deadline——域名证书后量子迁移时间表（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "ai-crypto-weakness-pqc-response",
+   "source_pub_time": "2026-12-11T15:59Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50852427",
+   "title": "HN：密码学家声明（323 分/84 评）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "secondary",
+   "event": "ai-crypto-weakness-pqc-response",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+   "title": "Anthropic：Model Hardware Standard 研究预览（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "anthropic-model-hardware-standard",
+   "source_pub_time": "2026-12-11T14:50Z"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "title": "OpenAI 客户故事：Mozilla 用 GPT-6 Cyber 找出 146 个 Firefox bug（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "mozilla-gpt6-cyber-firefox",
+   "source_pub_time": "2026-12-11T00:00Z"
+  },
+  {
+   "url": "https://sierra.ai/blog/unity",
+   "title": "Sierra：Unity——bring your own harness（一手）",
+   "issue": "TECH-215",
+   "status": "published",
+   "published_on": "2026-12-12",
+   "role": "primary",
+   "event": "sierra-unity-harness-first",
+   "source_pub_time": "2026-12-11T14:00Z"
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+   "title": "Microsoft Research：NeurIPS 2026 参会综述",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "会议综述，密度不足",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+   "title": "Cloudflare：Open-sourcing Infire（Rust 推理引擎开源）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "T1 工程发布，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+   "title": "Netflix：Inference in Netflix's Model Serving",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "T1 工程复盘，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://research.meta.ai/blog/psival",
+   "title": "Meta MSL：PSIVal 长时程个人超智能评测（最强模型通过率 27.6%）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "评测框架研究发布，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "title": "TechCrunch：SpaceX 数据中心 64 英尺围墙",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "本地争议动态，密度不足",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "title": "TechCrunch：热泵散热初创融资 $320M",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "融资短讯，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "title": "TechCrunch：国有化 AI 之弊",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "title": "TechCrunch：Nvidia 股价完全回吐涨幅",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "行情动态（并入 Nvidia 事件口径）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "title": "TechCrunch：Nvidia 10-Q 新增一批业务风险警示",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "已发布 nvidia-10q 事件链（TECH-209）延伸",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "title": "TechCrunch：AI agent Instinct 独立 App",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "消费 agent 短讯",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies",
+   "title": "TI 简报：量子技术出口限制",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙简报（事实以 Federal Register/KPMG/CNA 独立核验并发布）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-projec",
+   "title": "TI 简报：Nscale 暂停 Anthropic 数据中心工程",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件延续（TECH-212 已排除 TC 版），付费墙单源",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-down-testimony",
+   "title": "TI 简报：议员呼吁黄仁勋辞职",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件付费墙简报（TechCrunch/CBS 已收录议员反应）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-",
+   "title": "TI 简报：Nvidia 拟改商业模式遏制芯片走私",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件付费墙（黄仁勋陈述以 TechCrunch 收录）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/feds-urge-companies-patch-critical-flaw-windows-software",
+   "title": "TI 简报：联邦敦促修复 Windows 严重漏洞",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件（NemesIIS，TECH-212 已发布 CISA 警报）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+   "title": "TI 简报：OpenAI 力图以 Astra 回血",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件付费墙（OpenAI 一手已收录）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit",
+   "title": "TI：Vercel/Plaid 启动 IPO 步骤；Anthropic 并购文化",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts",
+   "title": "TI：开源 AI 快速扩张、安全投入滞后",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙单源分析",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-big-shift-means",
+   "title": "TI：Nvidia 大转向意味着什么",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件付费墙分析",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
+   "title": "TI：Nvidia 转向租卡或缓解 neocloud 信贷危机",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "同事件付费墙分析",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-co",
+   "title": "TI：Nadella 投资与微软 agent 控制竞争的初创",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthro",
+   "title": "TI：客户可轻易换模型但仍选 Anthropic",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙单源分析",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-com",
+   "title": "TI：国会拟切断中国对美境内 AI 算力访问",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "付费墙单源立法动向，未经独立核验",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "title": "MSNightmare（披露 14 个 Windows 零日的研究者）据报离世",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "敏感人身消息，单源博客未核验，不入新闻（HN 448/226）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "title": "IBM 禁止员工谈论 HashiCorp 事件",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "单推文源，未经独立核验（HN 263/69）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "title": "Claude 因疑似 Kindle 去 DRM 自行终止任务",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "个人经历推文轶事（HN 297/232）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "title": "Charm Crush v1.0（终端编码 agent）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "工具版本发布，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://earendil.com/posts/radius/",
+   "title": "Radius 项目发布页",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "新项目页面，信息密度待验证，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://arxiv.org/abs/2509.24372",
+   "title": "Evolution strategies at scale（HN 167/37）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "2025-09 旧论文的今日讨论，非新发布",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+   "title": "RISC-V ISA 手册获批 ISO/IEC 26791 国际标准（唯一获批 ISA）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "标准里程碑单事实条目，位次未入（HN 74/22）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "title": "Black Hat EU 2026：多国护照/签证/移民系统 API 漏洞披露（研究者称已全部修复）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "单研究者披露，位次未入（HN 463/160）",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "DeepMind：CANOS-PST/Switch 毫秒级缓解电网阻塞",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "T1 研究发布，位次未入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.huggingface.co/papers/2612.17181",
+   "title": "HF Daily Papers：3D Coding 综述（116 赞，批次峰值）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "12-09 批次超出本窗口起点（48h），未纳入",
+   "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://www.huggingface.co/papers/2612.17246",
+   "title": "HF Daily Papers：理解并利用基础模型潜在知识（83 赞）",
+   "issue": "TECH-215",
+   "status": "excluded",
+   "reason": "12-09 批次超出本窗口起点，未纳入",
+   "evaluated_on": "2026-12-12"
   }
  ]
 }
