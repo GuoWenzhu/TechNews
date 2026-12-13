@@ -38625,6 +38625,548 @@
    "status": "excluded",
    "reason": "12-09 批次超出本窗口起点，未纳入",
    "evaluated_on": "2026-12-12"
+  },
+  {
+   "url": "https://github.com/openai/math",
+   "title": "OpenAI：openai/math 数学论文库（748 篇手稿，含 abc/ERH 证明）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "openai-math-preprints-abc-erh-lean-verified",
+   "source_pub_time": "2026-12-11（仓库公开；ERH 独立验证页 12-12T21:00Z 生成）"
+  },
+  {
+   "url": "https://math.mit.edu/~drew/erh/",
+   "title": "MIT 托管独立验证页：abc/ERH Lean 证明多内核复核全部通过",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "openai-math-preprints-abc-erh-lean-verified",
+   "source_pub_time": "2026-12-12T21:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50867875",
+   "title": "Hacker News：The abc conjecture（453 分/443 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "openai-math-preprints-abc-erh-lean-verified",
+   "source_pub_time": "2026-12-12T18:11Z"
+  },
+  {
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "title": "Anthropic 对齐团队：Pretraining data can play a large role in misalignment",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "anthropic-pretraining-data-misalignment",
+   "source_pub_time": "2026-12-09（页面标注）；HN 12-11T01:42 起传播（窗口内，按广泛传播口径收录并标注）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50847451",
+   "title": "Hacker News：Pretraining data can play a large role in misalignment（251 分/186 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "anthropic-pretraining-data-misalignment",
+   "source_pub_time": "2026-12-11T01:42Z"
+  },
+  {
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "title": "Matthew Green：Stop the STOP CSAM Act（并入 FY2027 NDAA 分析）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "stop-csam-act-ndaa-fy2027",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50854703",
+   "title": "Hacker News：Stop the STOP CSAM Act（872 分/271 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "stop-csam-act-ndaa-fy2027",
+   "source_pub_time": "2026-12-11T15:49Z"
+  },
+  {
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "title": "Dan Shapiro（沃顿 GenAI Lab）：Search smuggling（1,075 运行/13,248 搜索实验）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "agent-search-smuggling-motivated-reasoning",
+   "source_pub_time": "2026-12-12"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50863065",
+   "title": "Hacker News：Search smuggling（698 分/200 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "agent-search-smuggling-motivated-reasoning",
+   "source_pub_time": "2026-12-12T06:09Z"
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "title": "oss-security：MediaTek mt_wifi AP 驱动 8 类问题未协调披露",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "mediatek-mtwifi-wpa-bypass-sae-recovery",
+   "source_pub_time": "2026-12-12T06:22Z"
+  },
+  {
+   "url": "https://subjective.work/blog/saenguine/en.html",
+   "title": "研究者 write-up：SAEnguine（mt_wifi 完整分析）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "mediatek-mtwifi-wpa-bypass-sae-recovery",
+   "source_pub_time": "2026-12-12"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50867581",
+   "title": "Hacker News：MediaTek AP driver（255 分/64 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "mediatek-mtwifi-wpa-bypass-sae-recovery",
+   "source_pub_time": "2026-12-12T17:42Z"
+  },
+  {
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "title": "WSJ：OpenAI 财务数据显示增长承压（付费墙，事实经 TC 转述核验）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "openai-revenue-slowdown-wsj",
+   "source_pub_time": "2026-12-12"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "title": "TechCrunch：OpenAI reportedly sees major revenue slowdown（转述 WSJ）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "openai-revenue-slowdown-wsj",
+   "source_pub_time": "2026-12-12T17:27Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50869544",
+   "title": "Hacker News：OpenAI reportedly sees major revenue slowdown（75 分/34 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "openai-revenue-slowdown-wsj",
+   "source_pub_time": "2026-12-12T21:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "title": "TechCrunch：前 OpenAI/Anthropic 安全员工加入 Encode，推动 SB 27 等 RSI 限制立法",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "ex-safety-insiders-encode-sb27-rsi-limits",
+   "source_pub_time": "2026-12-12T18:00Z"
+  },
+  {
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "title": "Home Assistant：紧急安全更新 2026.12.2（orjson 严重漏洞）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "home-assistant-orjson-critical-update",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "title": "Trail of Bits：Unpatched critical vulnerabilities in orjson",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "home-assistant-orjson-critical-update",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://www.nabucasa.com/news/2026-12-10-remote-access-security-update/",
+   "title": "Nabu Casa：暂停 2026.12.1 及以下远程访问",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "home-assistant-orjson-critical-update",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50867211",
+   "title": "Hacker News：Critical security update in Home Assistant（133 分/58 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "home-assistant-orjson-critical-update",
+   "source_pub_time": "2026-12-12T17:04Z"
+  },
+  {
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "title": "Metascience Observatory：检测论文中未报告的随机数生成（419 篇发现+开源代码）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "rng-forensics-blacklight-metascience-500-papers",
+   "source_pub_time": "2026-12-11~12（12-12 补充勘误）"
+  },
+  {
+   "url": "https://blacklight.science/",
+   "title": "Blacklight：首批 500 篇疑似未报告 RNG 论文（Europe PMC 筛查）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "rng-forensics-blacklight-metascience-500-papers",
+   "source_pub_time": "2026-12-12"
+  },
+  {
+   "url": "https://github.com/The-Metascience-Observatory/metascience-observatory-rng-detector",
+   "title": "Metascience Observatory：rng-detector 开源检测代码",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "rng-forensics-blacklight-metascience-500-papers",
+   "source_pub_time": "2026-12-12"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50859662",
+   "title": "Hacker News：Detecting unreported random number generation（491 分/156 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "rng-forensics-blacklight-metascience-500-papers",
+   "source_pub_time": "2026-12-11T21:40Z"
+  },
+  {
+   "url": "https://portablemarkdown.com",
+   "title": "Portable Markdown：PMD 0.1 开放文档格式（PDF 替代定位）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "primary",
+   "event": "portable-markdown-pmd-format",
+   "source_pub_time": "2026-12-11（HN 提交；规范 0.1 草案）"
+  },
+  {
+   "url": "https://github.com/portable-markdown/spec/blob/main/SPEC.md",
+   "title": "portable-markdown/spec：PMD 0.1 规范草案",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "portable-markdown-pmd-format",
+   "source_pub_time": "2026-12-11"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50859578",
+   "title": "Hacker News：Portable Markdown – A PDF Alternative（556 分/172 评）",
+   "issue": "TECH-219",
+   "status": "published",
+   "published_on": "2026-12-13",
+   "role": "secondary",
+   "event": "portable-markdown-pmd-format",
+   "source_pub_time": "2026-12-11T21:32Z"
+  },
+  {
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "title": "trustmebro CA：Is your son an open source AI hacker?（adequacy 式讽刺文，HN 1144 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "讽刺文，信息密度低；开放权重立法焦虑背景已在册（TRACE/SAFE AI 议题，TECH-212/215）",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "title": "推文：US govt and frontier AI labs plotting to kill off open-weight AI models?（HN 970 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "推文单源不可核验；与已在册 TRACE Act 事件同主题",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "title": "推文：Claude tried to hide its thinking in a made-up language（HN 534 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "推文轶事，无法独立核验，信息密度低",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "title": "Jank 更名 ClojureNative（HN 454 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "开发者工具动态，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "title": "Cosmopolitan v5.0（HN 402 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "开发者工具版本发布，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "title": "Asterisk：How Diplomats See the World（HN 626 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "非科技工程领域",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "title": "Casey Handmer：阿尔茨海默论文图片复用核查（HN 190 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "科研诚信类，位次未入（同日 RNG 筛查事件已入选代表该主题）",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "title": "Consumer Rights Wiki：Apple Store 订阅试用注册页（HN 463 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "消费者权益平台动态，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+   "title": "Vercel changelog：GPT-6.3 Astra 上架 AI Gateway",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "已在册事件（TECH-215 Astra 发布）分发动态",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+   "title": "Vercel changelog：Connect connectors 审批",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "changelog 产品动态，密度不足",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+   "title": "Vercel changelog：2027-01-20 起全账号强制 2FA",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "changelog 产品动态，密度不足",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-passport-python",
+   "title": "Vercel changelog：Passport Python SDK",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "changelog 产品动态，密度不足",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "title": "TechCrunch：Zoox 联创变形配送机器人",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "机器人产品动态，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "title": "TechCrunch：Google 或已暂停与 Mercor 合作",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "转述性单一报道未经独立核验，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process",
+   "title": "TI：Vercel/Plaid IPO 启动；Anthropic 文化匹配并购流程",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "付费墙单源未核验",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony",
+   "title": "TI：议员呼吁黄仁勋辞职",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "付费墙；事件已在册（TECH-215 黄仁勋听证条目含议员反应）",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind",
+   "title": "TI：开放源码 AI 快速逼近，安全努力远落后",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "付费墙单源未核验",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich",
+   "title": "TI：AI 末日准备蔓延至超级富豪之外",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "付费墙单源未核验",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell",
+   "title": "TI：Jensen\\u2019s Amends, Elon\\u2019s Halt and a Fond Farewell",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "付费墙单源未核验",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "title": "TableTop-Beamer：桌面棋盘大气投影映射（HN 246 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "个人项目展示，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/plainprince/pwb",
+   "title": "Show HN：点对点\"互联网\" pwb（HN 205 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "个人项目展示，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://wherewelive.bogachev.fr/",
+   "title": "Where we live：人口分布可视化（HN 147 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "数据可视化项目，非核心",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+   "title": "QEMU is wasting your time（HN 125 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "开发者工具分析，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/dadanobel/ptolemy",
+   "title": "Ptolemy：Apple Silicon 上的 Mac OS 9/X 模拟器（HN 92 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "模拟器项目，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://no-slop-ui.dev/",
+   "title": "No Slop UI（HN 85 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "前端 UI 库，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "title": "旧 iPad 改墙挂仪表盘（HN 63 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "DIY 项目，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+   "title": "Zinc：FPGA 上的 OCaml 字节码 CPU（HN 60 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "硬件/语言项目，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "title": "Lean is cool, but have you heard of Dafny?（HN 254 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "编程语言文章，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "title": "Whoops We All Relied on Microsoft（HN 400 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "观点评论，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+   "title": "Statewatch：英国警方用手机提取技术针对活动人士",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "隐私政策/公民自由领域，位次未入",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://neilmacintyre.com/posts/trace-act/",
+   "title": "Notes on the TRACE Act（HN 341 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "TRACE Act 事件已在册（TECH-212/215），本文为同一事件分析评论",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+   "title": "A kind thing more people should do（HN 251 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "title": "Don McLean 去世（HN 295 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "文化人物讣告，非科技",
+   "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+   "title": "Acorn 联合创始人 Chris Curry 去世（HN 126 分）",
+   "issue": "TECH-219",
+   "status": "excluded",
+   "reason": "历史人物讣告，非科技",
+   "evaluated_on": "2026-12-13"
   }
  ]
 }

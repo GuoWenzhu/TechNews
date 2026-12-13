@@ -1,283 +1,283 @@
 {
  "version": 1,
  "note": "TechNews 来源健康台账：每次运行覆盖为最新一次采集结果；连续计数与维护决定见 rules/collection.md 与 maintenance-log.md",
- "last_run": "2026-12-11T00:55Z",
- "issue": "TECH-212",
+ "last_run": "2026-12-13T00:35Z",
+ "issue": "TECH-219",
  "sources": {
   "anthropic_news": {
    "tier": "T1",
    "status": "ok",
    "method": "sitemap",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 2,
-   "items_published": 2,
-   "notes": "sitemap 200；窗口内 2 条新发布（model-hardware-standard 14:50Z、risk-report-updates 00:24Z），均已发布（TECH-215 条目 7/5）"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 7,
+   "items_published": 0,
+   "notes": "sitemap 200；窗口内 7 条 lastmod 触碰核验——risk-report-updates 与 model-hardware-standard（12-11）均已在册（TECH-215 已发布），/news、/、/podcast×3 为索引/播客列表页排除入账；无遗漏一手发布"
   },
   "anthropic_research": {
    "tier": "T1",
    "status": "ok",
    "method": "sitemap",
    "entry_used": "https://www.anthropic.com/sitemap.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 4,
-   "items_published": 2,
-   "notes": "sitemap 200；窗口内 lastmod 4 条（acceleration 22:18Z、working-papers 2026-02/03/04 22:0xZ），acceleration 与 2026-04 由 TECH-212 排除转 TECH-215 发布（TECH-215 条目 5），2026-02/03 并入同事件排除；acceleration 原发日期以 sitemap 为准（TECH-212 曾存疑，本日交叉引证确认为 12-10/11 集群发布）"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
+   "items_published": 0,
+   "notes": "与 anthropic_news 共用 sitemap；research/ 路径窗口内 0 条新触碰"
   },
   "openai": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://openai.com/news/rss.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 6,
-   "items_published": 2,
-   "notes": "rss 200；窗口内 6 条：GPT-6.3 Astra（19:00Z）、Mozilla GPT-6 Cyber 已发布；Investing in SF / human rights / AU privacy / molecular 排除入账"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 2,
+   "items_published": 0,
+   "notes": "rss 200；窗口内 2 条（Mozilla GPT-6 Cyber 客户故事、GPT-6.3 Astra）均已在册（TECH-215 已发布），无新增"
   },
   "deepmind": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://deepmind.google/blog/rss.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 3,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 1,
    "items_published": 0,
-   "notes": "rss 200（首轮 ET 解析异常，原始字节重抓后解析成功）；窗口内 3 条（grid congestion 12-11、transcription/AlphaFold 12-10 已于 TECH-212 发布）；grid congestion 评估排除入账"
+   "notes": "rss 200；窗口内 1 条（CANoS 电网阻塞缓解，12-11T14:59Z）已在册（TECH-215 排除：位次未入），不重复发布"
   },
   "meta_ai": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://research.meta.ai/blog",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "html 200；窗口内 1 条（psival 12-11），评估排除入账；muse-ember-1-1 为 12-08 窗口外"
+   "notes": "HTML 200；窗口内 1 条（PSIVal，Dec 11）已在册（TECH-215 排除：位次未入）；muse-ember-1-1（Dec 8 featured）窗口外在册"
   },
   "msresearch": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://www.microsoft.com/en-us/research/blog/feed/",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "rss 200；窗口内 1 条（NeurIPS 2026 综述），排除入账"
+   "notes": "feed 200；窗口内 1 条（NeurIPS 2026 综述，12-11T02:00Z）已在册（TECH-215 排除：会议综述密度不足）"
   },
   "mistral": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://mistral.ai/rss.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；窗口内 0 条"
+   "notes": "rss 200（99 条）；窗口内 0 条"
   },
   "sierra": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://sierra.ai/rss.xml",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 2,
-   "items_published": 1,
-   "notes": "rss 200；窗口内 2 条：Unity（14:00Z）已发布；multi-agent 观点文排除并入"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 1,
+   "items_published": 0,
+   "notes": "rss 200；窗口内 1 条（Unity: Bring your own harness，12-11T14:00Z）已在册（TECH-215 已发布）"
   },
   "scale": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://scale.com/blog",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 1,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "html 200；窗口内 1 条（Scaling Impact），排除入账"
+   "notes": "HTML 200；最新 2026-12-06，窗口内 0 条"
   },
   "github": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://github.blog/feed/",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 2,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；窗口内 2 条：May 事件最终报告已于 TECH-212 发布跳过；availability report 排除入账"
+   "notes": "feed 200；窗口内 0 条"
   },
   "shopify": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://shopify.engineering/blog.atom",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；窗口内 0 条"
+   "notes": "atom 200（447 条）；窗口内 0 条"
   },
   "netflix": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://netflixtechblog.com/feed",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 1,
    "items_published": 0,
-   "notes": "rss 200；窗口内 1 条（Model Serving 推理架构），排除入账"
+   "notes": "feed 200；窗口内 1 条（Model Serving 推理演进，12-11T17:01Z）已在册（TECH-215 排除：位次未入）"
   },
   "airbnb": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://medium.com/feed/airbnb-engineering",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；窗口内 0 条"
+   "notes": "feed 200；窗口内 0 条"
   },
   "stripe": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://stripe.com/blog/feed.rss",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 2,
-   "items_published": 1,
-   "notes": "rss 200；窗口内 2 条：Claude Duet 集成由 TECH-212 排除转 TECH-215 发布（本日完成接入落地核验）；100 fastest-growing AI companies 排除入账"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
+   "items_published": 0,
+   "notes": "feed 200；窗口内 0 条"
   },
   "cloudflare": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://blog.cloudflare.com/rss/",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 5,
-   "items_published": 1,
-   "notes": "rss 200；窗口内 5 条：pq-your-domain（15:59Z）已发布（TECH-215 条目 6）；Artifacts/1.1.1.1 Belgium 已于 TECH-212 发布跳过；Cloud Workload Security、Infire 开源排除入账"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 2,
+   "items_published": 0,
+   "notes": "rss 200；窗口内 2 条：pq-your-domain 已在册（TECH-215 已发布）、open-sourcing-infire 已在册（TECH-215 排除：位次未入）"
   },
   "vercel": {
    "tier": "T1",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://vercel.com/atom",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 0,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 4,
    "items_published": 0,
-   "notes": "rss 200；窗口内 0 条"
+   "notes": "atom 200（100 条）；窗口内 4 条 changelog（Astra gateway/2FA/connectors/Passport Python）评估排除入账"
   },
   "cursor": {
    "tier": "T1",
    "status": "ok",
    "method": "html",
    "entry_used": "https://cursor.com/blog",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "html 200；窗口内 0 条（12 月最新 lastmod 12-07，窗口外；joining-spacex 为 2026-08-14 旧文）"
+   "notes": "HTML 200；最新 lastmod 2026-12-07，窗口内 0 条"
   },
   "a16z": {
    "tier": "T2",
    "status": "ok",
    "method": "html",
    "entry_used": "https://a16z.com/ai/",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 0,
    "items_published": 0,
-   "notes": "html 200；窗口内 0 条"
+   "notes": "HTML 200；最新 2026-11-18，窗口内 0 条"
   },
   "hn": {
    "tier": "T2",
    "status": "ok",
    "method": "algolia-api",
    "entry_used": "https://hn.algolia.com/api/v1/search + front_page",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 30,
-   "items_published": 5,
-   "notes": "algolia 200；front_page 30 条 + 检索核验；发布 HN 链接 5 条（Astra 主帖/AA 帖、TRACE 帖 1758 分、OpenFace 帖 847 分、密码学家声明帖）；MSNightmare/IBM 推文/DRM 轶事/Crush/Radius/ES 旧论文/RISC-V/passport 逐条评估排除入账"
+   "items_published": 9,
+   "notes": "algolia 200；front_page 30 条 + search_by_date points>60 100 条核验；发布 9 条 HN 链接（OpenAI math abc 帖、Anthropic 预训练错位帖、STOP CSAM 帖、search smuggling 帖、MediaTek 帖、HA orjson 帖、OpenAI 营收帖、RNG 筛查帖、Portable Markdown 帖）；trustmebro 讽刺文 1144 分/MSNightmare/IBM 推文/DRM/Radius/Crush/护照/earendel 等按在册或位次逐条排除入账"
   },
   "techcrunch_ai": {
    "tier": "T2",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://techcrunch.com/category/artificial-intelligence/feed",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 16,
-   "items_published": 1,
-   "notes": "rss 200；窗口内 16 条：jensen-bad-day 已发布（TECH-215 条目 4）；stock/warnings/nscale/google-resign 及消费产品类逐条排除入账"
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 10,
+   "items_published": 2,
+   "notes": "feed 200；窗口内 10 条；发布 2 条（安全员工加入 Encode 一手报道、OpenAI 营收放缓 TC 转述）；nationalizing AI 观点/SpaceX 围墙/Zoox 机器人/Mercor 排除入账；黄仁勋听证、股价、Instinct、热泵融资已在册"
   },
   "theinformation": {
    "tier": "T2",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://www.theinformation.com/feed",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 20,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 9,
    "items_published": 0,
-   "notes": "rss 200；窗口内 20 条：全部付费墙单源，逐条评估——quantum 简报的事实以 Federal Register/KPMG/CNA 独立核验并发布；其余同事件/单源分析排除入账"
+   "notes": "feed 200（Atom）；窗口内 9 条付费墙逐条评估排除入账（其中 quantum restrictions/Astra rebound/黄仁勋辞职 3 条关联事件已在册 TECH-215）"
   },
   "arxiv_csai": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.AI",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
    "items_in_window": 403,
    "items_published": 0,
-   "notes": "rss 200；12-11 批次 403 条，无高热度单篇入选"
+   "notes": "rss 200；12-12 周六批次 403 篇（窗口内），标题扫描无高热单篇（Qwen-SVG 已在册 TECH-212，AgentsOS 无讨论热度），不入选"
   },
   "arxiv_cscl": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.CL",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 155,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；12-11 批次 155 条，无高热度单篇入选"
+   "notes": "rss 200；周六批次空（周末 skip days），非故障"
   },
   "arxiv_cslg": {
    "tier": "T3",
    "status": "ok",
    "method": "rss",
    "entry_used": "https://rss.arxiv.org/rss/cs.LG",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 363,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "rss 200；12-11 批次 363 条，无高热度单篇入选"
+   "notes": "rss 200；周六批次空（周末 skip days），非故障"
   },
   "hf_papers": {
    "tier": "T3",
    "status": "ok",
    "method": "api",
    "entry_used": "https://huggingface.co/api/daily_papers",
-   "collected_at": "2026-12-12T00:05Z-00:25Z (Asia/Shanghai 08:05-08:25)",
-   "window": "2026-12-10T00:00Z 起 48h",
-   "items_in_window": 50,
+   "collected_at": "2026-12-13T00:05Z-00:35Z (Asia/Shanghai 08:05-08:35)",
+   "window": "2026-12-11T00:00Z 起 48h",
+   "items_in_window": 0,
    "items_published": 0,
-   "notes": "api 200；返回 50 条（批次跨度 12-04~12-09，12-10/12-11 批次 API 未返回）；3D Coding 116 赞/latent-knowledge 83 赞为 12-09 批次超出本窗口起点，排除入账"
+   "notes": "api 200 返回 50 条：12-10 批次 26 篇（窗口外原发，本轮首次返回）、12-09 及更早 24 条均在册或窗口外；12-11/12-12 批次仍未返回（连续第三日），继续观察"
   }
  }
 }

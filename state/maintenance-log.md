@@ -748,3 +748,18 @@
 - HF Daily Papers API 返回 50 条，批次跨度 12-04~12-09，12-10/12-11 批次连续两日未返回（与 TECH-212 轮一致）；不作为源故障，继续观察。
 - 维护决定：**config/sources.json 本轮无需改动**——无源触发降级/恢复阈值，无新入口迁移，无新来源达到纳入评估条件；不重写清单、不生成同内容备份。健康明细见 state/source-health.json（本轮覆盖）。
 - 去重与转正：本日新增 published 24 条、excluded 34 条；acceleration-in-ai-capabilities、working-papers/2026-04（TECH-212 曾以"原发日期未确认"排除）、stripe-claude-duet（TECH-212 位次排除）三 URL 由 excluded 转为 TECH-215 published（同 URL 唯一，最新决定覆盖，无重复条目）；TECH-212 既有 excluded 条目（jensen-plan、nscale、google-resign 等）保持不变，事件升级内容以新 URL 发布。
+
+## 2026-12-13（TECH-219）采集轮维护
+
+- 采集窗口 2026-12-11T00:00Z 起 48h；25 个启用源全部探测，全部可达（HTTP 200）。原始抓取存本地 data/2026-12-13/（不入 Git）。arXiv cs.CL/cs.LG 周六批次为空（feed skip days，非故障）；cs.AI 12-12 批次 403 篇正常。
+- HF Daily Papers API 本轮返回 50 条：12-10 批次 26 篇首次返回但原发窗口外（不逐条入账），12-11/12-12 批次连续第三日未返回；继续观察，不作源故障。
+- Anthropic sitemap 窗口内 7 条 lastmod 触碰核验：risk-report-updates、model-hardware-standard 均为 TECH-215 已发布事件对应页；其余 5 条为 /news、/、/podcast×3 索引/播客列表页，排除入账。research/ 路径 0 新触碰。
+- T1 排除口径说明：TECH-215 当日按"位次未入"排除的 5 条窗口内条目（deepmind canos、cloudflare infire、meta psival、netflix model-serving、msresearch neurips）本轮窗口再现，维持排除不重复发布；sierra unity、openai mozilla/astra、cloudflare pq-your-domain 已发布，跳过。
+- 付费墙口径：The Information 窗口内 9 条逐条评估排除（3 条关联 TECH-215 已在册事件，6 条付费墙单源未核验维持排除先例）。
+- HN 口径：front_page 30 条 + search_by_date points>60 100 条逐条评估；TECH-215 轮已排除条目（MSNightmare、IBM/HashiCorp 推文、DRM 轶事、Crush、Radius、passport、franzbruckhoff 推文等）维持排除；新评估排除 34 条（含 trustmebro 讽刺文 1144 分、ClojureNative、Cosmopolitan 5.0、Asterisk diplomats、Apple wiki、HN >60 分项目帖等）。
+- Anthropic alignment 子域说明：alignment.anthropic.com/2026/pretraining-misalignment（页面标注 12-09 发布，HN 12-11 传播入窗口）经 alignment.anthropic.com 一手核验后按"广泛传播+一手"口径收录（LibGen 先例），发布时间已标注；该子域为 Anthropic 官方对齐团队博客，归属 anthropic_research 同源覆盖，不新增来源。
+- T3：arXiv cs.AI 周六批次 403 篇标题扫描无高热单篇；hf_papers 窗口内 0 条。
+- 维护决定：**config/sources.json 本轮无需改动**——25 源全部可达，无源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛（本轮引用的 math.mit.edu、github.com/openai、alignment.anthropic.com、openwall.com、subjective.work、danshapiro.com、home-assistant.io、trailofbits.com、nabucasa.com、wsj.com、moreisdifferent.blog、blacklight.science、portablemarkdown.com、trustmebrocertificateauthority.com 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 32 轮正常；sierra（rss.xml）连续第 23 轮正常；theinformation（/feed，Atom）连续第 29 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（scale 最新 12-06、cursor 最新 12-07、a16z 最新 11-18，窗口外）。
+- 台账更新：processed-urls.json +27 published / +34 excluded（另 6 条已在册自动跳过）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-13T00:35Z）；daily-runs.json 追加 2026-12-13 发布记录（简报 reports/digest-2026-12-13.md，10 条）。
