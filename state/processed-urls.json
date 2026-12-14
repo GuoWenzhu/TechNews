@@ -39167,6 +39167,704 @@
    "status": "excluded",
    "reason": "历史人物讣告，非科技",
    "evaluated_on": "2026-12-13"
+  },
+  {
+   "url": "https://azure.status.microsoft/en-us/status",
+   "title": "Azure 官方状态页：Storage 跨多区域故障公告（37 区域/13 服务）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "azure-storage-global-outage-dec13",
+   "source_pub_time": "2026-12-13T17:30Z 起更新"
+  },
+  {
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "title": "The Register：Azure 存储全球故障独立报道",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "azure-storage-global-outage-dec13",
+   "source_pub_time": "2026-12-13T22:22Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50880412",
+   "title": "Hacker News：Global Azure Outage（142 分/26 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "azure-storage-global-outage-dec13",
+   "source_pub_time": "2026-12-13T19:57Z"
+  },
+  {
+   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+   "title": "Binary Ninja/Vector 35：Breaking HDCP 2.x keys in the firmware（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "hdcp-2x-keys-ai-agent-monitor-firmware",
+   "source_pub_time": "2026-12-10（HN 12-12T21:18Z 传播入窗）"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+   "title": "Tom's Hardware：AI agent 破解 HDCP 独立报道",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "hdcp-2x-keys-ai-agent-monitor-firmware",
+   "source_pub_time": "2026-12-12 前后"
+  },
+  {
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "title": "MLQ.ai：AI agent 破解 HDCP（HN 链接文）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "hdcp-2x-keys-ai-agent-monitor-firmware",
+   "source_pub_time": "2026-12-12 前后"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50869724",
+   "title": "Hacker News：AI agent cracks HDMI's HDCP 2.x（361 分/110 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "hdcp-2x-keys-ai-agent-monitor-firmware",
+   "source_pub_time": "2026-12-12T21:18Z"
+  },
+  {
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "title": "AIR Research：AI Hulud 针对 AI agent 配置文件的在野攻击活动（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "ai-hulud-agent-config-supply-chain",
+   "source_pub_time": "活动爆发 2026-12-07T01:41Z（报告经 HN 12-13T18:47Z 传播）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50879674",
+   "title": "Hacker News：AI Hulud（89 分/52 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "ai-hulud-agent-config-supply-chain",
+   "source_pub_time": "2026-12-13T18:47Z"
+  },
+  {
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "title": "Anthropic Institute：490,074 人/180 国调查分析（一手，187,098 份公开访谈）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "anthropic-institute-490k-user-survey",
+   "source_pub_time": "2026-12-10（TC 12-13T19:33Z 报道）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "title": "TechCrunch：Claude users' biggest request is AI safety",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "anthropic-institute-490k-user-survey",
+   "source_pub_time": "2026-12-13T19:33Z"
+  },
+  {
+   "url": "https://safe-c-project.github.io/",
+   "title": "Safe C/C++：编译期可验证内存安全项目（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "safe-c-compile-time-memory-safety",
+   "source_pub_time": "2026-12-13（HN 提交）"
+  },
+  {
+   "url": "https://github.com/safe-c-project/safe-c",
+   "title": "GitHub safe-c-project/safe-c 仓库",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "safe-c-compile-time-memory-safety",
+   "source_pub_time": "2026-12-13"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50873078",
+   "title": "Hacker News：Memory safe C and C++（336 分/239 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "safe-c-compile-time-memory-safety",
+   "source_pub_time": "2026-12-13T05:21Z"
+  },
+  {
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "title": "sid.ai 研究：LLM 输出每 15 天≈一个可索引公网（一手，厂商研究）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "sidai-llm-output-web-every-15-days",
+   "source_pub_time": "2026-12-13（HN 提交）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50879862",
+   "title": "Hacker News：AI is writing the equivalent of the public internet every 15 days（302 分/218 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "sidai-llm-output-web-every-15-days",
+   "source_pub_time": "2026-12-13T19:06Z"
+  },
+  {
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "title": "Gravity Linux：M4 全系 Alpha（Vulkan 1.4，M5 逆向完成）（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "gravity-linux-m4-alpha",
+   "source_pub_time": "2026-12-13"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50880229",
+   "title": "Hacker News：Linux for M4 Macs with Vulkan 1.4（287 分/135 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "gravity-linux-m4-alpha",
+   "source_pub_time": "2026-12-13T19:39Z"
+  },
+  {
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "title": "Microsoft Edge 博客：Web Install API（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "web-install-api-edge-chromium",
+   "source_pub_time": "2026-12-10（HN 12-13T00:21Z 传播入窗）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50871407",
+   "title": "Hacker News：Installing PWA just became way easier（318 分/91 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "web-install-api-edge-chromium",
+   "source_pub_time": "2026-12-13T00:21Z"
+  },
+  {
+   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "title": "Tom's Hardware：希捷明年 HDD 产能售罄/毛利率 20%→60%（巴克莱会议转述）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "seagate-2027-hdd-supply-sold-out",
+   "source_pub_time": "巴克莱会议表态（DigiTimes 2026-12-10 报道；TH/HN 12-13T01:05Z 传播）"
+  },
+  {
+   "url": "https://www.digitimes.com/news/a20261210VL205/seagate-price-data-data-center-cost.html",
+   "title": "DigiTimes：Seagate 价格/数据中心成本原始报道",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "seagate-2027-hdd-supply-sold-out",
+   "source_pub_time": "2026-12-10"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50871734",
+   "title": "Hacker News：Seagate has sold out all of next year's HDD supply（272 分）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "seagate-2027-hdd-supply-sold-out",
+   "source_pub_time": "2026-12-13T01:05Z"
+  },
+  {
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "title": "pirateface Canonical Packing Standard v1：开放权重模型确定性 infohash（一手）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "primary",
+   "event": "deterministic-bittorrent-open-weight-models",
+   "source_pub_time": "2026-12-13（HN 提交）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50876782",
+   "title": "Hacker News：Deterministic BitTorrent Infohashes for Open-Weight Models（233 分/39 评）",
+   "issue": "TECH-222",
+   "status": "published",
+   "published_on": "2026-12-14",
+   "role": "secondary",
+   "event": "deterministic-bittorrent-open-weight-models",
+   "source_pub_time": "2026-12-13T14:26Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50879244",
+   "title": "Ask HN: What are you optimistic about?（587 分/1136 评）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "开放式讨论帖，非新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+   "title": "Disappearing White Christmas（HN 378 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "气候数据分析博客，非行业新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50878706",
+   "title": "Ask HN: What are your favorite niche books?（457 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "讨论帖，非新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "title": "医疗 CEO 薪酬 vs 账单（HN 456 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "非科技行业",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://pet-the-cat.pages.dev/",
+   "title": "Cat Petting Simulator（HN 505 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味项目",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://iforgot.apple.com/",
+   "title": "Apple 密码重置页 12-13 短时 503（HN 366 分/211 评）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "单点服务中断，原因与范围未明，不足单列（Azure 故障已单列）",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50875702",
+   "title": "HN：Apple's password reset was offline with error 503（366 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "同上，随主 URL 一并排除",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "title": "First steps on a new server（HN 363 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "运维经验帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "title": "把家乡做成 144km² 开放世界（HN 282 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味项目",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "title": "KAUST 降温织物（HN 239 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "材料科学新闻，非工程/Agent/AI 主线",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+   "title": "南大洋贝类溶解阈值（HN 214 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "非科技行业",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "title": "IEEE Spectrum：Humans Have Rights. Machines Do Not（HN 187 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "观点文，无新事实",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "title": "Bosch 智能家居 EMFI 提取固件（HN 185 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "复现 2021 年 LimitedResults 已知 EFM32 缺陷，无新漏洞，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50872883",
+   "title": "HN：EMFI 提取智能家居固件帖（185 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "同上",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/rokartur/rscode",
+   "title": "RScode：Rust 版 VSCode 克隆（HN 172 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "项目帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+   "title": "经济学人：托尔金（HN 162 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://jyn.dev/rust-needs-to-decentralize/",
+   "title": "Rust Needs to Decentralize（HN 152 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "社区治理观点文",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/Pauli1Go/a12z-linux",
+   "title": "2020 iPad Pro 跑 Debian（HN 151 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味移植",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+   "title": "Google Fi 增加 Verizon 第二 5G 网络（HN 145 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "运营商产品动态，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+   "title": "FT：得州拟建数据中心多数无客户（HN 143 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+   "title": "S-Transistors 石墨烯超导晶体管良率（HN 139 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "前沿硬件单源，未达收录线",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+   "title": "What the old internet was（HN 129 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "title": "破解宜家空气监控器（HN 122 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "个人项目帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/jthwho/bmds",
+   "title": "BMDS – Bare Metal Do Stuff（HN 118 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "项目帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "title": "openai/math Schanuel 猜想预印本（HN 121 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "openai/math 事件已于 TECH-219 发布，同一事件不重复",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+   "title": "openai/math 奇数 Zeta 值代数独立性预印本（HN 67 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "同上",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+   "title": "Politico：科技巨头收缩 NDA（HN 100 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "行业法律动态，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://eraofai.org/",
+   "title": "AI Era：AI 开放时间线（HN 100 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "项目帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/Azzurriii/egron",
+   "title": "Egron：macOS 防火墙（HN 97 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "项目帖",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+   "title": "英国房租后收入城市榜（HN 86 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+   "title": "Oxford Handbooks（HN 85 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "非科技",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+   "title": "Opus/Sonnet 违反 skills 书面规则（HN 81 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "单源 agent 行为观察，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50872677",
+   "title": "HN：Opus and Sonnet keep breaking written rules in skills（81 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "同上",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+   "title": "1.1T 参数模型离线跑在 $499 笔记本（HN 80 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "单源性能声明未经独立核验",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+   "title": "OnePlus Pad 2 Pro 跑 macOS（HN 78 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味移植",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+   "title": "护照里的 P-256（HN 76 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "密码学科普",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://free.law/justice-initiatives/litigant-portal/",
+   "title": "Free Law 诉讼人门户（HN 73 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "公益工具",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "title": "Anthropic 员工末日地堡（HN 70 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "小报内容，不可靠",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+   "title": "诺基亚 60KB MIDI 音色库（HN 68 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味还原",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://claude.com/pricing",
+   "title": "Claude Ultra 定价调整为 Pro 的 10 倍（HN 68 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "定价页动态，未经官方公告核验，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+   "title": "lakeFS vs Mountpoint S3 FUSE MLPerf（HN 68 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "厂商基准测试，位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://blog.railway.com/p/railway-websites",
+   "title": "Railway Websites 免费静态托管（HN 68 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "产品动态",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+   "title": "Macintosh SE SSH-only 系统（HN 65 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "趣味项目",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+   "title": "A Language for Nobody（Ronacher，HN 62 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50880671",
+   "title": "Ask HN: Best podcasts of 2026?（164 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "讨论帖，非新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50880670",
+   "title": "Ask HN: What are you working on? (December 2026)（121 分/435 评）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "讨论帖，非新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+   "title": "Consider the Lobster（2004 旧文，HN 102 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "旧文重提，非新闻",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+   "title": "Checksums Won：文件系统校验和对比（HN 56 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "原发 2026-09-25 窗口外，传播入窗但位次未入",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+   "title": "OpenDNS 比利时不可用（HN 14 分）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "低热度，与 TECH-215 1.1.1.1 事件同型，未达收录线",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "title": "TC：苹果 2027 智能眼镜预测",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "传闻/预测，无新事实",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "title": "TC：AI 维京 slop 文化观察",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "内容文化观察，非行业事件",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "title": "TC：Tetris 等游戏可拖慢 AI 网络攻击（Tracebit 实验）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "厂商安全实验（TC+BleepingComputer 报道），热度与工程相关性未入 Top10",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://agentic.tracebit.com/agents-play-games/",
+   "title": "Tracebit：Agents Play Games（一手实验页）",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "同上",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/oracle-micron-deck-week",
+   "title": "TI：Oracle/Micron 本周财报前瞻",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "财报日历，非新闻；付费墙",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+   "title": "TI：Nvidia 转向租卡或减缓 neocloud 洗牌",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://mlq.ai/news/microsoft-azure-hit-by-global-storage-outage-after-host-agent-memory-corruption/",
+   "title": "MLQ.ai：Azure 存储故障归因 Host Agent 内存损坏",
+   "issue": "TECH-222",
+   "status": "excluded",
+   "reason": "Azure 事件转述，链接未入选（事件已发布）",
+   "evaluated_on": "2026-12-14"
   }
  ]
 }
