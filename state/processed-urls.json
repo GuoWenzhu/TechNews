@@ -39865,6 +39865,424 @@
    "status": "excluded",
    "reason": "Azure 事件转述，链接未入选（事件已发布）",
    "evaluated_on": "2026-12-14"
+  },
+  {
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "title": "DeepSeek 官方日志：V4.1-Flash-1214（CUA/长程 agent 能力升级，API 价格不变）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "deepseek-v41-flash-1214",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50889013",
+   "title": "HN：DeepSeek-v4.1-Flash-1214（1800 分/779 评，全站第一）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "deepseek-v41-flash-1214",
+   "source_pub_time": "2026-12-14T12:40Z"
+  },
+  {
+   "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+   "title": "Vercel AI Gateway 上架 DeepSeek V4.1 Flash 1214",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "deepseek-v41-flash-1214",
+   "source_pub_time": "2026-12-14T00:00Z"
+  },
+  {
+   "url": "https://openai.com/index/meet-skydive",
+   "title": "OpenAI：Meet Skydive（语音实时电脑操作，一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "openai-skydive",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50895017",
+   "title": "HN：Skydive（912 分/860 评）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "openai-skydive",
+   "source_pub_time": "2026-12-14T19:02Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "title": "TC：OpenAI Skydive 高速语音电脑操作",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "openai-skydive",
+   "source_pub_time": "2026-12-14T19:38Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users",
+   "title": "TI：OpenAI 语音指令工具（Pro/Premium），同事件转述",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "openai-skydive",
+   "source_pub_time": "2026-12-14T19:44Z"
+  },
+  {
+   "url": "https://gemini.google/overview/agent/",
+   "title": "Google：Gemini Agent 产品页（一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "google-gemini-agent",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "title": "TC：Gemini Agent 详情（UCP 代下单/代打电话/推送范围）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "google-gemini-agent",
+   "source_pub_time": "2026-12-14T17:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50893169",
+   "title": "HN：Gemini Agent（365 分/198 评）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "google-gemini-agent",
+   "source_pub_time": "2026-12-14T17:12Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app",
+   "title": "TI：Google 在 Gemini App 加入 AI Agent，同事件转述",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "google-gemini-agent",
+   "source_pub_time": "2026-12-14T17:00Z"
+  },
+  {
+   "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+   "title": "Oracle 官方新闻稿：Q2 FY27（营收+38%/云+80%/RPO 6380 亿，一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "oracle-q2fy27",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "title": "CNBC：Oracle Q2 FY27 财报解读",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "oracle-q2fy27",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+   "title": "TI：Oracle 11 月季度净消耗 244 亿美元",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "oracle-q2fy27",
+   "source_pub_time": "2026-12-14T21:44Z"
+  },
+  {
+   "url": "https://status.hashicorp.com",
+   "title": "HashiCorp 官方状态页：HCP Terraform 环境遭未授权访问（一手，持续更新）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "hashicorp-hcp-terraform-unauthorized-access",
+   "source_pub_time": "2026-12-14T19:39Z（最近更新）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50889233",
+   "title": "HN：HashiCorp HCP Terraform 仍宕机（524 分/323 评）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "hashicorp-hcp-terraform-unauthorized-access",
+   "source_pub_time": "2026-12-14T12:58Z"
+  },
+  {
+   "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "title": "Banks 参议员办公室新闻稿：Frontier Model Visibility Act（一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "frontier-model-visibility-act",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+   "title": "The Hill：法案授权商务部暂停模型测试/发布",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "frontier-model-visibility-act",
+   "source_pub_time": "2026-12-14T13:45Z"
+  },
+  {
+   "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+   "title": "Semafor：两党提案可阻断 AI 模型发布",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "frontier-model-visibility-act",
+   "source_pub_time": "2026-12-14T09:57Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai",
+   "title": "TI：参议员提出两党先进 AI 监管法案，同事件转述",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "frontier-model-visibility-act",
+   "source_pub_time": "2026-12-14T19:13Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "title": "TC：Perplexity 350 亿美元估值融资（Nvidia 参投，CEO LinkedIn 帖核验）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "perplexity-35b-raise",
+   "source_pub_time": "2026-12-14T20:41Z"
+  },
+  {
+   "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+   "title": "Stripe：Radar 扩展 AI 公司 token 滥用防护（一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "stripe-radar-token-abuse",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "title": "MSR：小模型编辑可移除拒答、训练型防御仍有效（一手）",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "msr-refusal-editing-defense",
+   "source_pub_time": "2026-12-14T17:01Z"
+  },
+  {
+   "url": "https://news.bloomberglaw.com/international-trade/china-lifts-sanctions-on-german-company-in-asml-supply-chain-1",
+   "title": "Bloomberg：中国解除 ASML 供应商 Sindlhauser 出口管制",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "primary",
+   "event": "sindlhauser-delisting",
+   "source_pub_time": "2026-12-14T10:22Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/china-removes-asmls-german-supplier-export-control-list",
+   "title": "TI：中国将 ASML 德国供应商移出出口管制清单，同事件转述",
+   "issue": "TECH-225",
+   "status": "published",
+   "published_on": "2026-12-15",
+   "role": "secondary",
+   "event": "sindlhauser-delisting",
+   "source_pub_time": "2026-12-14T15:50Z"
+  },
+  {
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "title": "OpenAI：Is insurance the answer?（Dean Ball 随笔）",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "观点随笔（保险定价前沿 agent 风险），未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "title": "OpenAI：NORAD Tracks Santa 合作",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "节日营销合作，新闻密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "title": "OpenAI：Preserving human understanding（长文）",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "官方立场长文，非事件新闻，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "title": "OpenAI 客户故事：CodeRabbit 设计师用 Codex",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "客户案例，信息密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/consumer-terms",
+   "title": "Anthropic 消费者条款页",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "法律条款页更新，非新闻",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.anthropic.com/legal/linked-identity-terms",
+   "title": "Anthropic 关联身份条款页",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "法律条款页更新，非新闻",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+   "title": "Cloudflare：隐私政策与订阅协议更新",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "法律/条款更新，非新闻",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+   "title": "Cloudflare：Programmable Flow Protection GA",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "网络产品 GA 公告，工程相关性未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+   "title": "Vercel changelog：Agent 清理 Flags",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "changelog 产品更新，信息密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+   "title": "Vercel changelog：Terraform OIDC",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "changelog 产品更新，信息密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+   "title": "Vercel changelog：Secure Compute 测试连接",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "changelog 产品更新，信息密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+   "title": "Vercel changelog：构建 P99 提速 8s",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "changelog 产品更新，信息密度低",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://scale.com/blog/scale-google-cloud-gemini-for-business",
+   "title": "Scale：与 Google Cloud 合作企业 AI agent",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "合作 PR，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "title": "TC：Siri Recap 与 Live Rewind 延期",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "消费级功能延期，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "title": "TC：Kara 融资 820 万美元（钻石散热）",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "早期融资，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "title": "GitHub：Antigravity CLI 后台日志全量重写（3.5h 写 287GB）",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "单点工程缺陷报告，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/neurips-researchers-warn-winner-takes-all-ai-outcome",
+   "title": "TI：NeurIPS 研究者警告赢家通吃",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "会议观点报道，付费墙单源，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/security-credit-nvidia-will-define-ai-2027",
+   "title": "TI：安全/信贷与 Nvidia 定义 2027",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "前瞻评论，付费墙单源",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/perplexity-software-buyers-demand-security-fixes-within-hours",
+   "title": "TI：软件买家要求数小时内修复安全问题",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "企业安全实践报道，付费墙，未入 Top10",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis",
+   "title": "TI：OpenAI 数学新解（含 Riemann 方法）",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "同事件已于 12-13 发布（openai/math 数学库），转述不重复入账",
+   "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "title": "Microsoft 365 服务降级公告",
+   "issue": "TECH-225",
+   "status": "excluded",
+   "reason": "服务降级公告，量级低于窗口内已发布的 HashiCorp/Azure 事件线",
+   "evaluated_on": "2026-12-15"
   }
  ]
 }

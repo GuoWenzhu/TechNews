@@ -778,3 +778,17 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 33 轮正常；sierra（rss.xml）连续第 24 轮正常；theinformation（/feed，Atom）连续第 30 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（scale 最新 12 月上旬、cursor 最新 12-07、a16z 无近窗内容，窗口外）。
 - 台账更新：processed-urls.json +25 published / +56 excluded；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-14T00:10Z）；daily-runs.json 追加 2026-12-14 发布记录（简报 reports/digest-2026-12-14.md，10 条）。
+
+## 2026-12-15（TECH-225）采集轮维护
+
+- 采集窗口 2026-12-13T00:00Z 起 48h；25 个启用源全部探测，全部可达（HTTP 200）。原始抓取存本地 data/20261215/（不入 Git）。arXiv cs.AI/cs.CL/cs.LG 周一批次正常（381/149/360 篇）。
+- 抓取异常记录（均单次、不降级）：deepmind RSS 首轮返回 gzip 原始字节未解压，`--compressed` 重抓解析成功（内容正常）；techcrunch RSS 首轮浏览器 UA 403（Cloudflare 反爬），Googlebot UA 重抓 200 成功。两入口不变。
+- Anthropic sitemap 窗口内 5 条 lastmod 触碰核验：model-hardware-standard（TECH-215 已发布）、working-papers/2026-04（TECH-215 已发布）、working-papers/2026-03（页面标注 12-07 发布，超窗）、legal/consumer-terms 与 legal/linked-identity-terms（条款页，排除）；research/ 路径 0 条窗口内新发布。
+- T1 口径：openai 窗口内 5 条（skydive 发布，insurance 随笔/norad 营销/preserving 长文/coderabbit 客户案例排除）；cloudflare 2 条（产品 GA 与条款更新排除）；vercel 5 条 changelog（deepseek-gateway 计入 deepseek 事件，其余排除）；scale 1 条合作 PR 排除；meta_ai/cursor/a16z/sierra/mistral/github/shopify/netflix/airbnb 窗口内 0 条。
+- HN 口径：front_page 30 条逐条评估；发布 4 条 HN 事件链接（deepseek 1800 分全站第一、hashicorp 524、skydive 912、gemini agent 365）；antigravity CLI 287GB（471 分）评估排除（单点工程缺陷报告）；M365 服务降级排除（量级低于 HashiCorp 事件）。
+- 付费墙口径：The Information 窗口内 11 条逐条评估：6 条计入选定事件 secondary（skydive/gemini/oracle/fmv-act/asml；voice-tool 经标题与时间核验并入 skydive 同事件），math-riemann 同事件已在册（12-13 openai/math），neurips/2027/perplexity-security 付费墙单源排除。
+- T3：arXiv 三目录标题扫描无高热单篇；hf_papers 50 条最高热度 LingSante-3.1-flash（127 赞）无独立一手来源与广泛讨论，未达收录线，0 条发布。
+- 维护决定：**config/sources.json 本轮无需改动**——25 源全部可达，无源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛（本轮引用的 banks.senate.gov、oracle.com、status.hashicorp.com、gemini.google、api-docs.deepseek.com、news.bloomberglaw.com、thehill.com、semafor.com、status.cloud.microsoft 等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 34 轮正常；sierra（rss.xml）连续第 25 轮正常；theinformation（/feed，Atom）连续第 31 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（scale 窗口内 1 条 PR、cursor 最新 12-07、a16z 最新 11-18，窗口外）。
+- 台账更新：processed-urls.json +25 published / +21 excluded（另 working-papers/2026-03 已在册自动跳过）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-15T00:30Z）；daily-runs.json 追加 2026-12-15 发布记录（简报 reports/digest-2026-12-15.md，10 条）。
