@@ -792,3 +792,18 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 34 轮正常；sierra（rss.xml）连续第 25 轮正常；theinformation（/feed，Atom）连续第 31 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（scale 窗口内 1 条 PR、cursor 最新 12-07、a16z 最新 11-18，窗口外）。
 - 台账更新：processed-urls.json +25 published / +21 excluded（另 working-papers/2026-03 已在册自动跳过）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-15T00:30Z）；daily-runs.json 追加 2026-12-15 发布记录（简报 reports/digest-2026-12-15.md，10 条）。
+
+## 2026-12-16（TECH-228）采集轮维护
+
+- 采集窗口 2026-12-14T00:00Z 起 48h；25 个启用源全部探测，全部可达（HTTP 200）。原始抓取存本地 data/2026-12-16/（不入 Git）。arXiv cs.AI/cs.CL/cs.LG 批次正常（751/339/836 条标题扫描）。
+- 抓取异常记录（均单次、不降级）：deepmind 首轮返回未解压压缩字节，`--compressed` 重抓成功（博客自 12 月起迁至 blog.google，列表页仅标注月份，逐条 curl 核验 datePublished）；hn.algolia 窗口过滤需用 created_at_i（Unix 秒）而非 created_at 字符串，重查成功。两入口不变。
+- Anthropic sitemap 口径：news 页窗口内 2 条（deceptive-recruitment-russia、policy-principles-embedded-evaluators，均 12-15）；research 页窗口内 1 条（economic-index-december-2026-report，例行月报排除）；news 页 Fable 5.2/Mythos 5.2 推荐位为 2026-11-09 旧发布（TECH-115 已在册，页面 datePublished 核验确认），不作为新条目。
+- T1 口径：openai 窗口内 10 条（dynamic-weird-machine-programming 发布；preserving-human-understanding 在册排除、enterprise-ai-2027/judgement-bubble 排除、其余客户案例/节日营销排除）；netflix 窗口内 2 条（isolating-observing 与 genai-requests，合并 1 事件入选，content:encoded 全文核验）；cloudflare 博客 2 条产品/条款文排除、86 亿美元协议经官方 press 页与 SEC 8-K（12-10 签署）核验入选；sierra browser-tasks 入选；github copilot-fusion 能耗文、vercel flags 性能文位次未入；mistral（最新 12-03）/shopify（12-08）/cursor（11-13）/airbnb（11-17）/meta_ai（12-08 超窗）/msresearch（NeurIPS 综述无日期）/scale 0 条窗口内新发布。
+- HN 口径：窗口内 points>100 共 60 条逐条评估；发布 hotd0g 事件 HN 链接（1648 分/830 评）；评估排除 github-sponsors 拖欠款 1755 分（同平台 TECH-212 已发布收费 bug 事件线，T1 优先下位次未入）、astra 评测 896 分（原文 12-13 超窗）、arm 许可 935 分、openpilot 493 分、beal 猜想 158 分（同库预印本线）、Ask HN×3 等。
+- 付费墙口径：The Information 窗口内 20 条逐条评估：2 条计入 secondary（nvidia-halts、cloudflare-8p6b）；mercor 两连爆、copilot 8000 万周活、openai 提议联邦机构、exa 翻倍、nvidia 租卡分析等付费墙单源排除。
+- T3：arXiv 三目录标题扫描无高热单篇；hf_papers 48 个 id 无独立一手来源与广泛讨论条目，0 条发布。
+- 同事件去重：TC 12-15 对 AI-Hulud 的报道（air.security 一手 TECH-222 已发布）不重复入账；oracle "fully funded"（TECH-225 财报线）不重复入账；TRACE 法案反对运动 TECH-225 背景已提及。
+- 维护决定：**config/sources.json 本轮无需改动**——25 源全部可达，无源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化、无新来源满足 3 条独立热点引用门槛（本轮引用的 reuters.com、blog.google、developer.nvidia.com、cloudflare.com/press、sec.gov、allstateinvestors.com、github.com/lostfnm、allstate SEC、anthropic.com、oai.link、netflixtechblog.com、sierra.ai、openai.com、air.security 既有在册等均为事件一手核验来源，按事件收录不动清单）；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 35 轮正常；sierra（rss.xml）连续第 26 轮正常；theinformation（/feed，Atom）连续第 32 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（a16z 无近窗内容）。
+- 台账更新：processed-urls.json +50（published 20 / excluded 30，另 3 条已在册自动跳过）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-16T00:40Z）；daily-runs.json 追加 2026-12-16 发布记录（简报 reports/digest-2026-12-16.md，10 条）。

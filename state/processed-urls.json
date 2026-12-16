@@ -40283,6 +40283,448 @@
    "status": "excluded",
    "reason": "服务降级公告，量级低于窗口内已发布的 HashiCorp/Azure 事件线",
    "evaluated_on": "2026-12-15"
+  },
+  {
+   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+   "title": "Reuters 独家：NVIDIA 暂停对华出货合规 AI 芯片（L20/RTX Pro 5000/6000D，RTX Pro 5500 取消 12 月发货）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "nvidia-china-pause",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "title": "TC：NVIDIA 暂停对华芯片出货（字节/阿里/腾讯 350 亿美元采购搁置）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "nvidia-china-pause",
+   "source_pub_time": "2026-12-15T15:11Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
+   "title": "TI：NVIDIA 停运对华合规芯片",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "nvidia-china-pause",
+   "source_pub_time": "2026-12-16T00:00Z"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "title": "Google 官方：Gemini Decision 2 前沿决策模型（79 分并列第一，120-170ms，$0 输出）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "decision-models-day",
+   "source_pub_time": "2026-12-15T21:00Z"
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "title": "NVIDIA 官方：Nemotron 3.5 Decision 开放权重 8B 决策模型",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "decision-models-day",
+   "source_pub_time": "2026-12-15T16:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "title": "TC：NVIDIA 首个开放权重决策模型（Jev 品类综述，OpenRouter 20%+/Vercel 1/4）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "decision-models-day",
+   "source_pub_time": "2026-12-15T21:34Z"
+  },
+  {
+   "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+   "title": "Cloudflare 官方新闻稿：86 亿美元七年协议（12-10 签署， unnamed 美国 AI 公司）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "cloudflare-8p6b-cpu-deal",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+   "title": "Cloudflare SEC 8-K：CPU 算力基础设施协议（79 亿 + 7.5 亿资金池）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "cloudflare-8p6b-cpu-deal",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+   "title": "TI：Cloudflare 86 亿美元未具名客户协议",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "cloudflare-8p6b-cpu-deal",
+   "source_pub_time": "2026-12-16T00:00Z"
+  },
+  {
+   "url": "https://github.com/lostfnm/hotd0g",
+   "title": "GitHub 一手：Hotd0g iOS 15.0-27.3 沙盒逃逸（siriactionsd 书签解析 + PhotosFileProvider 链）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "hotd0g-ios-sandbox-escape",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50906571",
+   "title": "HN：Researcher releases iOS zero-day（1648 分/830 评）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "hotd0g-ios-sandbox-escape",
+   "source_pub_time": "2026-12-15T16:03Z"
+  },
+  {
+   "url": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611",
+   "title": "Allstate SEC 文件：承认 AI 驱动网络攻击（始于 11-18）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "insurance-ai-cyberattack-wave",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "title": "TC：Allstate 承认攻击 + 保险业攻击潮（Athene/MetLife/Principal）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "insurance-ai-cyberattack-wave",
+   "source_pub_time": "2026-12-15T23:48Z"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm",
+   "title": "Athene SEC：网络攻击窃取大量个人信息",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "insurance-ai-cyberattack-wave",
+   "source_pub_time": "2026-12-14"
+  },
+  {
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "title": "Anthropic 官方：联合 OpenAI/Meta 披露俄罗斯诱骗招募行动（Claude 后台滥用）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "russia-recruitment-joint-disclosure",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://oai.link/disrupting-deceptive-war-recruitment-russia",
+   "title": "OpenAI 官方：同一招募行动己方报告",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "secondary",
+   "event": "russia-recruitment-joint-disclosure",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "title": "TC：英国 CMA 要求 Meta 向第三方 AI agent 开放 WhatsApp",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "cma-whatsapp-agents",
+   "source_pub_time": "2026-12-15T12:41Z"
+  },
+  {
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+   "title": "Netflix：agent 隔离/观测/管控（bubblewrap+seatbelt，身份/观测/策略三要素）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "netflix-agent-platform",
+   "source_pub_time": "2026-12-15T18:05Z"
+  },
+  {
+   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+   "title": "Netflix：GenAI 请求全量观测（Envoy mesh 采集，不影响可用性）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "netflix-agent-platform",
+   "source_pub_time": "2026-12-15T18:05Z"
+  },
+  {
+   "url": "https://sierra.ai/blog/browser-tasks",
+   "title": "Sierra：Browser Tasks（agent 在登录系统内完成任务，scripted/agentic 双模式）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "sierra-browser-tasks",
+   "source_pub_time": "2026-12-15T20:01Z"
+  },
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "OpenAI：动态怪机编程（GPT-6 Cyber 对 NGINX HTTP/2 每试必成代码执行）",
+   "issue": "TECH-228",
+   "status": "published",
+   "published_on": "2026-12-16",
+   "role": "primary",
+   "event": "openai-dwm-exploit",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "title": "Anthropic：嵌入式独立评估（IVO）七项立法原则",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "T1 政策文；窗口内政策线已足（CMA/招募披露），位次未入 Top10",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "title": "Anthropic 12 月经济指数报告",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "例行月度数据发布，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "title": "Simon Willison：GPT-6.3 Astra 视频/3D 评测（HN 896 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "原文 2026-12-13 超窗（HN 12-15 传播），原发出窗口径",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "title": "GitHub Sponsors 拖欠打款追讨文（HN 1755 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "同平台资助线 TECH-212 已发布收费 bug 事件；T1 优先下位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50888574",
+   "title": "HN：GitHub Sponsors not paying（1755 分/278 评）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "同上事件热度帖，随事件排除",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50902382",
+   "title": "HN：openai/math Beal 猜想预印本（158 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "同库预印本线（TECH-219 已入库、TECH-222 排除 Schanuel）；未经验证的重大猜想声明，证据不足",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "title": "MIT：Alpöge–Anonymous–Claude Lean 证明验证",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "学术验证页，独立热度有限，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "title": "TC：Oracle 称 2030 前资金已足",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "TECH-225 已发布 Oracle 财报事件同线后续，不重复入账",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "title": "OpenAI：企业 AI 2027 报告",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "报告/营销类，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "title": "OpenAI：The judgement bubble 随笔",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "随笔类，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50897197",
+   "title": "HN：法国财政部信息系统遭未授权访问（306 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "政府安全事件，量级低于窗口内已选安全线",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://github.com/ds-kimi/keytremor",
+   "title": "Keytremor：MacBook 动作传感器侧信道键盘还原（456 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "安全研究项目帖，影响面未达线",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50909348",
+   "title": "HN：OpenPilot 1.0（comma.ai，493 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "开源自动驾驶 1.0 发布，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "title": "ChatGPT：Chat/Work/Codex 共享用量（137 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "产品更新量级低",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "title": "Nubank 为 AI agent 提供 MCP server（123 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "量级低",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "title": "TC：Goodfire 融资 2 亿美元（估值 21 亿）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "融资类位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/exa-search-engine-agents-doubles-monthly-revenue",
+   "title": "TI：Exa 月收入翻倍",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙单源，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "title": "TC：Claude iOS/Android 小组件",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "产品更新量级低",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users",
+   "title": "TI：Copilot 周活破 8000 万",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙数据点，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai",
+   "title": "TI：OpenAI 提议新联邦机构监管 AI",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙单源政策；与 TECH-225 已发布 FMV-act 立法线重叠",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+   "title": "TI：议员就中国业务质询 Mercor/Surge",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙单源，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/nvidias-chip-rental-plan-reduce-near-term-revenue-raise-depreciation",
+   "title": "TI：NVIDIA 租卡模式的收入/折旧影响",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙单源分析，已并入 NVIDIA 事件背景",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "title": "反对 TRACE 法案身份核查运动（540 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "TECH-225 FMV-act 条目背景已提及该运动，不重复入账",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-data-supplier-mercor-hacked-second-time-year",
+   "title": "TI：Anthropic 数据供应商 Mercor 再遭入侵",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "付费墙单源，影响面待更多来源核验",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50894458",
+   "title": "HN：获 Arm 许可继续运营该站点（935 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "个案法律事件，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "title": "fibmalloc 新分配器（133 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "工程项目帖，位次未入",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50910683",
+   "title": "Ask HN：HN 是否变慢了（157 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "社区讨论帖",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "title": "Ask HN：如何防止变笨（539 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "社区讨论帖",
+   "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "title": "Ask HN：如何应对 AI 焦虑（669 分）",
+   "issue": "TECH-228",
+   "status": "excluded",
+   "reason": "社区讨论帖",
+   "evaluated_on": "2026-12-16"
   }
  ]
 }
