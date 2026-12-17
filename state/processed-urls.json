@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T01:00:00Z",
+ "updated_at": "2026-12-17T01:20:00Z",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -40725,6 +40725,800 @@
    "status": "excluded",
    "reason": "社区讨论帖",
    "evaluated_on": "2026-12-16"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Google 官方博客：Gemini Titanium 前沿网络安全模型（Raluca Ada Popa 署名）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "google-gemini-titanium",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "title": "TC：Google 首个网络安全前沿模型 Titanium（少量合作机构，Wiz 集成）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-gemini-titanium",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
+   "title": "TI：Google 发布网络安全模型 Gemini Titanium，同事件转述",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-gemini-titanium",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50921547",
+   "title": "HN：Gemini Titanium（621 分/296 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-gemini-titanium",
+   "source_pub_time": "2026-12-16T16:03Z"
+  },
+  {
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "title": "Open Intelligence Foundation：致国会公开信与请愿（反对 TRACE 法案身份登记，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "oif-open-letter-congress",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50913048",
+   "title": "HN：We call upon Congress to protect open source and open-weight A.I.（1161 分/393 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "oif-open-letter-congress",
+   "source_pub_time": "2026-12-16T00:36Z"
+  },
+  {
+   "url": "https://officechai.com/ai/jeff-dean-andrew-ng-clem-delangue-sign-open-letter-asking-congress-to-reject-trace-act-which-would-require-id-checks-to-download-some-open-ai-models/",
+   "title": "OfficeChai：Jeff Dean/Andrew Ng/Clem Delangue 署名核验，同事件报道",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "oif-open-letter-congress",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://annas-archive.gl/",
+   "title": "Anna's Archive 官方告别公告：The end of Anna's Archive（疑遭执法行动，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "annas-archive-shutdown",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+   "title": "TorrentFreak：Anna's Archive 因疑似执法行动停运，无机构认领",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "annas-archive-shutdown",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50924202",
+   "title": "HN：The end of Anna's Archive（2070 分/470 评，当日第一）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "annas-archive-shutdown",
+   "source_pub_time": "2026-12-16T18:58Z"
+  },
+  {
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "title": "comma.ai 官方博客：Introducing openpilot 1.0（端到端单模型控制转向/油门/刹车，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "openpilot-1-0",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://github.com/commaai/openpilot/releases/tag/v1.0",
+   "title": "GitHub：openpilot v1.0 正式 Release（autospeed 默认开启）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "openpilot-1-0",
+   "source_pub_time": "2026-12-15T22:19Z"
+  },
+  {
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "title": "FTC 官方新闻稿：Google 支付创纪录 10 亿美元和解儿童隐私违规（一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "google-ftc-1b-schools",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "title": "Reuters：Google 10 亿美元和解，学校可选无 AI 版搜索（独家）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-ftc-1b-schools",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "title": "TC：FTC 和解后 Google 允许学校关闭搜索 AI，同事件转述",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-ftc-1b-schools",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50921426",
+   "title": "HN：Google to pay $1B, let schools opt out of AI mode（546 分/220 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "google-ftc-1b-schools",
+   "source_pub_time": "2026-12-16T15:54Z"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "title": "Google 官方博客：Gemini Live 1 与首个全双工视听模型 Gemini Live Duplex 1（一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "gemini-live-duplex-1",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+   "title": "DeepMind：Gemini Live Duplex 1 模型卡（原生全双工音视频，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "gemini-live-duplex-1",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+   "title": "9to5Google：距 Gemini 4 Live（12-02）仅 14 天的语音模型换代",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "gemini-live-duplex-1",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50925298",
+   "title": "HN：Gemini Live 1 and Gemini Live Duplex 1（205 分/83 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "gemini-live-duplex-1",
+   "source_pub_time": "2026-12-16T20:07Z"
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+   "title": "Meta AI 官方博客：Muse Video 2 / Muse Image 2（$0.08/秒，agent skills 指南，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "meta-muse-video2-image2",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "title": "Meta Newsroom：Muse Image 2 / Video 2 官方介绍，同事件转述",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "meta-muse-video2-image2",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50927093",
+   "title": "HN：Muse Video 2 and Muse Image 2（7 分/1 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "meta-muse-video2-image2",
+   "source_pub_time": "2026-12-16T23:00Z"
+  },
+  {
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "title": "Redis 官方安全公告：开发系统遭入侵（签名密钥更换，26 库 8.4MB 备份外泄，一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "redis-breach-ci-compromise",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "title": "The Hacker News：两名 Redis 工程师 GitHub 账号被劫持攻击签名密钥",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "redis-breach-ci-compromise",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50923985",
+   "title": "HN：Redis confirms breach（228 分/64 评）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "redis-breach-ci-compromise",
+   "source_pub_time": "2026-12-16T18:45Z"
+  },
+  {
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+   "title": "Databricks 官方新闻稿：40 亿融资/2360 亿估值/80 亿年化收入 + Unity Ontology（一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "databricks-236b-unity-ontology",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/databricks-valued-236-billion-passes-8-billion-revenue-pace",
+   "title": "TI：Databricks 估值 2360 亿、收入年化超 80 亿，同事件转述",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "databricks-236b-unity-ontology",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+   "title": "SiliconANGLE：Databricks 40 亿融资细节（TPG 领投）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "databricks-236b-unity-ontology",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://pr.tsmc.com/english/news/3364",
+   "title": "TSMC 官方新闻稿：得州 Brazos County 2nm 晶圆厂投资计划（一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "tsmc-texas-2nm-fab",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+   "title": "得州州长办公室：TSMC Brazos County 226 亿美元/2099 岗位官宣（一手）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "primary",
+   "event": "tsmc-texas-2nm-fab",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "title": "CNBC：TSMC 确认 226 亿美元得州扩建（3200 英亩，2nm）",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "tsmc-texas-2nm-fab",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/tsmc-picks-texas-new-22-6-billion-u-s-chip-plant",
+   "title": "TI：TSMC 选址得州 226 亿美元新厂，同事件转述",
+   "issue": "TECH-231",
+   "status": "published",
+   "published_on": "2026-12-17",
+   "role": "secondary",
+   "event": "tsmc-texas-2nm-fab",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://sierra.ai/blog/every-peak-is-different",
+   "title": "Sierra：Every peak is different（客户峰值运营年度回顾）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "T1 一手位次未入：回顾性数据文，非产品/研究发布",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://sierra.ai/blog/pickle-joins-poppy",
+   "title": "Sierra：Pickle 加入 Personal Agent Protocol",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "商务合作公告，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "title": "GitHub：用 evals 提升 Copilot 效果",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "工程教程文，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "title": "Cloudflare：2026 Radar 年度互联网报告",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "数据年报，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "title": "Cloudflare：Workers OIDC bindings（token 不经 Worker 可防泄露）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "产品功能文，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "title": "Cloudflare：爬虫浪费与内容新鲜度研究",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "工程研究文，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+   "title": "Vercel：修补 Linux 内核使构建缓存初始化快 99%",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "工程实践文，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+   "title": "Vercel：新任首席法务官",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "人事任命",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "title": "TC：Muse 登陆 Meta AI 眼镜（美国 beta）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "T2 位次未入：产品 rollout，Muse 事件线今日以 Muse Video 2 一手入选",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "title": "TC：Muse 扩展印度（Instinct 被移出 WhatsApp 之后）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同 CMA/WhatsApp 事件线延伸（TECH-228 在册）",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "title": "TC：Cognition 收购 Zellic（两个月内第二次网络安全并购）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "常规并购，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "title": "TC：agent 安全公司 Cyera 融资 10 亿美元",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "常规融资，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "title": "TC：州检察长称无需新法即可约束前沿 AI",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "政策评述单源，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "title": "TC：黄仁勋风波时间线",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "人事传闻为主，工程/落地相关性低",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women",
+   "title": "TI：黄仁勋证词报道，同事件转述",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源；人事传闻，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "title": "TC：Ramp 30 亿融资估值翻倍",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "常规融资",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "title": "TC：Meta 180 亿和解后增加青少年安全功能",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "消费者安全/和解条款",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "title": "TC：Adobe 允许 Photoshop/Lightroom 用户关闭生成式 AI",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "产品开关功能",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "title": "TC：更可爱的机器人能否更快进入家庭",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "行业软文",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "title": "TC：AI agent 遇到杂活问题",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "评述文",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "title": "TC：Freebuff 融资 1500 万",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "小额融资",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "title": "TC：新型网络攻击瞄准 coding agent（AI-Hulud 分析）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同 AI-Hulud 事件（TECH-222 一手 air.security 在册）",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "OpenAI：Deutsche Telekom 客户案例",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "客户案例营销",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "title": "OpenAI：Brex 安全评审客户案例",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "客户案例营销",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "title": "OpenAI：Meesho 代码评审客户案例",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "客户案例营销",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor",
+   "title": "TI 独家：Fireworks 接近 320 亿美元估值融资",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源，无独立佐证",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/chinese-executive-linked-megaspeed-resigns-chairman-shanghai-listed-company",
+   "title": "TI：Megaspeed 相关高管辞任上市公司董事长",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independ",
+   "title": "TI：多州要求 Anthropic 等把安全监督交给独立评估方",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源，政策线今日以国会公开信入选",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights",
+   "title": "TI：众院民主党发布 AI 权利法案",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
+   "title": "TI：Apollo/高盛为 NVIDIA 5000 亿芯片计划设计融资结构",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
+   "title": "TI：Meta 明年 1 月推行 AI token 预算控制成本",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom",
+   "title": "TI 独家：SpaceX 与 Broadcom 合作开发 NVIDIA 替代芯片",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源，无独立佐证",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory",
+   "title": "TI：Apple 承诺 85 亿美元采购美产美光内存",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同事件双一手（Apple Newsroom/美光 PR）已评估，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "title": "Apple Newsroom：与美光扩展合作（iPhone 基带内存，弗吉尼亚厂）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "位次未入：芯片部件供应协议，TSMC 2nm 产能事件优先",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+   "title": "美光官方新闻稿：与 Apple 战略协议",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "位次未入：同上",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "title": "CNBC：Apple-美光 85 亿美元协议报道",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "位次未入：同上",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds",
+   "title": "TI：Anthropic 为 TeraWulf 数据中心债券付息",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/tiktoks-china-ties-back-spotlight",
+   "title": "TI：TikTok 中国关联再成焦点",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+   "title": "TI：OpenAI 高管曾讨论春季 IPO",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/applovin-buy-criteo",
+   "title": "TI：AppLovin 收购 Criteo",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "广告科技并购，付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+   "title": "TI：Replit 收购小型竞对（人均 650 万美元）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源，小额并购",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/private-equity-firms-buying-palantir-style-ai-consultants",
+   "title": "TI：PE 收购 Palantir 式 AI 咨询商",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源分析",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+   "title": "TI：Lutnick AI 把关权面临参院审查",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "付费墙单源",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://github.com/saadkamal/opensky",
+   "title": "HN：Opensky——OpenAI Skydive 开源替代（413 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同 Skydive 事件线衍生开源项目（TECH-228 在册），位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "title": "HN：Lyria 4 音乐模型（128 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "blog.google 页面仅标月份未核到窗口内具体日期，热度不足",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "title": "HN：十年后回看'停止培养放射科医生'，AI 在真实 CT 报告上失败率 81-93%（559 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "第三方基准分析，无一手机构发布，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "title": "HN：Krebs on Security——AI 攻击工具正在对技术债'追缴保证金'（500 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "高质量安全评论，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.ownyourphone.org/",
+   "title": "HN：Own Your Phone Initiative（567 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "倡议组织官网，无独立一手报告",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "title": "HN：iOS'不允许'后 App 仍可访问摄像头（CVE-2026-86990，292 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "单点漏洞披露，iOS 安全线昨日 hotd0g 已入选（TECH-228）",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-report/",
+   "title": "HN：朝鲜占 2026 全球加密盗窃 83%（324 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "报告转述类",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "title": "HN：DeepSeek Flash 编码基准超越 Sonnet 5.5/GPT-6 Astra（206 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同 deepseek-v41-flash-1214 事件线第三方评测（TECH-228 在册）",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "title": "HN：DeepSeek Flash 人工分析编码 Agent 指数 +12 分（114 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "同 deepseek-v41-flash-1214 事件线第三方评测（TECH-228 在册）",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "title": "HN：fast.ai——AI 破坏有效问题解决研究（339 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "原文 2026-12-09 超窗，HN 讨论在窗",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "title": "HN：Voyage AI——用 LLM 做更快的无损压缩（190 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "研究性博客，无广泛讨论佐证，位次未入",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "title": "HN：Alpöge–Anon–Claude 之后更多定理（122 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "数学后续，前作事件线未达收录线",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://blog.ui.com/article/introducing-unifi-remote",
+   "title": "HN：Ubiquiti 发布 UniFi Remote 与硬件 KVM（273 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "常规产品发布",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://cloud-lab-lovis.vercel.app",
+   "title": "HN：WebGL 2 实时体积云（435 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "技术演示项目",
+   "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "title": "HN：I don't want your goddamn Claude output（157 分）",
+   "issue": "TECH-231",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-17"
   }
  ]
 }

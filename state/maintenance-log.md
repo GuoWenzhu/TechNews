@@ -807,3 +807,17 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 35 轮正常；sierra（rss.xml）连续第 26 轮正常；theinformation（/feed，Atom）连续第 32 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析（a16z 无近窗内容）。
 - 台账更新：processed-urls.json +50（published 20 / excluded 30，另 3 条已在册自动跳过）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-16T00:40Z）；daily-runs.json 追加 2026-12-16 发布记录（简报 reports/digest-2026-12-16.md，10 条）。
+
+## 2026-12-17（TECH-231）采集轮维护记录
+
+- 窗口：2026-12-15T00:00Z 起 48h；采集时间 2026-12-17T00:00Z-01:20Z（Asia/Shanghai 08:00-09:20）。25 个启用来源全部可达（T1 17 源、T2 4 源、T3 4 源；RSS/Atom 13、HTML 11、Algolia API 1），无 HTTP/解析失败，无付费墙/限流/反爬变化。
+- 发布：Top 10（google-gemini-titanium、oif-open-letter-congress、annas-archive-shutdown、openpilot-1-0、google-ftc-1b-schools、gemini-live-duplex-1、meta-muse-video2-image2、redis-breach-ci-compromise、databricks-236b-unity-ontology、tsmc-texas-2nm-fab）。简报 reports/digest-2026-12-17.md（10 条）。
+- T1 口径：deepmind 页顶两个 12 月条目经 blog.google RSS 与文章页核验为 12-16 发布（Gemini Titanium、Gemini Live 1/Duplex 1）；meta_ai 页顶 Muse Video 2/Image 2 文章页核验 12-16 发布；anthropic_news 页顶 Fable 5.2/Mythos 5.2 推荐位经文章页核验为 11-09 旧发布（TECH-115 在册），不计新条目；mistral（最新 12-03）/shopify（12-08）/cursor（11-13）/airbnb（11-17）/msresearch/scale/stripe/netflix（12-15 在册）窗口内无新发布。
+- HN 口径：窗口内 points>100 共约 100 条逐条评估；4 个事件以一手来源入选并计 HN secondary（titanium 621 分、oif 公开信 1161 分、openpilot 1095 分、Anna's Archive 2070 分当日第一、redis 228 分、ftc 546 分、live-duplex 205 分、muse video 7 分）；评估排除 krebsonsecurity 500 分、radiologists 559 分、own-your-phone 567 分、opensky 413 分（Skydive 衍生线）、fast.ai 339 分（原文 12-09 超窗）、DeepSeek Flash 第三方基准 ×2（同事件线在册）、iOS 摄像头 CVE 292 分等。
+- 付费墙口径：The Information 窗口内 20 条逐条评估，3 条计入 secondary（titanium/tsmc/databricks）；fireworks 320 亿、SpaceX-Broadcom、meta token 预算、OpenAI 春季 IPO 等付费墙单源排除；apple-micron（85 亿，Apple Newsroom/美光双一手）已评估，位次未入。
+- T3：arXiv 三目录标题扫描无高热单篇；hf_papers 12-15/16 两榜 36 个 id 无独立一手来源与广泛讨论条目，0 条发布。
+- 同事件去重：TC coding-agents 攻击分析（air.security 一手 TECH-222 在册）、Muse 印度扩展（CMA/WhatsApp 线 TECH-228 在册）、DeepSeek Flash 基准（TECH-228 发布线）、opensky（Skydive 线 TECH-228）不重复入账。
+- 维护决定：**config/sources.json 本轮无需改动**——25 源全部可达，无源触发连续 3 次探测失败降级、无 30 个成功日无产出降级、无替代入口变化；本轮事件一手核验来源（blog.comma.ai、openintelligence.foundation、annas-archive.gl、ftc.gov、redis.io、databricks.com、pr.tsmc.com、gov.texas.gov、apple.com/newsroom、krebsonsecurity.com、radaibench.org 等）均为单事件一手核验，未构成"已启用 T2 中至少 3 条独立热点条目引用"的加源门槛，无新来源纳入、无候选转正；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 36 轮正常；sierra（rss.xml）连续第 27 轮正常；theinformation（/feed，Atom）连续第 33 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +91（published 33 / excluded 58，另 4 条已在册自动跳过；updated_at 2026-12-17T01:20:00Z）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-17T01:20Z）；daily-runs.json 追加 2026-12-17 发布记录（简报 reports/digest-2026-12-17.md，10 条）。
