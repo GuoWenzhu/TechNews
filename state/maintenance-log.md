@@ -821,3 +821,17 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 36 轮正常；sierra（rss.xml）连续第 27 轮正常；theinformation（/feed，Atom）连续第 33 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +91（published 33 / excluded 58，另 4 条已在册自动跳过；updated_at 2026-12-17T01:20:00Z）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-17T01:20Z）；daily-runs.json 追加 2026-12-17 发布记录（简报 reports/digest-2026-12-17.md，10 条）。
+
+## 2026-12-18（TECH-234）采集轮维护记录
+
+- 窗口：2026-12-16T00:00Z 起 48h；采集时间 2026-12-18T00:00Z-01:00Z（Asia/Shanghai 08:00-09:00）。24 个启用来源中 23 个成功探测（HTTP 200），sierra 连续 3 次抓取 HTTP 500（单次规则，不降级、不入 processed-urls，下次重试）；无付费墙/限流/反爬变化。原始抓取存本地 data/2026-12-18/（不入 Git）。
+- 发布：Top 10（mistral-5、claude-conjectures、muse-realtime-voice、webmcp、mhs-arm、oai-election-report、claude-voice-tasks、copilot-fusion-qa、rune-electron、dirty-wrap）。简报 reports/digest-2026-12-18.md（10 条）。
+- T1 口径：anthropic_news 页顶 featured 三条 IPO 文（roadshow 11-10/prices 11-18/close 11-20，datePublished 核验）为旧发布不计新条目；Claude Conjectures 文章页 <time dateTime="2026-12-17"> 核验（页面 featured 位标注 12-18 为栏目日期）；MHS/Arm datePublished 12-16 核验；meta_ai muse-realtime-voice datePublished 12-17 核验；mistral-5 datePublished 12-17T12:00Z 核验（页面正文 JS 渲染，事实经 TC 署名采访补充）；stripe atlas-10-year-census datePublished 12-17 核验；vercel webmcp 12-16 核验。
+- HN 口径：front_page 30 + 48h≥80 分 100 条去重 106 条逐条评估；4 个事件以一手来源入选并计 HN secondary（mistral-5 860 分、rune-electron 774 分、dirty-wrap 636 分、claude-conjectures 444 分）；评估排除 google-ftc 617 分（TECH-231 同事件已发布）、allstate（TECH-231 已覆盖）、canarics GCP 封号 386 分（个案）等；HN objectID 经 Algolia 复查核验后写入简报，未凭记忆推断。
+- 付费墙口径：The Information 窗口内 20 条逐条评估，0 条计入 secondary（muse-enterprise 并入 muse-realtime-voice 背景标注为 TI 报道）；microsoft-copilot-figure、anthropic-eating-it 等付费墙单源排除。
+- T3：arXiv 三目录窗口内 919 条标题扫描无高热单篇；hf_papers 12-16/17 两榜 40 个 id 评论数≤4，无广泛讨论条目，0 条发布（T3 不凑数）。
+- 同事件去重：TC mistral-takes-aim / metas-muse-voice 并入对应一手条目；google-ftc、allstate、muse-glasses、state-ags、vercel-kernel、github-evals、cloudflare×3、meta-muse-video2 等已在册自动跳过。
+- 维护决定：**config/sources.json 本轮无需改动**——23 源可达，无源触发连续 3 次探测失败降级（sierra 单轮失败不计）、无 30 个成功日无产出降级、无替代入口变化、无新来源满足加源门槛；故不重写清单、不生成备份、不重新生成展示版。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 入口迁移跟踪：mistral（rss.xml）连续第 37 轮正常；sierra（rss.xml）本轮 3×500，恢复验证从下轮重新计数（原连续 27 轮正常记录保留）；theinformation（/feed，Atom）连续第 34 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
+- 台账更新：processed-urls.json +44（published 16 / excluded 28，另 4 条已在册自动跳过；updated_at 2026-12-18T01:05:00Z）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-18T01:00Z，sierra 本轮 blocked）；daily-runs.json 追加 2026-12-18 发布记录（简报 reports/digest-2026-12-18.md，10 条）。

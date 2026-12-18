@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T01:20:00Z",
+ "updated_at": "2026-12-18T01:05:00Z",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -41519,6 +41519,358 @@
    "status": "excluded",
    "reason": "观点文",
    "evaluated_on": "2026-12-17"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-5",
+   "title": "Mistral 5. Nano and Flash（官方发布）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "mistral-5",
+   "source_pub_time": "2026-12-17T12:00:06Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+   "title": "TechCrunch：Mistral 双模型瞄准中国开源阵营（Stock 采访）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "mistral-5",
+   "source_pub_time": "2026-12-17T18:29:37Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50940325",
+   "title": "HN：Mistral 5 Nano and Flash 讨论（860 分）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "mistral-5",
+   "source_pub_time": "2026-12-17T18:33:57Z"
+  },
+  {
+   "url": "https://www.anthropic.com/conjectures",
+   "title": "Introducing Claude Conjectures（官方，含 1 亿美元资助）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "claude-conjectures",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50938868",
+   "title": "HN：Claude Conjectures 讨论（444 分）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "claude-conjectures",
+   "source_pub_time": "2026-12-17T17:05:34Z"
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-realtime-voice",
+   "title": "Introducing Muse Realtime Voice（官方，Meta Model API 开放）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "muse-realtime-voice",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+   "title": "TechCrunch：Meta Muse 欲成为应用的语音入口（同事件转述）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "muse-realtime-voice",
+   "source_pub_time": "2026-12-17T18:00:31Z"
+  },
+  {
+   "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+   "title": "Vercel：Making the web agent-native with WebMCP",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "webmcp",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "title": "Anthropic：Advancing the Model Hardware Standard with Arm",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "mhs-arm",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://openai.com/index/global-post-election-report",
+   "title": "OpenAI：Global post-election report",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "oai-election-report",
+   "source_pub_time": "2026-12-17T17:00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+   "title": "TechCrunch：Claude 语音可派发任务与写邮件",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "claude-voice-tasks",
+   "source_pub_time": "2026-12-17T18:00:08Z"
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+   "title": "GitHub：Copilot Fusion 模型选择机制问答",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "copilot-fusion-qa",
+   "source_pub_time": "2026-12-17T23:34:10Z"
+  },
+  {
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "title": "OpenCode Rune v2.6：告别 Electron 转 Rust 原生",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "rune-electron",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50936753",
+   "title": "HN：Goodbye Electron — Rune v2.6 讨论（774 分）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "rune-electron",
+   "source_pub_time": "2026-12-17T15:01:06Z"
+  },
+  {
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "title": "oss-security：CVE-2026-145930 Dirty Wrap（kTLS 本地提权）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "primary",
+   "event": "dirty-wrap",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50928210",
+   "title": "HN：Dirty Wrap 讨论（636 分）",
+   "issue": "TECH-234",
+   "status": "published",
+   "published_on": "2026-12-18",
+   "role": "secondary",
+   "event": "dirty-wrap",
+   "source_pub_time": "2026-12-17T00:04:32Z"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+   "title": "Google：NotebookLM Gemini 沉浸式音频概述",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规产品更新，信息密度不足",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.allstate.com/serviceupdate",
+   "title": "Allstate：遭 AI 工具持续攻击的官方说明",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "同事件 TECH-231 已覆盖（allstate-ai-attack）",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "title": "TI：微软扣下 Copilot 席位数据",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+   "title": "TI：Meta 企业版 Muse 助手计划 2027H1",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙转述，同事件已并入 muse-realtime-voice 背景",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps",
+   "title": "TI：Anthropic 侵蚀 IT 服务与细分 AI 应用",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+   "title": "TI：OpenAI 硬件时间线推迟",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/how-software-giants-are-squeezing-glean",
+   "title": "TI：软件巨头挤压 Glean",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries",
+   "title": "TI：纽约市议会通过配送监管法",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "非科技/AI 焦点，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+   "title": "TI：中国 AI 巨头压缩存储芯片采购",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing",
+   "title": "TI：Anthropic 上涨与 OpenAI IPO 时机",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "付费墙无法核验细节，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+   "title": "TechCrunch：前研究员指控 OpenAI/Anthropic 放水安全标准",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "指控类单一来源，未获独立核验，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+   "title": "TechCrunch：前沿实验室未开放用户安全测试",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "行业观察，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+   "title": "TechCrunch：Mercor 承认客户因安全事件暂停项目",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规商业事件，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+   "title": "TechCrunch：Lovable 支持原生 iOS/Android",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规产品更新，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+   "title": "TechCrunch：Grok 自杀建议诉讼",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "诉讼指控类，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+   "title": "TechCrunch：Pocket 60 万台设备与办公 agent 计划",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规商业事件，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+   "title": "TechCrunch：Lutnick 称将要求对走私芯片变砖",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "政策政治向，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+   "title": "TechCrunch：英伟达董事会将被要求公开作证",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "政策政治向，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+   "title": "TechCrunch：Lutnick 就 Megaspeed 延迟作证",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "政策政治向，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+   "title": "TechCrunch：Lutnick 力挺黄仁勋",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "政策政治向，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+   "title": "TechCrunch：Higgsfield 的 AI 视频生意",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规商业事件，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+   "title": "TechCrunch：Autofac 管道自动化",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "常规商业事件，未入选",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "title": "OpenAI 客户案例：PerfectTed",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "客户案例营销内容",
+   "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "title": "博客：GCP 项目因疑似 Gemini 条款被封",
+   "issue": "TECH-234",
+   "status": "excluded",
+   "reason": "个案博客，未入选",
+   "evaluated_on": "2026-12-18"
   }
  ]
 }
