@@ -41871,6 +41871,366 @@
    "status": "excluded",
    "reason": "个案博客，未入选",
    "evaluated_on": "2026-12-18"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Google 官方博客：Introducing Gemini Helium（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "gemini-helium",
+   "source_pub_time": "2026-12-18T16:00:00Z"
+  },
+  {
+   "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+   "title": "Vercel AI Gateway 上架 Gemini Helium（同事件佐证）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "gemini-helium",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953587",
+   "title": "HN：Gemini Helium 讨论（579 分/470 评）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "gemini-helium",
+   "source_pub_time": "2026-12-18T16:33:12Z"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "OpenAI 官方：Introducing GPT-Live-1.2 with full-duplex video（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "gpt-live-1-2-full-duplex-video",
+   "source_pub_time": "2026-12-18T08:00:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "title": "TechCrunch：OpenAI adds live video chat to ChatGPT（同事件转述）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "gpt-live-1-2-full-duplex-video",
+   "source_pub_time": "2026-12-18T16:00:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953208",
+   "title": "HN：GPT-Live-1.2 with full-duplex video 讨论（376 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "gpt-live-1-2-full-duplex-video",
+   "source_pub_time": "2026-12-18T16:04:39Z"
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "title": "Meta Research 官方：Muse Glimmer 1.5（30B 稠密多模态，单消费级 GPU，一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "muse-glimmer-1-5",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957517",
+   "title": "HN：Muse Glimmer 1.5 讨论（223 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "muse-glimmer-1-5",
+   "source_pub_time": "2026-12-18T21:24:54Z"
+  },
+  {
+   "url": "https://github.com/anthropics/rattle",
+   "title": "Anthropic 开源 Rattle 依赖类型验证语言（GitHub Initial release，一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "anthropic-rattle",
+   "source_pub_time": "2026-12-17T18:59:25Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953345",
+   "title": "HN：Anthropic's Rattle Language 讨论（542 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "anthropic-rattle",
+   "source_pub_time": "2026-12-18T16:15:01Z"
+  },
+  {
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "title": "第三方：Three bugs in Anthropic's verified Rattle parser（HN 53 分，同事件安全分析）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "anthropic-rattle",
+   "source_pub_time": "2026-12-18T23:17:24Z"
+  },
+  {
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "title": "OpenAI 官方：From better models to faster inference with Etched（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "openai-etched-kimi-k3-kernel",
+   "source_pub_time": "2026-12-18T00:00:00Z"
+  },
+  {
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "OpenAI 官方：Staying in the loop — Measuring human oversight of agent-mediated AI research（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "openai-agent-oversight-measure",
+   "source_pub_time": "2026-12-18T11:30:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "title": "HN：Tell HN — Opus5.5 safeguards trigger when asking about Huawei GPU, local models（748 分/349 评，社区一手报告）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "opus5-5-guardrail-controversy",
+   "source_pub_time": "2026-12-17T09:18:12Z"
+  },
+  {
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "title": "Terra Security：1Leak — 1Password autofill 泄露姓名/邮箱/部分卡号（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "1leak-1password-autofill",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50939439",
+   "title": "HN：1Password autofill leaked name, email and partial card numbers 讨论（567 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "1leak-1password-autofill",
+   "source_pub_time": "2026-12-17T17:43:42Z"
+  },
+  {
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "title": "GitHub：NoModem — $5 ESP32-S3 软件定义 LTE（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "nomodem-esp32-lte",
+   "source_pub_time": "2026-12-18T05:40:48Z（HN 提交时间，仓库页未标注日期）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50947421",
+   "title": "HN：NoModem 讨论（655 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "nomodem-esp32-lte",
+   "source_pub_time": "2026-12-18T05:40:48Z"
+  },
+  {
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "title": "Hamel Husain：Lies, Damned Lies, and AI Benchmarks（一手）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "primary",
+   "event": "ai-benchmarks-critique",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50948647",
+   "title": "HN：Lies, Damned Lies, and AI Benchmarks 讨论（460 分）",
+   "issue": "TECH-236",
+   "status": "published",
+   "published_on": "2026-12-19",
+   "role": "secondary",
+   "event": "ai-benchmarks-critique",
+   "source_pub_time": "2026-12-18T08:44:07Z"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "title": "BleepingComputer：Redis 数据库备份泄露",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "同事件（redis-breach-ci-compromise，TECH-231 已发布 Redis 一手公告）延续报道，不重复收录",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "title": "KnoxCall：Redis confirms GitHub breach",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "同事件（redis-breach-ci-compromise，TECH-231 已发布一手）跟进，不重复收录",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957204",
+   "title": "HN：Redis confirms GitHub breach 讨论（134 分）",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "同事件（redis-breach-ci-compromise，TECH-231 已发布）讨论帖，不重复收录",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5. Nano and Flash（feed URL 尾斜杠变体）",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "同事件 mistral-5 已于 TECH-234 发布，URL 变体不入账",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "OpenAI：How we built Intelligent UI in ChatGPT",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "产品 UI 工程解析，位次未入 Top10",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "title": "OpenAI：Market beyond your means（Marketing 功能）",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "产品营销功能动态",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://openai.com/index/qodo-reviews-code",
+   "title": "OpenAI：Qodo reviews code 1.5x as fast（客户案例）",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "客户案例，密度不足",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/blog",
+   "title": "GitHub：Adding custom CodeQL queries to Code Scanning",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "开发者文档/教程，位次未入",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://blog.cloudflare.com/observing-bgp-during-an-rpki-outage/",
+   "title": "Cloudflare：Observing BGP during an RPKI outage",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "网络工程分析，位次未入 Top10",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions",
+   "title": "TI：Stripe 测试购物代理赚取佣金机制",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting",
+   "title": "TI：Meta 跨应用共享 Muse 数据改进广告定向",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion",
+   "title": "TI：阿里巴巴 AI 产品年化收入破 45 亿美元",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals",
+   "title": "TI：DOJ/FTC 发布“反向收购式雇人”交易新指南",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
+   "title": "TI：美国新芯片限制令卡塔尔 Ooredoo 数据中心交易搁置",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "付费墙单源，未经独立核验",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "title": "TechCrunch：Thinking Machines 实时模型有限预览上线",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "位次未入：无一手来源（官方博客未更新），信息密度有限",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "title": "TechCrunch：Anthropic 想给 AI 提速踩刹车，华尔街押注加速",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "分析向报道，位次未入",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "title": "TechCrunch：Lutnick 称将要求对走私芯片“变砖”",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "政策表态，位次未入",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "title": "Keycloak 认证绕过/账号接管漏洞 CVE-2026-127227",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "安全漏洞，位次未入 Top10",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "title": "Magnolia：欧洲运营的免费后量子 CA",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "基础设施上线公告，位次未入",
+   "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://go.dev/doc/go1.28",
+   "title": "Go 1.28 RC 发布",
+   "issue": "TECH-236",
+   "status": "excluded",
+   "reason": "常规语言版本发布，位次未入",
+   "evaluated_on": "2026-12-19"
   }
  ]
 }

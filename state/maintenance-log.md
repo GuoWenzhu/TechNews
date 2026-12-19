@@ -835,3 +835,12 @@
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 入口迁移跟踪：mistral（rss.xml）连续第 37 轮正常；sierra（rss.xml）本轮 3×500，恢复验证从下轮重新计数（原连续 27 轮正常记录保留）；theinformation（/feed，Atom）连续第 34 轮正常；meta_ai/scale/cursor/a16z HTML 入口本轮均 200 可解析。
 - 台账更新：processed-urls.json +44（published 16 / excluded 28，另 4 条已在册自动跳过；updated_at 2026-12-18T01:05:00Z）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-18T01:00Z，sierra 本轮 blocked）；daily-runs.json 追加 2026-12-18 发布记录（简报 reports/digest-2026-12-18.md，10 条）。
+
+## 2026-12-19（TECH-236）每日采集健康与维护
+
+- 采集：25 个启用源全部探测，入口均可达且可解析（HTTP 200）。窗口（2026-12-17T00:02Z 起 48h）内有产出的源：openai(7)、hn(90 去重)、techcrunch_ai(20)、theinformation(17)、vercel(11)、arxiv_csai/cscl/cslg(日更)、meta_ai(1)、github(2)、mistral(1)、cloudflare(1)；其余源最新条目在窗口外，入口正常。逐源证据见 state/source-health.json。
+- 发布：Top 10 入选（gemini-helium、gpt-live-1-2、muse-glimmer-1-5、anthropic-rattle、openai-etched-kimi-k3-kernel、openai-agent-oversight-measure、opus5-5-guardrail-controversy、1leak-1password-autofill、nomodem-esp32-lte、ai-benchmarks-critique）；同日重复事件（mistral-5、claude-conjectures、redis-breach、copilot-fusion 等）对照 processed-urls 去重。
+- sierra 恢复验证：12-18 三次 HTTP 500 后，本轮 https://sierra.ai/rss.xml 返回 200 且可解析（160 条，最新 2026-12-16T21:36Z），恢复验证第 1/2 次；健康记 ok（观察中），连续 2 次可达后正式解除。
+- T3（arxiv×3、hf_papers）：窗口内未出现有广泛讨论的高热度论文/模型，按规则不凑数，未收录。
+- config/sources.json：本轮无入口/状态改动，不重写、不生成备份、不重新生成展示版。
+- 降级/删除：无。
