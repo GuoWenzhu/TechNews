@@ -844,3 +844,11 @@
 - T3（arxiv×3、hf_papers）：窗口内未出现有广泛讨论的高热度论文/模型，按规则不凑数，未收录。
 - config/sources.json：本轮无入口/状态改动，不重写、不生成备份、不重新生成展示版。
 - 降级/删除：无。
+
+## 2026-12-20（TECH-240）
+
+- 采集窗口 2026-12-18T00:02Z 起 48h；25 个启用来源全部探测：25 ok / 0 blocked / 0 paywall（arXiv 三个分区周日无 announce，rss 200 空列表，计 ok）。
+- config/sources.json 无改动：本轮无来源达到降级/迁移/新增触发条件，未创建备份、未重写清单。
+- sierra：连续第 2 次验证可达（12-19 轮 rss 200 + 本轮 rss 200 可解析 160 条），恢复验证 2/2 完成，解除 blocked 观察。
+- 抓取异常记录：techcrunch/airbnb/arxiv 首次抓取超时或失败，重试成功；netflix 正文页直抓被 Cloudflare 拦截，内容取自官方 RSS（不影响采集完整性）。
+- 本轮健康结果覆盖写入 state/source-health.json（last_run 2026-12-20T00:02Z）。

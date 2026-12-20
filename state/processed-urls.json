@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T01:05:00Z",
+ "updated_at": "2026-12-20",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -42231,6 +42231,692 @@
    "status": "excluded",
    "reason": "常规语言版本发布，位次未入",
    "evaluated_on": "2026-12-19"
+  },
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "title": "Anthropic：Expanding our safeguards on AI research（一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "anthropic-research-safeguards",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50965083",
+   "title": "HN：Anthropic is becoming one of the greatest threats to scientific freedom 讨论（1875 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "anthropic-research-safeguards",
+   "source_pub_time": "2026-12-19T14:06:24Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "title": "HN：Tell HN Opus 5.5 refuses biology-adjacent code 讨论（958 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "anthropic-research-safeguards",
+   "source_pub_time": "2026-12-19T18:29:30Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "title": "TechCrunch：Is Anthropic restricting AI research for safety — or to kneecap its competitors?",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "anthropic-research-safeguards",
+   "source_pub_time": "2026-12-19"
+  },
+  {
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "title": "mark_k 推文（HN 1875 分讨论原帖）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "anthropic-research-safeguards",
+   "source_pub_time": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/the-shop/mitnc",
+   "title": "GitHub the-shop/mitnc：MITNC-1.0 许可证（一手；HN 首发，README 援引 12-18 官方公告为动因）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "mitnc-license",
+   "source_pub_time": "2026-12-19T16:14:51Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50966598",
+   "title": "HN：MIT + NO CLAUDE License (MITNC-1.0) 讨论（1599 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "mitnc-license",
+   "source_pub_time": "2026-12-19T16:14:51Z"
+  },
+  {
+   "url": "https://project-elyx.github.io/ATor/",
+   "title": "ATor：Anna's Archive Torrent Swarm Triage（社区项目一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "annas-archive-takedown-response",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "title": "Long Live Anna's Archive（评论文章）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "annas-archive-takedown-response",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50955002",
+   "title": "HN：Anna's Archive Torrent Swarm Triage 讨论（1436 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "annas-archive-takedown-response",
+   "source_pub_time": "2026-12-18T18:06Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50951237",
+   "title": "HN：Long Live Anna's Archive 讨论（1275 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "annas-archive-takedown-response",
+   "source_pub_time": "2026-12-18T13:33Z"
+  },
+  {
+   "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+   "title": "Netflix Tech Blog：Generative Recommendation at Netflix with Semantic IDs（一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "netflix-llm-semantic-ids",
+   "source_pub_time": "2026-12-19T11:16:31Z"
+  },
+  {
+   "url": "https://stripe.com/blog/introducing-stripe-vault",
+   "title": "Stripe：Store and protect payment credentials with Stripe Vault（一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "stripe-vault-agentic",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "title": "The Record：British tax agency was hacked and never told 8.5M people（独立报道一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "hmrc-8m-breach",
+   "source_pub_time": "2026-12-18"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50955223",
+   "title": "HN：British tax agency was hacked 讨论（512 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "hmrc-8m-breach",
+   "source_pub_time": "2026-12-18T18:20Z"
+  },
+  {
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "title": "Cockroach Labs：Protecting Cockroach Labs' Source Code in the Age of AI（政策一手，2026-09-15；本轮 HN 重新引爆）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "cockroachdb-private-source",
+   "source_pub_time": "2026-09-15"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957123",
+   "title": "HN：New versions of CockroachDB are going to be closed source 讨论（447 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "cockroachdb-private-source",
+   "source_pub_time": "2026-12-18T20:50Z"
+  },
+  {
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "title": "GitHub V3sr/chonk.cpp：MoE 显存外溢推理扩展（一手；Show HN 首发，作者自报基准）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "chonk-cpp-moe-local",
+   "source_pub_time": "2026-12-18T19:57Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50956530",
+   "title": "HN：Show HN 107.9 tok/s on one RTX 3090 讨论（411 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "chonk-cpp-moe-local",
+   "source_pub_time": "2026-12-18T19:57Z"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "title": "NPR：Former employees allege AI labs set safety aside to win（独立报道一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "ai-labs-safety-lawsuits",
+   "source_pub_time": "2026-12-19T10:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50964854",
+   "title": "HN：Former employees say OpenAI and Anthropic prioritized winning over safety 讨论（320 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "ai-labs-safety-lawsuits",
+   "source_pub_time": "2026-12-19T13:39Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.26424",
+   "title": "arXiv 2612.26424：Formally Verifying Signal's Security at the Machine-Code Level（一手）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "primary",
+   "event": "signal-ml-verification",
+   "source_pub_time": "2026-12-16"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50946331",
+   "title": "HN：Formally Verifying Signal's Security 讨论（209 分）",
+   "issue": "TECH-240",
+   "status": "published",
+   "published_on": "2026-12-20",
+   "role": "secondary",
+   "event": "signal-ml-verification",
+   "source_pub_time": "2026-12-18T02:53Z"
+  },
+  {
+   "url": "https://dumpclaude.com/",
+   "title": "dumpclaude.com：Cancel Claude and Keep AI Research Open",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "并入 Anthropic 护栏主题条目背景，不单独成条",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://twitter.com/ylecun/status/2134295429923676256",
+   "title": "Yann LeCun 转发 It's Time to Declaude",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "并入 Anthropic 护栏主题条目背景，不单独成条",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
+   "title": "The Information：Anthropic Hobbles Claude's Research Skills",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "付费墙单源；事件已由官方一手+HN+TechCrunch 充分佐证",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "title": "HN：Ask HN What is the point of LICENCE in the AI age?（189 分）",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "并入 MITNC 许可证条目背景讨论",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://github.com/emberian/swarmholler",
+   "title": "Swarmholler：离线检索 Anna's Archive 等书库目录",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "并入 Anna's Archive 条目提及，不单独成条",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://carette.xyz/posts/money_vs_justice/",
+   "title": "The irony behind Anna's Archive shutdown（评论）",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "并入 Anna's Archive 条目背景，不单独成条",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "title": "HN：Wix refunded my com domain transfer, locked my account, and ",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "平台服务纠纷，非技术/AI 事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50947153",
+   "title": "HN：The Hacker News community in your city",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "HN 站点功能公告，非外部新闻",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50950460",
+   "title": "HN：Everything Is Shit Now",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "文化评论，工程相关性不足",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957790",
+   "title": "HN：GTA VI Now Playable at 30 FPS on Linux",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "游戏/消费向，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50960211",
+   "title": "HN：Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "游戏/消费向，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50950000",
+   "title": "HN：IP address retention by ISPs approved in Germany",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "隐私司法进展，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50966333",
+   "title": "HN：Self-hosting your own media considered harmful according to ",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "2025 旧文回炉，非新事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "title": "HN：Ask HN: How can one help improve open models?",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "社区问答，非新闻事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50964784",
+   "title": "HN：The wastefulness of tech",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "评论文章，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "title": "HN：Ask HN: Should HN have its own /meet page?",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "站点讨论",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50946561",
+   "title": "HN：My first hardware project in Shenzhen",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "个人项目记录，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50961743",
+   "title": "HN：“Reject all” didn’t stop tracking on popular websites where ",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "隐私研究，位次未入（今日位次已满）",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957839",
+   "title": "HN：Immich v4.0",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "常规版本发布，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50951802",
+   "title": "HN：The Future of Libjpeg-Turbo",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50951711",
+   "title": "HN：Contabo got pwned. How bad is it? They'd like to know too",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "单一社区线索，未见官方确认或交叉佐证",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50961089",
+   "title": "HN：Gitlab.com now supports post-quantum SSH keys",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50957554",
+   "title": "HN：Luigi Mangione sentenced to 35 years in prison",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "非技术事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50965782",
+   "title": "HN：1Password to stop using Linux devices after fake job intervi",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "安全响应跟进报道，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50971112",
+   "title": "HN：Don't Pay Claude API Rates",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "个人博客指南，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50952346",
+   "title": "HN：Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "官方发布于 2026-12-17（窗口外）；HN 讨论在窗口内，按 48h 窗口规则不收录",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50956920",
+   "title": "HN：I resigned from Google today. I ran the AI interpretability ",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "推文单源，无法核验一手信息，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50967788",
+   "title": "HN：Manifold Open-Sources Chicane to Help Defend Against AI-Powe",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "title": "HN：Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "平台纠纷，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50952429",
+   "title": "HN：Lisperati 1000 DIY handheld computer (2021)",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "2021 旧文回炉，非新事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50961166",
+   "title": "HN：Woman experienced 'hibernation-like' state in winter for mor",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "非技术事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50951469",
+   "title": "HN：Notes from atop the A.I. summit",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "评论文章，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50965110",
+   "title": "HN：What code looks like when you're blind",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "个人经验分享，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50968279",
+   "title": "HN：SoCal cop tracked wife with Flock cameras for 2 years, prose",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "非技术事件",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50967977",
+   "title": "HN：Brilliant computer chip Diné weaving",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "科普向，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50955613",
+   "title": "HN：City Wikis could make the internet kinda fun again",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50945868",
+   "title": "HN：FLAME: Modified LAME MP3 encoder",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50966622",
+   "title": "HN：Low Tech Webring Directory (2025)",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50964485",
+   "title": "HN：Pwning the Wii: Contentbomb",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50969998",
+   "title": "HN：Signal Desktop Retains Contact Info After You Delete a Chat",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50970919",
+   "title": "HN：SSHush – a policy-aware SSH agent",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50956647",
+   "title": "HN：Bongo Cat",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "娱乐向，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50945279",
+   "title": "HN：Mathocalypse Tracker",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50947359",
+   "title": "HN：Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50946994",
+   "title": "HN：Relic-Y2K is a new model trained with a knowledge cutoff of ",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "趣味模型，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50953837",
+   "title": "HN：Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "学术系统讨论，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50945268",
+   "title": "HN：Π1: Expanding the Horizon of Physical Autonomy",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50955160",
+   "title": "HN：Major US retailers pull AI chatbot toys after troubling cons",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "title": "TechCrunch：FAA whistleblower says AI rollout is leaving air traffic controllers confused",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "政策向单一事件，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "title": "TechCrunch：a16z star Martin Casado on AI security apocalypse",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "观点/访谈类，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "title": "TechCrunch：EFF calls on Google to let everyone turn off AI in Search",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "倡议/工具向消息，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "title": "TechCrunch：India's deep tech ambitions collide with its VCs' risk appetite",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "区域创投向，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+   "title": "Vercel changelog：Muse Glimmer 1.5 now available on AI Gateway",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "同事件（muse-glimmer-1-5，TECH-236 已发布）佐证",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+   "title": "Vercel changelog：Holiday bundle $10 for Pro and Token Pass",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "产品定价变更，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+   "title": "Vercel changelog：Token Pass now starts at $5",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "产品定价变更，位次未入",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams",
+   "title": "The Information：The Secret to Making AI Stick on Legal Teams",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "付费墙单源，标题级事实不足独立成条",
+   "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit",
+   "title": "The Information：Amazon Ponders Escape From New York; Senate's Nvidia Board Gambit",
+   "issue": "TECH-240",
+   "status": "excluded",
+   "reason": "付费墙单源，标题级事实不足独立成条",
+   "evaluated_on": "2026-12-20"
   }
  ]
 }
