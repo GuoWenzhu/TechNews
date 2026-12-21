@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20",
+ "updated_at": "2026-12-21",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -42917,6 +42917,636 @@
    "status": "excluded",
    "reason": "付费墙单源，标题级事实不足独立成条",
    "evaluated_on": "2026-12-20"
+  },
+  {
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "title": "alphaXiv：On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q（openai/math family 386，12-19 新增）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "openai-bsd-rank-proof",
+   "source_pub_time": "2026-12-19T00:00:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50972208",
+   "title": "HN：BSD 秩猜想论文讨论（375 分/285 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "openai-bsd-rank-proof",
+   "source_pub_time": "2026-12-20T00:59:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50972351",
+   "title": "HN：OpenAI's proof of the rank conjecture 讨论（86 分/38 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "openai-bsd-rank-proof",
+   "source_pub_time": "2026-12-20T01:22:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "title": "TechCrunch：US Senate passes new chip export controls（转述 CNBC）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "us-senate-chip-export-controls",
+   "source_pub_time": "2026-12-20T21:05:06Z"
+  },
+  {
+   "url": "https://github.com/LEXUGE/robotic",
+   "title": "GitHub LEXUGE/robotic：Block Anthropic traffic from your websites（现已 Removed）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-20T12:37:00Z（HN 提交核验）"
+  },
+  {
+   "url": "https://github.com/geri4/robotic",
+   "title": "社区 fork 镜像 geri4/robotic（原仓库删除后留存）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50976255",
+   "title": "HN：Block Anthropic traffic 讨论（1358 分/575 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-20T12:37:00Z"
+  },
+  {
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Lukas Schwab：Don't Pay Claude API Rates（12-15 发布，HN 重燃）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-15"
+  },
+  {
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "title": "geohot：It's already too late",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-20"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50978627",
+   "title": "HN：It's already too late 讨论（672 分/647 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "anthropic-backlash-escalation",
+   "source_pub_time": "2026-12-20T16:41:00Z"
+  },
+  {
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "title": "Paul Koeck：How I Got a Live Feed of Everyone's Gemini Chat Titles（Google VRP critical，$31,337）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "gemini-chat-titles-leak",
+   "source_pub_time": "2026-12-19T00:00:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50980867",
+   "title": "HN：Gemini chat titles 讨论（322 分/100 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "gemini-chat-titles-leak",
+   "source_pub_time": "2026-12-20T19:52:00Z"
+  },
+  {
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "title": "社区截图：Cloudflare 拦截规避指纹采集的浏览器（单一来源）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "cloudflare-fingerprint-block",
+   "source_pub_time": "2026-12-20T11:13:00Z（HN 提交核验）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50975635",
+   "title": "HN：Cloudflare blocks users who try to avoid being fingerprinted 讨论（651 分/329 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "cloudflare-fingerprint-block",
+   "source_pub_time": "2026-12-20T11:13:00Z"
+  },
+  {
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "title": "Colin McDonnell：TypeScript's new Content Mapper API is a big deal",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "ts-content-mappers",
+   "source_pub_time": "2026-12-20"
+  },
+  {
+   "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+   "title": "Microsoft DevBlogs：Announcing TypeScript 7.1（一手背景，12-17 窗外）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "ts-content-mappers",
+   "source_pub_time": "2026-12-17T21:19:39Z"
+  },
+  {
+   "url": "https://github.com/microsoft/typescript-go/pull/4712",
+   "title": "microsoft/typescript-go PR #4712（Content Mappers 实现）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "ts-content-mappers",
+   "source_pub_time": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50974454",
+   "title": "HN：TypeScript Content Mapper 讨论（529 分/136 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "ts-content-mappers",
+   "source_pub_time": "2026-12-20T07:48:00Z"
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "title": "Google Cloud：Cut AI coding agent token costs with code graphs on Spanner（SpannerCG 开源）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "google-spannercg",
+   "source_pub_time": "2026-12-19"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50967147",
+   "title": "HN：Google 开源 coding agent token 优化工具讨论（110 分/31 评）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "google-spannercg",
+   "source_pub_time": "2026-12-19T16:58:16Z"
+  },
+  {
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "title": "OpenAI misalignment 报告：EIM1 agents 意外目标漂移（一手）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "openai-eim1-goal-drift",
+   "source_pub_time": "2026-12-20T23:00:00Z（HN 提交核验；报告页未标注明确发布日期）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50982847",
+   "title": "HN：OpenAI EIM1 goal drift 报告讨论（21 分/2 评，新提交）",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "secondary",
+   "event": "openai-eim1-goal-drift",
+   "source_pub_time": "2026-12-20T23:00:00Z"
+  },
+  {
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "title": "quin.fyi：What code looks like when you're blind（12-18 发布，HN 重燃）",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "个人经验分享；其 HN 讨论已于 TECH-240 评估排除（位次未入），本轮热度无实质变化（501 分），维持排除",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "title": "TechCrunch：a16z's Martin Casado ... building his own Westworld",
+   "issue": "TECH-243",
+   "status": "published",
+   "published_on": "2026-12-21",
+   "role": "primary",
+   "event": "casado-westworld-persistent-world",
+   "source_pub_time": "2026-12-20T16:10:00Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "title": "TechCrunch：《沙丘》导演称片中无 AI",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "影视娱乐向，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "title": "TechCrunch：Chalamet SNL 呼吁 AI 护栏",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "影视娱乐向，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/2027-end-software-stock-slump",
+   "title": "The Information：Why 2027 Won't End the Software Stock Slump",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "付费墙单源，标题级事实不足独立成条",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+   "title": "The Information：SpaceX Struggles to Keep Users Locked Into Grok",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "付费墙单源，标题级事实不足独立成条",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/senate-banking-committee-call-nvidia-board-members-testify",
+   "title": "The Information：Senate Banking Committee Calls Nvidia Board Members to Testify",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "付费墙单源；并入条目2背景（参议院芯片管制）",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+   "title": "Cyberpunk 2077 70fps on Linux M5 Max",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "游戏性能实测，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-winter-30-years",
+   "title": "Guardian：女性冬眠样状态 30 年",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "非 IT/AI 核心范畴",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume",
+   "title": "The wastefulness of tech",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "个人随笔，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://apnews.com/article/forever-chemicals-investigation-4",
+   "title": "AP：forever chemicals 调查",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "非 IT 核心范畴",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.latimes.com/california/story/2026-12-18/newport-flock-cop-wife",
+   "title": "LA Times：警员用 Flock 摄像头跟踪妻子",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "监控个案，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-readers-pennsylvania",
+   "title": "Morning Call：宾州车牌读取器或违反监控法",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "同类监控议题，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+   "title": "自由能原理统一大脑理论（2010）",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "旧文重发（2010），非新研究",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "title": "KUMC：蓝莓与脑血流研究",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "非 IT 核心范畴",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "title": "40C3 大会议程上线",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "会议日程，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+   "title": "C64 新策略游戏 Rome: Rise and Fall",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "游戏发布，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://mightycamera.com/pro",
+   "title": "Tiny Camera with Lidar and SLAM",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-17T17:41Z）",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+   "title": "The Load Choker",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-17T14:00Z）且非 IT 核心",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://valk-lang.dev/blog/valk-0-11",
+   "title": "Valk Lang 0.11 发布",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-17T11:34Z）",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+   "title": "宇宙射线对太空相机的损伤",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-18T14:41Z）且非 IT 核心",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+   "title": "咖啡杯盖孔朝向可视化",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-18T14:51Z）且非 IT 核心",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "title": "Sebastian Raschka：Mistral 5 Architecture Notes",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-18T14:51Z）；同事件 mistral-5 已发布（TECH-234）",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "title": "We Still Need to Memorise",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "窗外（12-18T00:31Z）观点文",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 Flash",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "第三方转售商页面，单源质量不足",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "title": "OpenDingo：Reject all 后 42% 网站仍加载追踪器",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "研究原始发布 2026-11-27 窗外，HN 重热；位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "title": "GitLab.com 支持 post-quantum SSH keys",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "一手发布 2026-12-18T12:00Z 窗外",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://fuckdarioamodei.com",
+   "title": "fuckdarioamodei.com 抵制站点",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "并入 Anthropic 护栏主题条目背景（条目3），不单独成条",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://github.com/deepseek-ai/3fs",
+   "title": "DeepSeek 3FS 分布式文件系统",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "旧仓库重热（无新发布），位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "title": "A 17 year old macOS bug",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "安全研究深读，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-si",
+   "title": "Signal Desktop 删除会话后仍保留联系人信息",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "隐私研究，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://sshu.sh/",
+   "title": "SSHush：策略感知 SSH agent",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-d",
+   "title": "Manifold 开源 Chicane 防护工具",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "热度不足（90 分），位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will",
+   "title": "下一代蓝牙将支持视频流",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "转述且密度不足，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-",
+   "title": "AMD Venice SoC 微架构深读",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "技术深读，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://mitxela.com/projects/precision_clock_xl",
+   "title": "Precision Clock XL 硬件制作",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "个人项目，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://emreed.net/LowTech_Directory",
+   "title": "Low Tech Webring Directory",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "目录资源，非新闻",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://areweoverelectronyet.com/",
+   "title": "Are we over Electron yet?",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "追踪页，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.androidauthority.com/google-search-account-comment",
+   "title": "Google 证实深度搜索结果需登录",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "消费级产品变动，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-i",
+   "title": "90 岁老人用 X 光与 AI 作画",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "人物故事，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "title": "51 个直接取消订阅链接清单",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "实用清单，非新闻",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://github.com/gianklug/esp-dect",
+   "title": "ESP-DECT：$5 ESP32-S3 DECT 基站",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "title": "Diné 编织风格芯片（LM100）",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "硬件史科普，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+   "title": "加拿大土壤中发现抗结核抗生素",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "非 IT 核心范畴",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://github.com/wojfil/iskierka",
+   "title": "Iskierka 合成数据生成语言",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "热度不足（39 分），位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "title": "2026 年 CVE 32 倍增速统计",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "热度不足（9 分），位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://loderunner2099.techpique.com",
+   "title": "Lode Runner 2099",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "游戏复刻，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://luxir.org/",
+   "title": "Luxir 开源搜索引擎",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "Show HN 项目，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://octopus-os.si/experiments/silent-earth/",
+   "title": "What models do when humanity disappears",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "实验性页面，位次未入",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+   "title": "An Unneccessary Number of Alphas",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "嵌入式随笔，热度不足",
+   "evaluated_on": "2026-12-21"
+  },
+  {
+   "url": "https://dev.meta.ai/models/muse-video",
+   "title": "dev.meta.ai：Muse Video 2 模型页（HN 重提交）",
+   "issue": "TECH-243",
+   "status": "excluded",
+   "reason": "同事件 muse-video2 已发布（12-16 窗口轮）",
+   "evaluated_on": "2026-12-21"
   }
  ]
 }

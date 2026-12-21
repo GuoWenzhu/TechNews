@@ -852,3 +852,14 @@
 - sierra：连续第 2 次验证可达（12-19 轮 rss 200 + 本轮 rss 200 可解析 160 条），恢复验证 2/2 完成，解除 blocked 观察。
 - 抓取异常记录：techcrunch/airbnb/arxiv 首次抓取超时或失败，重试成功；netflix 正文页直抓被 Cloudflare 拦截，内容取自官方 RSS（不影响采集完整性）。
 - 本轮健康结果覆盖写入 state/source-health.json（last_run 2026-12-20T00:02Z）。
+
+## 2026-12-21（TECH-243）每日采集健康与维护
+
+- 采集窗口 2026-12-19T00:02Z 起 48h；25 个启用来源全部探测成功（HTTP 200）：25 ok / 0 blocked / 0 paywall。窗口内计数：hn 89（去重后）、hf_papers 58、techcrunch_ai 6、theinformation 8（含 5 条已在册）、netflix 1（已在册）；其余源窗口内 0 条。arXiv 三分区 rss 200 空列表（announce 暂停期，同 TECH-240 周日口径计 ok）。抓取异常：techcrunch 文章页直抓 403（反爬），事实经 TC 官方 RSS content 字段核验；无付费墙/限流变化。原始抓取存本地 data/2026-12-21/（不入 Git）。
+- 发布：Top 9 入选（openai-bsd-rank-proof、us-senate-chip-export-controls、anthropic-backlash-escalation、gemini-chat-titles-leak、cloudflare-fingerprint-block、ts-content-mappers、google-spannercg、openai-eim1-goal-drift、casado-westworld-persistent-world）；不足不凑数。简报 reports/digest-2026-12-21.md（9 条）。
+- 窗口边缘口径：lexuge/robotic、geohot、gemini-titles、bsd 两帖等 HN 讨论均在窗口内（12-20）；引用的一手/旧文按其真实日期在条目内如实标注（如 lukasschwab 文 12-15、TS 7.1 公告 12-17、quin.fyi 12-18）。GitLab PQ SSH（一手 12-18T12:00Z）、Mistral 5 Architecture Notes（12-18T14:51Z 且同事件已发布）、OpenDingo 研究（11-27）等窗口外条目评估排除并逐条入账。
+- 同事件/已在册去重：openai/math 仓库本体已于 TECH-219（12-13）发布，本轮仅以"新增 BSD 秩猜想证明"（family 386，12-19 history.md 标注）为新事件入账；quin.fyi 盲人开发者工作流及其 HN 讨论维持 TECH-240 排除（位次未入、热度无实质变化）；Don't Pay Claude API Rates（TECH-240 曾以位次未入排除）因热度升至 954 分/430 评且构成护栏风暴组成部分，作为条目3 secondary 并入；muse-video2 模型页重提交、vercel Muse Gateway changelog 等在册跳过。
+- T3（arxiv×3、hf_papers）：窗口内无有广泛讨论的高热度论文（唯一高热 2612.* 论文即 BSD 秩猜想，经 openai 一手源入账），0 条发布，不凑数。
+- config/sources.json：本轮无入口/状态改动，不重写、不生成备份、不重新生成展示版。25 源无降级/迁移/新增触发条件。
+- 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
+- 台账更新：processed-urls.json +73（published 23 / excluded 50；updated_at 2026-12-21）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-21T00:45Z）；daily-runs.json 追加 2026-12-21 发布记录（简报 reports/digest-2026-12-21.md，9 条）。
