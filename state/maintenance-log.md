@@ -863,3 +863,13 @@
 - config/sources.json：本轮无入口/状态改动，不重写、不生成备份、不重新生成展示版。25 源无降级/迁移/新增触发条件。
 - 候选观察：xai、perplexity、uber、doordash、linear、sequoia、jiqizhixin、qbitai、stratechery、benevans 保持 candidate，本轮未探测。
 - 台账更新：processed-urls.json +73（published 23 / excluded 50；updated_at 2026-12-21）；source-health.json 25 源覆盖为本轮结果（last_run 2026-12-21T00:45Z）；daily-runs.json 追加 2026-12-21 发布记录（简报 reports/digest-2026-12-21.md，9 条）。
+
+## 2026-12-22（TECH-246）采集健康与维护记录
+
+- 采集窗口：2026-12-20T00:05Z 起 48h；采集执行 2026-12-22T00:05Z-01:15Z（Asia/Shanghai 08:05-09:15）。
+- 25 个启用源全部可达（HTTP 200），无失败、无限流；产出 10 条简报（10 事件，primary 13 + secondary 21 入账，excluded 32 项评估入账）。
+- 各源要点：anthropic_news 3 条/发布 3；anthropic_research 1 条/发布 1；openai 4 条/发布 4；hn 窗口内去重 83 条/事件发布 5；techcrunch_ai 16 条/secondary 发布 5；theinformation 10 条新增全付费墙排除；vercel 9 条 changelog 整体排除；arxiv 三列表全量可读但 HN 交叉检索无 >30 分讨论（T3 不取）；hf_papers 136 链接无高热讨论（T3 不取）；deepmind/meta_ai/msresearch/mistral/sierra/shopify/airbnb/stripe/cursor/scale/github/netflix/cloudflare/a16z 窗口内 0-2 条并逐条评估。
+- 异常与处理：deepmind RSS 本轮返回 gzip 编码体，--compressed 重取解决（入口无变化，仅记录采集方法证据）；cursor sitemap lastmod 全站统一无日期，按既有方法逐篇文章页核验 datePublished。
+- 维护决定：所有来源维持 enabled，无降级/恢复/入口迁移；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（pi.dev、antigravity.google、research.jfrog.com、commontraces.org、muse.ai、jonat.li、simmsreeve.com、micjm.com）各仅 1 条独立热点引用，均不足 3 条门槛，不触发新来源评估。
+- 台账更新：state/processed-urls.json 追加 published/excluded（见上）；state/daily-runs.json 追加 2026-12-22（TECH-246，10 条，main）；本文件追加本节。
