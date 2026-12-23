@@ -873,3 +873,16 @@
 - 维护决定：所有来源维持 enabled，无降级/恢复/入口迁移；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
 - 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（pi.dev、antigravity.google、research.jfrog.com、commontraces.org、muse.ai、jonat.li、simmsreeve.com、micjm.com）各仅 1 条独立热点引用，均不足 3 条门槛，不触发新来源评估。
 - 台账更新：state/processed-urls.json 追加 published/excluded（见上）；state/daily-runs.json 追加 2026-12-22（TECH-246，10 条，main）；本文件追加本节。
+
+## 2026-12-23（TECH-249）采集健康与维护记录
+
+- 采集窗口：2026-12-21T00:02Z 起 48h；采集执行 2026-12-23T00:02Z-01:30Z（Asia/Shanghai 08:02-09:30）。
+- 25 个启用源全部可达（HTTP 200），无失败、无限流；产出 10 条简报（10 事件，primary 9 + secondary 15 入账；excluded 39 项评估入账）。
+- 各源要点：mistral 1 条/发布 1（mistral-discovery，官方博客 12-22T12:00Z）；openai 6 条/发布 1；anthropic_news 0 条、anthropic_research 2 条（12-21 窗口边界 + 12-22 暗物质客座文，均排除）；deepmind 1 条/发布 1；hn 窗口内去重 104 条/事件发布 3（mistral-discovery、kimi-k3-2-flash、aurora-silicon）+ 9 条 secondary；techcrunch_ai 18 条/发布 1（devin-mobile）；theinformation 20 条（1 条作 kimi 条目 secondary，其余付费墙仅标题排除）；github 3 条、cloudflare 4 条（1 发布 + 1 secondary）、netflix 1 条均评估排除；meta_ai/msresearch/sierra/scale/shopify/airbnb/stripe/vercel/cursor/a16z 窗口内 0 条。
+- 异常与处理：airbnb 首次抓取失败（连接失败），重试成功；deepmind 文章页 JS 渲染无正文 meta，经 fetch 可读化核验；techcrunch 文章页直抓 403（Cloudflare 反爬），正文经 fetch 可读化核验，入口无变化；openai misalignment 报告旧 URL（本窗口 HN 引用）404，实际 URL 含完整 slug 后缀，已在册条目（TECH-243）未受影响。
+- 同事件/已在册去重：EIM1 goal-drift 一手（TECH-243）与 TechCrunch 转述（TECH-246）均在册，本轮 Reuters 转述同样排除；openai-safety-cases-update 为独立新事件入账；Starship Flight 16、CGD 银行、macOS Golden Gate、darktable、tokenizer 分享帖等维持既有排除；cursor joining-spacex 为 12-22 HN 重提交但原文 8-14 发布，窗口外排除。
+- 可追溯性把关：Rattle 语言相关（garygitton 审计文 + 推文 230/312 分）无 anthropic.com 官方发布对应，单边分析不采信；The Information 付费墙条目仅以标题评估，不引申细节。
+- T3（arxiv×3、hf_papers）：三列表 rss 200 全量可读、hf_papers 52 链接，均无 HN >80 分讨论（唯一高热 2612.32595 仅 44 分），0 条发布，不凑数。
+- 维护决定：所有 25 源维持 enabled；无降级/恢复/入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（kimi.ai/moonshot、aurorasilicon.org、developer.bosch-homecomfortgroup.com、openrouter.ai、claude.com changelog）各仅 1 条独立热点引用，均不足 3 条门槛，不触发新来源纳入评估（继续作为事件一手链接使用）。
+- 台账更新：state/processed-urls.json 追加 published 24 / excluded 39（updated_at 2026-12-23）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-23T01:30Z）；state/daily-runs.json 追加 2026-12-23（TECH-249，10 条，main）；本文件追加本节。

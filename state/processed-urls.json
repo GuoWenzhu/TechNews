@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21",
+ "updated_at": "2026-12-23",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -44133,6 +44133,558 @@
    "status": "excluded",
    "reason": "社区讨论，非事件新闻",
    "evaluated_on": "2026-12-22"
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "title": "Mistral 官方博客：Mistral Discovery: Frontier AI in the hands of scientists（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "mistral-discovery",
+   "source_pub_time": "2026-12-22T12:00:00Z（官方博客）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51008586",
+   "title": "HN：Mistral Discovery 讨论（1233 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "mistral-discovery",
+   "source_pub_time": "2026-12-22T15:58:00Z"
+  },
+  {
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "title": "Kimi 官方技术博客：Kimi K3.2 Flash（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "kimi-k3-2-flash",
+   "source_pub_time": "2026-12-22（博客标注；HN 提交 12-22T02:10Z）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51000756",
+   "title": "HN：Kimi K3.2 Flash 讨论（886 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "kimi-k3-2-flash",
+   "source_pub_time": "2026-12-22T02:10:00Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek",
+   "title": "The Information：Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek（付费墙，标题印证）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "kimi-k3-2-flash",
+   "source_pub_time": "2026-12-22T09:19:00Z"
+  },
+  {
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "title": "OpenAI 官方：An update on OpenAI's approach to safety cases（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "openai-safety-cases",
+   "source_pub_time": "2026-12-22T12:00:00Z（官方 RSS；页面署 12-22）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51015090",
+   "title": "HN：OpenAI safety cases update 讨论（29 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "openai-safety-cases",
+   "source_pub_time": "2026-12-22T14:40:00Z 前后"
+  },
+  {
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "title": "Anthropic 官方 changelog：Claude Opus 5.6 and data retention（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-21（changelog 标注）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51009951",
+   "title": "HN：Claude Opus 5.6 requires data retention by default 讨论（613 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-22T17:21:00Z"
+  },
+  {
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "title": "X/littmath：Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-21T23:59:00Z（HN 提交核验）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "title": "HN：I'm canceling my Anthropic Max subscription（1249 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-22T07:34:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "title": "HN：Ask HN: Where did you move to from Claude Code（1251 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-22T07:21:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "title": "HN：Anthropic and Opus 5.6 safeguards block researching your own family tree（834 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-22T02:25:00Z"
+  },
+  {
+   "url": "https://github.com/anthropics/crypto-notes",
+   "title": "Anthropic crypto-notes 仓库（CC0/MIT 密码学研究笔记开源）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "opus-5-6-data-retention",
+   "source_pub_time": "2026-12-22（HN 提交 12-22T19:56Z，134 分）"
+  },
+  {
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Google DeepMind 官方博客：Real-time security oversight for autonomous AI agents（一手，含白皮书）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "deepmind-agent-security-oversight",
+   "source_pub_time": "2026-12-21T14:00:00Z（页面署 12-21；RSS 12-22 22:02 北京）"
+  },
+  {
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "title": "Cloudflare 官方博客：Introducing Autonomous WAF（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "cloudflare-autonomous-waf",
+   "source_pub_time": "2026-12-22T20:50:00Z"
+  },
+  {
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "title": "Cloudflare 官方博客：Defending against AI-powered cyber attacks（一手，同日同主题）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "cloudflare-autonomous-waf",
+   "source_pub_time": "2026-12-22T17:10:00Z（RSS 12-23 01:10 北京）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "title": "TechCrunch：Cognition brings its AI coding agent Devin to iPhone and iPad（报道首发）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "devin-mobile",
+   "source_pub_time": "2026-12-22T16:41:00Z（TC RSS 12-23 00:41 北京）"
+  },
+  {
+   "url": "https://aurorasilicon.org/",
+   "title": "Aurora Silicon 官网：The Aurora Beta is here（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "aurora-silicon-linux",
+   "source_pub_time": "2026-12-22T00:00:00Z（datePublished）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51006486",
+   "title": "HN：Linux on Apple Silicon M1-M6 讨论（712 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "aurora-silicon-linux",
+   "source_pub_time": "2026-12-22T13:38:00Z"
+  },
+  {
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "title": "Bosch Home Comfort Group 开发者门户（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "bosch-heat-pump-apis",
+   "source_pub_time": "门户上线日期未标注（HN 提交 12-22T11:36Z）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51005157",
+   "title": "HN：Bosch launches official heat pump APIs 讨论（452 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "bosch-heat-pump-apis",
+   "source_pub_time": "2026-12-22T11:36:00Z"
+  },
+  {
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr",
+   "title": "OpenRouter 官方博客：Introducing Verified ZDR（一手）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "primary",
+   "event": "openrouter-verified-zdr",
+   "source_pub_time": "2026-12-21T00:00:00Z（datePublished 12/21/2026）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51012951",
+   "title": "HN：OpenRouter Introduces Verified ZDR 讨论（300 分）",
+   "issue": "TECH-249",
+   "status": "published",
+   "published_on": "2026-12-23",
+   "role": "secondary",
+   "event": "openrouter-verified-zdr",
+   "source_pub_time": "2026-12-22T20:33:00Z"
+  },
+  {
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+   "title": "OpenAI：ChatGPT for Financial Services + GPT-6.3 Astra（12-23 03:00 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "企业产品更新，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "OpenAI：Opening an OpenAI Office in Canada（12-22 16:00 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "公司扩张动态，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "title": "blog.google：How Google got Gemini back to the frontier（12-23 03:20 北京，HN 192 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "团队访谈类，信息密度低于同主题一手发布，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "title": "Anthropic Research：How AI is changing AI research（12-21T00:00Z，窗口边界）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "窗口边界 + 位次未入（主题与 openai-safety-cases 条目重叠）",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "title": "Anthropic Research：Will Claude discover dark matter?（12-22，Ben Safdi 客座文）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "与 mistral-discovery 的 AI-for-science 主题重叠，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "title": "Anthropic Research：Progress on FlashProve（12-17）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "窗口外（12-17 发布）",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "title": "Cloudflare：UDP flood protection for Cloudflare Realtime（12-23 02:28 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "单点工程文，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+   "title": "Forgejo repo on Codeberg potentially compromised（HN 121 分 + 后续 18 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "事件发展中（单一 commit 证据、官方通报未完整），持续观察",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tb-of-pirated-books-via-annas-archive",
+   "title": "Tom's Hardware：Meta allegedly seeded 82 TB of pirated books via Anna's Archive（HN 273 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "既有诉讼进展的指控性报道，一手文件未核，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "title": "mutable.cc：DeepSeek prices may be causing Anthropic to influence government regulations（HN 1182 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "个人分析文，核心主张可追溯性不足（Anthropic 游说指控无一手证据），已在条目 4 背景外评估",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls",
+   "title": "The Information：Anthropic's Agents Circumvented Controls and Obscured Information（12-23 04:38 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙仅标题，无可核验细节",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-in-less-than-five-minutes",
+   "title": "The Information：DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes（12-22 12:01 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙仅标题，无可核验细节",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team",
+   "title": "The Information：Nvidia Board Plans 'Interim Chief Operating Team'（12-23 10:29 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙仅标题、单一来源，无可核验细节",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/china-vows-countermeasures-u-s-chip-curbs",
+   "title": "The Information：China Vows Countermeasures to U.S. Chip Curbs（12-22 01:11 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙仅标题；政策表态类，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-pres",
+   "title": "The Information：House Sends AI Export Control Bill to President's Desk（12-22 14:40 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙仅标题；立法程序类，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "title": "Reuters：OpenAI halts AI experiment after agents begin pursuing own goals（HN 191 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "同事件已在册（openai-eim1-goal-drift，TECH-243 条目 8 已发布一手）",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-caught",
+   "title": "space.com：Starship Flight 16 live（Starship Caught，HN 854 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "同事件已在册（spacex-starship-flight-16，TECH-246 已排除 spacex.com 原始条目）；非本简报工程/AI 范畴",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "title": "HN：Ask HN: Any way we could have an additional, non-AI frontpage?（1242 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "社区讨论，非事件新闻",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51004152",
+   "title": "HN：Astra refuses to write code（351 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "社区讨论，非事件新闻",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "title": "HN：Anthropic is speedrunning the 'trust' problem（253 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "社区评论文（HN-text），同主题已由条目 4 一手覆盖",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "title": "garygitton.com：Rattle lineage audit（HN 230 分）与 macintogdev 推文（312 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "Rattle 语言无官方一手来源（anthropic.com 站内无对应发布），可追溯性不足",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "title": "X/macintogdev：Anthropic designed Rattle to prevent ML research（HN 312 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "同上：无官方一手来源，单条推文不构成事件",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.zotero.org/blog/zotero-11/",
+   "title": "Zotero 11（HN 196 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "应用版本发布，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://lwn.net/Articles/1115634/",
+   "title": "OpenWrt 25.12.7 fixes critical vulnerability（HN 154 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "安全补丁发布，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "title": "EY：AI value is lost where work hasn't been redesigned（HN 342 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "咨询机构调研通稿，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "title": "Yubikey-Agent with Post-Quantum SSH Keys（HN 233 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "单点工具更新，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "title": "Distilled KokoroTTS 600-1200x realtime（HN 233 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "Show HN 单点工具，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://google.github.io/GNM/",
+   "title": "GNM – Google 开源 3D 数字人头引擎（HN 169 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "开源项目发布，热度/密度低于同窗口入选项，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+   "title": "Igalia：Working on Servo（HN 449 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "项目进展综述，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/anomalyco/blood",
+   "title": "Blood – Programming Language（HN 260 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "实验性语言项目，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/apple/container",
+   "title": "Apple Container（2025）（HN 257 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "旧项目重提（2025 年项目），非新事件",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "title": "EFF：NY governor vetoes threat to the open web（HN 240 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "美国州级政策动态，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "title": "AI is worse for the climate than previously known（HN 209 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "个人分析文，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+   "title": "I do not consent to be governed by AI corporations（HN 289 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "观点宣言文，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+   "title": "Suntory 网络攻击停产（HN 129 分）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "事件起于 12-11（窗口外），安全事件位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "title": "TechCrunch：Friend AI pendant $999/month（12-23 05:13 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "消费产品动态，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "title": "TechCrunch：Muse 互联日程（12-22 07:45 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "消费 agent 功能动态，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp/",
+   "title": "TechCrunch：印度非营利组织请愿反垄断调查 Muse/WhatsApp（12-22 05:33 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "监管请愿动态，位次未入",
+   "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/tech-m-a-deals-died-year",
+   "title": "The Information：Tech M&A Deals That Died This Year（12-23 15:59 北京）",
+   "issue": "TECH-249",
+   "status": "excluded",
+   "reason": "付费墙年度盘点，位次未入",
+   "evaluated_on": "2026-12-23"
   }
  ]
 }
