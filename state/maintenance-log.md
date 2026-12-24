@@ -886,3 +886,17 @@
 - 维护决定：所有 25 源维持 enabled；无降级/恢复/入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
 - 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（kimi.ai/moonshot、aurorasilicon.org、developer.bosch-homecomfortgroup.com、openrouter.ai、claude.com changelog）各仅 1 条独立热点引用，均不足 3 条门槛，不触发新来源纳入评估（继续作为事件一手链接使用）。
 - 台账更新：state/processed-urls.json 追加 published 24 / excluded 39（updated_at 2026-12-23）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-23T01:30Z）；state/daily-runs.json 追加 2026-12-23（TECH-249，10 条，main）；本文件追加本节。
+
+## 2026-12-24（TECH-252）采集健康与维护记录
+
+- 采集窗口：2026-12-22T00:02Z 起 48h；采集执行 2026-12-24T00:02Z-01:00Z（Asia/Shanghai 08:02-09:00）。
+- 25 个启用源全部可达（HTTP 200；github.blog 首次连接失败，重试成功），无失败、无限流；产出 10 条简报（10 事件，primary 12 + secondary 21 入账；excluded 约 60 项评估入账）。
+- 各源要点：anthropic_research 窗口内 3 条/发布 2（golden-library 12-23、oss-scanner-dec-2026 12-22）；openai 3 条（animating-worlds、financial-services 排除，safety-cases 在册）；cloudflare 4 条/发布 1（tepd）+ TechCrunch 3000% 报道入账；hn 窗口内去重 89 条（17 条已在册）/事件发布 6 链接（metr×2、defense-access 1741 分、structured-outputs 565 分、glm-5.4 328 分、mistral-max 399 分排除）；techcrunch_ai 9 条/3 条入账；theinformation 20 条（3 条作 secondary、17 条付费墙标题排除）；vercel 9 条 changelog 整体排除；anthropic_news/deepmind/mistral 窗口内条目均已在册；meta_ai/msresearch/sierra/scale/github/shopify/netflix/airbnb/stripe/cursor/a16z 窗口内 0-1 条并逐条评估。
+- 异常与处理：github.blog 首次抓取连接失败（curl 000），重试成功，入口无变化；asml 投资者关系页与 z.ai 博客为 JS 渲染/403，ASML 声明经多源交叉核验（AP/CNBC/Tom's/官方新闻稿镜像），z.ai 博客未能读取正文，GLM-5.4 事实以 HF 仓库（一手）+ HN 讨论核验；techcrunch 文章页直抓 403，正文经 fetch 可读化核验。
+- 同事件/已在册去重：mistral-discovery、openai safety-cases、deepmind security-oversight、autonomous-waf、devin-mobile、friend-pendant、muse-talk 等窗口内在册条目跳过；forgejo（12-22 排除）、crypto-notes（12-23 发布）的 HN 重提交/分析文去重跳过；Kimi K3.2 Flash platform docs（HN 469 分）为已发布事件（TECH-249）重提交，排除。
+- 可追溯性把关：Defense Access 事实经 Anthropic 官方 CVP 文档/三级 changelog 交叉核验（comentr 一手叙述为个案）；Mistral Max 档 HN 标题中"$1.8k Vibe 用量"口径未获官方页面证实，简报未采用；dev.to 关于 `defense_access` API 参数的说法无官方文档支持，不采信；The Information 付费墙条目仅以标题评估，不引申细节。
+- T3（arxiv×3、hf_papers）：三列表 rss 200 全量可读、hf_papers 51 链接，均无 HN >80 分讨论，0 条发布；GLM-5.4 权重发布（HF 仓库一手，HN 328 分）作为高热度模型发布入账，不凑数。
+- 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 候选观察：perplexity 官方博客出现新发布（Perplexity for Engineering，HN 仅 37 分），作为候选源活性记录，未达恢复验证条件（需连续 2 次探测可达+人工评估），本轮未探测、保持 candidate；xai/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测。
+- 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（metr.org、comentr.com、z.ai/huggingface GLM、ft.com、the-decoder、vectorware.com、borischerny.com 等）均围绕单事件簇或各仅 1 条独立热点引用，不足 3 条门槛，不触发新来源评估。
+- 台账更新：state/processed-urls.json 追加 published 33 / excluded 40（updated_at 2026-12-24，共 5202 条）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-24T01:00Z）；state/daily-runs.json 追加 2026-12-24（TECH-252，10 条，main）；本文件追加本节。

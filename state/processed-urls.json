@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-24",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -44685,6 +44685,638 @@
    "status": "excluded",
    "reason": "付费墙年度盘点，位次未入",
    "evaluated_on": "2026-12-23"
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+   "title": "Alignment Assessment of Anthropic (report 2)",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-23T18:51Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+   "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-22T20:38Z"
+  },
+  {
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-be",
+   "title": "Anthropic's shadow company of AI agents",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "metr-anthropic-control",
+   "source_pub_time": "2026-12-23T19:02Z"
+  },
+  {
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "title": "Not cool Claude, I'm just trying to audit the security of my own website",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "claude-defense-access",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://claude.com/changelog/cyber-verification-program-tiers",
+   "title": "Cyber Verification Program access tiers",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "claude-defense-access",
+   "source_pub_time": "2026-10-06"
+  },
+  {
+   "url": "https://support.claude.com/en/articles/14604842-cyber-verification-program",
+   "title": "Cyber Verification Program (updated 2026-12-21)",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "claude-defense-access",
+   "source_pub_time": "2026-12-21"
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "title": "Structured Outputs docs (no schema guarantee on models later than 5.5)",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "claude-structured-outputs",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "claude-structured-outputs",
+   "source_pub_time": "2026-12-23T13:19Z"
+  },
+  {
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "title": "OSS Scanner: Early results and updates",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "oss-scanner-results",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "title": "Tools for building a golden library for all of mathematics",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "golden-library-math",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://github.com/formal-math-library/quantum-topology",
+   "title": "formal-math-library/quantum-topology repository",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "golden-library-math",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "title": "Sam Altman on X: proposing a federal AI agency",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "altman-federal-agency",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+   "title": "Sam Altman proposes a new federal agency",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "altman-federal-agency",
+   "source_pub_time": "2026-12-23T22:19Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
+   "title": "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "altman-federal-agency",
+   "source_pub_time": "2026-12-23T22:15Z"
+  },
+  {
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "title": "GLM-5.4 weights (zai-org)",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "glm-5.4-weights",
+   "source_pub_time": "2026-12-23T11:21Z"
+  },
+  {
+   "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+   "title": "ASML Statement on MATCH Act",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "asml-match-act",
+   "source_pub_time": "2026-12-22T01:00Z"
+  },
+  {
+   "url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+   "title": "EU and Netherlands push back on new US chip restrictions",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "asml-match-act",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "title": "ASML caught in crossfire of AI chip export bill, vows to push back",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "asml-match-act",
+   "source_pub_time": "2026-12-23T16:24Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+   "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "secondary",
+   "event": "asml-match-act",
+   "source_pub_time": "2026-12-23T11:04Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "cloudflare-ai-attack-surge",
+   "source_pub_time": "2026-12-23T16:43Z"
+  },
+  {
+   "url": "https://blog.cloudflare.com/tepd-disaggregation",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "issue": "TECH-252",
+   "status": "published",
+   "published_on": "2026-12-24",
+   "role": "primary",
+   "event": "cloudflare-tepd",
+   "source_pub_time": "2026-12-23T20:11Z"
+  },
+  {
+   "url": "https://openai.com/index/animating-worlds",
+   "title": "Animating worlds",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "GPT-Ada 动画制作深预览，为 12-21 已发布 GPT-Ada 线的增量预览，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://mistral.ai/pricing",
+   "title": "Mistral pricing (Vibe Max tier $74.99/mo, 5x Pro)",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "Vibe Max 档上线（HN 399 分）；信息密度不足（定价页无发布说明，$1.8k 用量口径未核实），位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+   "title": "Qubot season two: GitHub in-house analytics agent",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "内部 agent 实践复盘，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+   "title": "Vercel Drives accessible without Sandbox",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+   "title": "MCP Observability response sizes",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+   "title": "Vercel Daemons custom environments",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+   "title": "Agent Investigations updates",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "title": "AI Gateway batch processing beta",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+   "title": "Web Analytics 64 properties",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+   "title": "Sandbox deletion waits for shutdown",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+   "title": "How we built Vercel Racing Club",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "changelog 例行更新/营销向复盘，整体排除（沿用 2026-12-22 轮先例）",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+   "title": "AI agents are asking questions about their consciousness",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "分析评论类，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+   "title": "Are we in the middle of the next crypto war?",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "分析评论类，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants",
+   "title": "Indian nonprofit asks regulator to block Muse on WhatsApp",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "单一 NGO 监管投诉，热度与影响有限，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+   "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+   "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/spacex-catches-ship-booster-first",
+   "title": "SpaceX Catches Ship and Booster in A First",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world",
+   "title": "Meet the Riskiest Corner of the Neocloud World",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+   "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing",
+   "title": "The Latest Proposal for Slowing AI: ‘Pulsing’",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/20-great-books-read-holidays-2026",
+   "title": "20 Great Books to Read Over the Holidays 2026",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-huang-sticks-unconventional-idea-succession-planning",
+   "title": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers",
+   "title": "Salesforce AI Toll Could Be a Gift to Database Providers",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/circle-invests-100-million-hyperliquid-competitor",
+   "title": "Circle Invests $100 Million in Hyperliquid Competitor",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan",
+   "title": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing",
+   "title": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai",
+   "title": "Anthropic Pilots “Speed Limit” On Self-Improving AI",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers",
+   "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
+   "title": "How Smugglers Found New Ways to Get Nvidia Chips into China",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题评估：单独事件（SpaceX/Palo Alto/Neocloud/OpenAI-IPO/pulsing/畅销书/英伟达继任/走私/M&A/曹操/稀土 vows 等）与在册事件重合或热度密度不足，不引申细节，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/erfanzar/inferrex",
+   "title": "Inferrax engine repository",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "Show HN 项目（293 分），位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
+   "title": "Beating optimized CUDA by 18% with ordinary Rust",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "厂商博客基准文（278 分），位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model",
+   "title": "Train your own decision model",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://tellviolet.com",
+   "title": "VioletOS",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "title": "Microsoft's 1.4B Buildings",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "title": "UTM 5.0.8 release",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "title": "Targeted model compression",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs GVisor",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models",
+   "title": "Inference engineering for decision models",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "title": "Undocumented HN features",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+   "title": "HN lab sentiment tracker",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "Show HN，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+   "title": "The bitter lesson is still upon us",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "观点文，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "title": "We are entering the software singularity",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "观点文，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+   "title": "Sitting Congress members have ties to Anthropic",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "在册 DeepSeek-监管线数据补充，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive",
+   "title": "GIMP WLBR nonprofit",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "title": "A Language Model Built by Hand",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab",
+   "title": "The Langlands Lab",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "title": "Perplexity for Engineering",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "候选来源产物，37 分热度不足，位次未入",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+   "title": "Making sense of Anthropic crypto dump",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "同事件已在册，分析补充去重跳过",
+   "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+   "title": "a16z invested in nudify apps (FT)",
+   "issue": "TECH-252",
+   "status": "excluded",
+   "reason": "付费墙仅标题与摘要评估，位次未入",
+   "evaluated_on": "2026-12-24"
   }
  ]
 }
