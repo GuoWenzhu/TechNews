@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24",
+ "updated_at": "2026-12-25",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -45317,6 +45317,472 @@
    "status": "excluded",
    "reason": "付费墙仅标题与摘要评估，位次未入",
    "evaluated_on": "2026-12-24"
+  },
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "title": "A sonnet for another machine (EIM-1 智能体行为报告)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "eim1-sonnet-agent-behavior",
+   "source_pub_time": "2026-12-23T00:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51032133",
+   "title": "HN: A sonnet for another machine",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "eim1-sonnet-agent-behavior",
+   "source_pub_time": "2026-12-24T02:13Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "title": "TechCrunch: In defense of OpenAI's anti-capitalist poet AI agents",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "eim1-sonnet-agent-behavior",
+   "source_pub_time": "2026-12-24T22:32Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/agents-thefts-weddings",
+   "title": "The Information: Of Agents, Thefts and Weddings",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "eim1-sonnet-agent-behavior",
+   "source_pub_time": "2026-12-24T18:21Z"
+  },
+  {
+   "url": "https://podcasts.apple.com/us/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691",
+   "title": "No Priors ep192: A Conversation with Jensen Huang (一手访谈)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "nvidia-frontier-model-company",
+   "source_pub_time": "2026-12-22T11:00Z"
+  },
+  {
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "title": "Vector Wire 简报: Jensen Huang says Nvidia will now be a frontier AI model company",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "nvidia-frontier-model-company",
+   "source_pub_time": "2026-12-22T16:13Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51036170",
+   "title": "HN: Jensen Huang says Nvidia will now be a frontier AI model company",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "nvidia-frontier-model-company",
+   "source_pub_time": "2026-12-24T11:33Z"
+  },
+  {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+   "title": "Rechtbank Amsterdam 裁定书 ECLI:NL:RBAMS:2026:12602 (一手)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "meta-glasses-netherlands-ban",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "title": "法院官方新闻: Verkoop Meta-bril in Nederland verboden",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "meta-glasses-netherlands-ban",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "title": "CNBC/Reuters: Dutch court orders Meta to halt sales of smart glasses",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "meta-glasses-netherlands-ban",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51036098",
+   "title": "HN: Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "meta-glasses-netherlands-ban",
+   "source_pub_time": "2026-12-24T11:23Z"
+  },
+  {
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "title": "Fermion Research: Neutrino-2: Frontier 26B Reasoning in 4.8 GB (一手发布页)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "neutrino2-26b-4_8gb",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51033885",
+   "title": "HN: Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "neutrino2-26b-4_8gb",
+   "source_pub_time": "2026-12-24T06:01Z"
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "title": "oss-security: backdoor in upstream anacron since Dec 2025 (一手披露)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "anacron-upstream-backdoor",
+   "source_pub_time": "2026-12-24T07:59Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51041924",
+   "title": "HN: Backdoor in upstream anacron since Dec 2025",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "anacron-upstream-backdoor",
+   "source_pub_time": "2026-12-24T19:48Z"
+  },
+  {
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "title": "Semafor 独家: Open-source AI backers are organizing for a Washington fight",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "opensource-ai-washington-coalition",
+   "source_pub_time": "2026-12-23T15:35Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51027595",
+   "title": "HN: Open-source AI backers are organizing for a Washington fight",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "opensource-ai-washington-coalition",
+   "source_pub_time": "2026-12-23T19:17Z"
+  },
+  {
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "title": "The Record: Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "dod-cyber-strategy-ceaas",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
+   "title": "Defense One: Pentagon will hire firms to help execute cyber operations",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "dod-cyber-strategy-ceaas",
+   "source_pub_time": "2026-12-24T15:00Z"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
+   "title": "SiliconANGLE: Pentagon's 2026 Cyber Strategy gives private companies a bigger role",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "dod-cyber-strategy-ceaas",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/pentagon-says-will-hire-companies-hack-foreign-adversaries",
+   "title": "The Information briefing: Pentagon Says It Will Hire Companies to Hack Foreign Adversaries",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "dod-cyber-strategy-ceaas",
+   "source_pub_time": "2026-12-24T19:06Z"
+  },
+  {
+   "url": "https://github.com/openai/codex/issues/70477",
+   "title": "openai/codex#70477: Models refuse to generate MIDI/notation without sound plugin (一手)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "codex-music-refusal",
+   "source_pub_time": "2026-12-24"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51042083",
+   "title": "HN: OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "codex-music-refusal",
+   "source_pub_time": "2026-12-24T20:02Z"
+  },
+  {
+   "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+   "title": "TNW: OpenAI faces a $90B compute bill in 2027 (佐证)",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "secondary",
+   "event": "openai-compute-bill-ipo",
+   "source_pub_time": "2026-12-24T14:23Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "title": "TechCrunch: Palo Alto Networks to acquire Terra Security",
+   "issue": "TECH-255",
+   "status": "published",
+   "published_on": "2026-12-25",
+   "role": "primary",
+   "event": "paloalto-terra-security",
+   "source_pub_time": "2026-12-23T18:12Z"
+  },
+  {
+   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+   "title": "Vercel: Building vgpu",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "低于Top10门槛：单库开源工程发布，受众与影响面窄",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+   "title": "Vercel: Nitro v3 on Vercel",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "低于Top10门槛：框架稳定版公告（生产数据有价值，位次未入）",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+   "title": "Vercel changelog: GLM 5.4 on Token Pass",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "同事件已发布（TECH-252 GLM-5.4），托管上架属转述",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+   "title": "Vercel changelog: Drains delivery health",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "平台changelog，低于门槛",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "title": "TechCrunch: Inside Anthropic, AI agents run the show",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "同事件已发布（TECH-252 METR 双报告条目已引用本文）",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+   "title": "TechCrunch: Why tech made us feel insane this year",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "年度评论文章，非事件",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "title": "TechCrunch: Things now works with ChatGPT and Claude",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "单应用集成小消息，低于门槛",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "title": "SmartThings: Home Assistant 集成改收费计划（官方公告）",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "2026-11-04 旧公告的重提讨论（12-15 生效），事件原始时间在窗口外",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://loyal.ai/puli1.5",
+   "title": "Loyal Puli 1.5",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "T3 模型发布热度不足（HN 117分）且官网403无法核验详情",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "title": "NVIDIA Nemotron Dory2.0 4B GGUF",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "T3 模型发布热度不足（HN 96分），不凑数",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
+   "title": "The Information briefing: Trump Says He Will Sign AI Export Control Bills",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "付费墙仅标题，未获独立佐证",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/uae-linked-firm-offloads-stake-trump-familys-crypto-venture",
+   "title": "The Information briefing: UAE-Linked Firm Offloads Stake",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "非科技工程重点",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+   "title": "The Information: ByteDance's Former AI Head to Leave Company",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "付费墙仅标题，未获独立佐证",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+   "title": "The Information: How Anthropic and Rivals Are Building a Quasi Safety Regulator",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "付费墙仅标题，与已发布 METR 评估事件簇高度关联，细节无法核验",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices",
+   "title": "The Information: What Apple's Stock Ascendancy Signals for AI Devices",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "付费墙仅标题，分析类",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/informations-popular-stories-2026",
+   "title": "The Information: Most Popular Stories of 2026",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "站点盘点，非事件",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/jensen-huang-sticks-unconventional-idea-of-succession-planning",
+   "title": "The Information: Jensen Huang Sticks to Unconventional Idea of Succession Planning",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "付费墙仅标题，未获独立佐证",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "个人博客评测观点，非厂商事件，主张未经官方/第三方验证",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "title": "Devin: Neon vs. Opus benchmarks",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "厂商自评基准营销内容，低于门槛",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "title": "Rust 1.101",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "例行版本发布，信息密度低",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "title": "Arm Hackintosh with Metal driver for AMD RDNA3",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "硬件改造项目，工程相关但非行业事件，位次未入",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+   "title": "The Tragedy of WebRTC",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "深度技术文章，非事件",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "title": "ND: diagnose four deadly diseases in an hour",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "生物医疗方向，超出工程/Agent/AI 重点范围",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "title": "HN: Anthropic refund dispute",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "个体账单纠纷，非行业事件",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://eieio.games/shellvetica/",
+   "title": "Shellvetica",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "游戏小项目，非科技新闻",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://arxiv.org/list/cs.AI/recent",
+   "title": "arXiv cs.AI 近期列表",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "T3：全量列表无 HN >80 分讨论的论文，按规则不取",
+   "evaluated_on": "2026-12-25"
+  },
+  {
+   "url": "https://huggingface.co/papers",
+   "title": "Hugging Face Daily Papers",
+   "issue": "TECH-255",
+   "status": "excluded",
+   "reason": "T3：窗口内 42 篇均无高热讨论，按规则不取",
+   "evaluated_on": "2026-12-25"
   }
  ]
 }

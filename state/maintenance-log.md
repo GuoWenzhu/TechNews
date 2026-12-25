@@ -900,3 +900,16 @@
 - 候选观察：perplexity 官方博客出现新发布（Perplexity for Engineering，HN 仅 37 分），作为候选源活性记录，未达恢复验证条件（需连续 2 次探测可达+人工评估），本轮未探测、保持 candidate；xai/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测。
 - 新来源评估触发检查：本窗口 T2 热点引用的非清单一手源（metr.org、comentr.com、z.ai/huggingface GLM、ft.com、the-decoder、vectorware.com、borischerny.com 等）均围绕单事件簇或各仅 1 条独立热点引用，不足 3 条门槛，不触发新来源评估。
 - 台账更新：state/processed-urls.json 追加 published 33 / excluded 40（updated_at 2026-12-24，共 5202 条）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-24T01:00Z）；state/daily-runs.json 追加 2026-12-24（TECH-252，10 条，main）；本文件追加本节。
+
+## 2026-12-25（TECH-255）采集轮维护记录
+
+- 采集窗口：2026-12-23T00:02Z 起 48h（Asia/Shanghai 08:02 起）；采集执行 2026-12-25T00:02Z-01:45Z。
+- 全部 25 个启用源可达（RSS/Atom/HTML/Algolia API 均 200）；shopify.atom 首次连接 000，重试成功，入口无变化；reuters/uitspraken.rechtspraak/loyal.ai 等候选条目页面反爬（curl 000/403），关键事实经官方裁定书、法院新闻稿、播客页与多家通讯社交叉核验。
+- 各源窗口内产出：openai 1 条（EIM-1 sonnet 报告一手）、techcrunch_ai 7 条/2 条入账、theinformation 19 条/4 条入账、vercel 7 条/0 条（全排除）、cloudflare 1 条已在册、hn 窗口内 >80 分 105 条/7 条入账（均 secondary）、anthropic_research 2 条已在册、arxiv×3（453/207/429 条）与 hf_papers（42 链接）无高热讨论 T3 不取、其余 T1 窗口内 0 条。
+- 判定说明：EIM-1 sonnet 以 RSS pubDate 2026-12-23T00:00Z 计（窗口起点前 2 分钟，页面日期粒度为日，按窗口内处理）；jensen 访谈一手（No Priors ep192）发布于 2026-12-22T11:00Z，早于窗口起点约 13 小时，入账依据为启用源 hn 在窗口内的 1057 分讨论（12-24T11:33Z），按同事件合并规则以一手访谈为主链接并如实记录原始发布时间；smartthings（11-04 旧公告重提）、tepd/cloudflare3000%/altman-federal-agency/inside-anthropic（TECH-252 已发布）、will-claude-dark-matter（12-23 已排除）按在册去重跳过。
+- 异常与处理：rechtspraak 官方裁定书页 curl 直抓不可达，事实经搜索取回的裁定书内容 induk（ECLI:NL:RBAMS:2026:12602，发布 12-24）+ 法院新闻稿 + Reuters/AP/BBC 交叉核验；vectorwire.ai 为聚合简报站，jensen 条目事实以 No Priors 播客页（Apple Podcasts，12-22T11:00Z，39 分钟）为一手锚点；Neutrino-2 精度/速度数据为发布方自报，简报中已标注；The Information 付费墙条目仅以标题评估，openai-wants-go-public 一手条目数字经 TNW/Benzinga/Chosun 转述核验。
+- 可追溯性把关：Pentagon 网络战略以 The Record/Defense One/SiliconANGLE 多源交叉（国防部文件未直读，公开摘要表述转引自报道并标注）；Mistral 5 与 Nvidia 联合预训练、情报界雇员与首席合规官为访谈/简报单一来源转述，简报中标注；Opus 5.6 condescending（HN 638 分）为个人博客评测、devin.ai neon-vs-opus（527 分）为厂商自评基准，均排除不入账。
+- T3（arxiv×3、hf_papers）：三列表 rss 200 全量可读、hf_papers 42 链接，均无 HN >80 分讨论，0 条发布；小模型发布（Loyal Puli 1.5 117分、NVIDIA Dory2.0 4B 96分）热度不足且核验受限，不凑数排除。
+- 新来源评估触发检查：本窗口热点引用的非清单一手/聚合源（nopriors/podcasts.apple、vectorwire.ai、fermionresearch.com、semafor、therecord/defenseone、openwall、rechtspraak）均围绕单事件簇，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估。
+- 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 台账更新：state/processed-urls.json 追加 published 25 / excluded 27（updated_at 2026-12-25，共 5254 条，52 条有效新增，11 条与在册重复自动跳过，URL 全局唯一）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-25T01:45Z）；state/daily-runs.json 追加 2026-12-25（TECH-255，10 条，main）；本文件追加本节。
