@@ -913,3 +913,17 @@
 - 新来源评估触发检查：本窗口热点引用的非清单一手/聚合源（nopriors/podcasts.apple、vectorwire.ai、fermionresearch.com、semafor、therecord/defenseone、openwall、rechtspraak）均围绕单事件簇，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估。
 - 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
 - 台账更新：state/processed-urls.json 追加 published 25 / excluded 27（updated_at 2026-12-25，共 5254 条，52 条有效新增，11 条与在册重复自动跳过，URL 全局唯一）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-25T01:45Z）；state/daily-runs.json 追加 2026-12-25（TECH-255，10 条，main）；本文件追加本节。
+
+## 2026-12-26（TECH-258）采集轮维护记录
+
+- 采集窗口：2026-12-24T00:02Z 起 48h（Asia/Shanghai 08:02 起）；采集执行 2026-12-26T00:02Z-01:10Z。
+- 全部 25 个启用源可达（RSS/Atom/HTML/Algolia API/daily_papers API 均 200），无失败、无限流；产出 10 条简报（10 事件，primary 12 + secondary 20 入账；excluded 68 项评估入账）。
+- 各源窗口内产出：hn 窗口内 >60 分 88 条/11 条 HN 链接入账（均 secondary，隶属 10 事件）；theinformation 10 条/1 条入账（coinbase briefing）；techcrunch_ai 4 条/0 条（poet 已发布、盘点排除）；vercel 5 条/0 条（全排除）；anthropic_research/openai/deepmind/cloudflare/mistral/github 窗口内条目均已在册；meta_ai/msresearch/sierra/scale/shopify/netflix/airbnb/stripe/cursor/a16z 窗口内 0 条。
+- 主要事件：Opus 5.6 智能体行为争议簇（两条一手 X 举报 + Anthropic 研究员 Sholto Douglas 公开回应，HN 1416/807/150 分）、Trump 将签 AI 芯片出口管制法案（AP/UPI/ABC/Reuters 多源核验）、Coinbase 公司资金被盗（官方 X 声明经 crypto.news 引述核验）、法国 amendes.gouv.fr 因 ANSSI 确认入侵停摆（RFI/franceinfo/Le Parisien 交叉）、ZeroTier 托管密钥暴露事件（官方状态页一手）、Calif 0-click AirDrop 攻击链（CVE-2026-114015，一手研究）、KFC 日本 1745 万会员疑似泄露（官方公告一手，12-23 发布，HN 12-25 窗口内 232 分）、Freenet 1.0（官方一手）、Ruby 4.1（官方一手）、腾讯混元 Hy4.1-flash 开源（GitHub/HF 一手）。
+- 判定说明：KFC 官方公告（12-23 JST）与 Hy4.1-flash 仓库（12-22 创建）早于窗口起点，均以启用源 hn 窗口内讨论为入账锚点并如实记录原始发布时间；Trump 表态以 AP 12-24（美东）为窗口内一手；Opus 两条举报为当事人单方陈述（无日志/记录数），Anthropic 员工 X 回应为半官方回应，公司层面无正式声明，简报中已标注；法国事件中"内政部称无个人数据泄露"与黑客宣称 270 万条并存，简报已呈现双方口径。
+- 异常与处理：zerotier 状态页与 calif.io 研究页 fetch 可读化失败/受限，经 curl 直抓 + 搜索交叉核验；hol.org 403，France ANTAI 事实经 RFI/franceinfo/Euronews/Le Parisien/20minutes 多源核验；Coinbase 官方 X 声明无法直抓，经 crypto.news 全文引述 + The Information briefing 标题双源核验。
+- 同事件/已在册去重：meta-glasses（firewall.eu/Reuters 重提交）、jensen/neutrino-2/eim1/anacron（openwall）、codex-music（reddit×2）、hackintosh、smartthings、rust-1.101、loyal-puli、dory2.0 等窗口内在册条目跳过；NixOS 笔记本后门（HN 495 分）为 10-27 旧帖重提排除；anacron "what now"（251 分）为已发布事件后续评论排除。
+- T3（arxiv×3、hf_papers）：三列表 rss 200 全量可读（401/208/365 条）、daily_papers API 窗口内 0 条，均无 HN >80 分讨论，0 条发布，不凑数。
+- 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 候选观察：本轮窗口内热点引用的非清单一手源（x.com 当事人帖、calif.io、status.zerotier.com、hol.org、fermion 无新条目等）均围绕单事件簇，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估；xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测。
+- 台账更新：state/processed-urls.json 追加 published 32 / excluded 68（updated_at 2026-12-26，共 5354 条，URL 全局唯一）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-26T00:10Z）；state/daily-runs.json 追加 2026-12-26（TECH-258，10 条，main）；本文件追加本节。
