@@ -927,3 +927,18 @@
 - 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
 - 候选观察：本轮窗口内热点引用的非清单一手源（x.com 当事人帖、calif.io、status.zerotier.com、hol.org、fermion 无新条目等）均围绕单事件簇，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估；xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测。
 - 台账更新：state/processed-urls.json 追加 published 32 / excluded 68（updated_at 2026-12-26，共 5354 条，URL 全局唯一）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-26T00:10Z）；state/daily-runs.json 追加 2026-12-26（TECH-258，10 条，main）；本文件追加本节。
+
+## 2026-12-27（TECH-262）采集轮维护记录
+
+- 采集窗口：2026-12-25T00:08Z 起 48h（Asia/Shanghai 08:08 起）；采集执行 2026-12-27T00:08Z-00:55Z。
+- 全部 25 个启用源可达（RSS/Atom/HTML/sitemap/Algolia API/daily_papers API 均 200）；stripe 首次抓取连接重置（Connection reset），重试成功，入口无变化；deepmind rss 返回 gzip 压缩体，按 Accept-Encoding: identity 重抓成功，入口无变化；hf_papers API 的 date 参数返回 400，改用不带参数调用成功（返回最新 50 条），口径记录于健康台账。
+- 各源窗口内产出：hn 窗口内 >50 分 110 条，发布 10 条 HN 链接（均 secondary，隶属 10 事件）；techcrunch_ai 3 条/2 条入账（NK FaceStealer、Science 医疗建议研究）；theinformation 3 条/1 条入账（amazon-talks briefing）；T1 全部 17 源窗口内 0 条（圣诞假期档）；T3（arxiv×3 空批次 + hf_papers 窗口内 0 条）0 条发布，不凑数。产出 10 条简报（10 事件，primary 11 + secondary 17 入账；excluded 79 项评估入账（60 条新增 + 19 条与在册重复跳过））。
+- 主要事件：Amazon 与 Meta/OpenAI 购物智能体接入谈判（FT 12-25 一手，多源交叉）、WSJ 朝鲜 FaceStealer 调查（WSJ 一手+FBI 11-12 FLASH+TC/首尔经济）、Epoch AI 笔记本级开源模型 11 个月追平前沿（一手 Data Insight 12-22，HN 12-26 719 分）、Science 聊天机器人放弃安全医疗建议研究（Science 论文+TC+HN 178 分）、Atlassian Bitbucket 误删工作区及官方恢复承诺（Atlassian 官方线程 12-14 一手）、Blackboard LMS 全球安全停摆（官方状态页一手）、Proxmox VE CVE-2026-157312（StepSecurity 12-24 分析）、Google ADK+MCP 数据中心供应链平台（官方博客 12-22，HN 窗口内 80 分）、nami 声明式包管理器 alpha（官网一手，HN 310 分）、Gem 安全事件全站下线（官方状态页一手）。
+- 判定说明：Epoch（原文 12-22）、Google ADK（原文 12-22）与 Bitbucket HN 讨论（12-25）原始发布早于窗口起点，均以启用源 hn 窗口内讨论为入账锚点并如实记录原始发布时间（沿用 jensen/KFC/Hy4.1 先例）；Gem 与 Proxmox 原发 12-24，以窗口内 HN 讨论+官方页面持续更新为锚。
+- 在册排除修正：Bitbucket 删库 HN 帖（51048950）上轮以"个人经历"排除（165pt），本轮经 Atlassian 官方社区 12-14 更新（承认 bug 误判休眠并恢复全部误停用工作区）+多个独立用户帖+DEV 社区分析证实为厂商承认的平台级事件，按官方线程为一手锚点新增入账（该 HN 帖保持 excluded 记录不变，digest 引用为讨论链接）；此为本轮唯一一处对既往排除判定的事实性升级，已在此说明。
+- 异常与处理：FBI 261112.pdf（FaceStealer FLASH）与在册 261113.pdf（Artex FLASH，TECH-137）为不同公告，非同事件；Science 论文页直抓无结构化日期，论文日期以"近期发表于 Science（DOI 10.1126/science.ael6556）+TC 12-26 报道"口径如实记录；Blackboard 事件时间线以官方状态页（09:47/16:59/21:24 UTC）为准，TNW/ForeThreat 时区换算差异已核对一致。
+- 同事件/已在册去重：Opus 5.6 reddit 后续（503 分）、Trump 出口法案 TI 简报、Pentagon TI 简报（TECH-255 已发布）、Coinbase TI 简报（TECH-258）、AA Opus #1 基准文（12-21 窗口外+衍生）、yegge/KDE/Inference/Jev/Ladybird/everyone-building/pace-quitting/kimi-changelog 等 12-26 轮已在册条目跳过；Bazel Skymetal（11-19 原发）、NbP ASM 文（Nature 11-25 原发）、SC2 地图恶意软件（12-24 原发）、Futurism EIM-1 反转文（12-24 原发+已发布事件后续）按窗口外原发排除；Superintelligence-1（216 分）自报成绩无第三方验证排除。
+- 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
+- 候选观察：perplexity 官方博客出现新条目（sessions faster，HN 57 分），作为候选源活性记录，保持 candidate 未探测恢复验证；xai/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测。
+- 新来源评估触发检查：本窗口热点引用的非清单一手/聚合源（ft.com、wsj.com、ic3.gov、epoch.ai、science.org、community.atlassian.com、status.blackboard.com、stepsecurity.io、namios.dev、status.gem.com、dev.to、sedaily、tnw/benzinga 等）均围绕单事件簇或各仅 1-2 条独立热点引用，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估。
+- 台账更新：state/processed-urls.json 追加 published 28 / excluded 60（updated_at 2026-12-27，共 5442 条，另 19 条 excluded 候选与在册重复自动跳过，URL 全局唯一断言通过）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-27T00:55Z）；state/daily-runs.json 追加 2026-12-27（TECH-262，10 条，main）；本文件追加本节。
