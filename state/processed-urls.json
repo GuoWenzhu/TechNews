@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-27",
+ "updated_at": "2026-12-28",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -31308,14 +31308,6 @@
    "evaluated_on": "2026-11-30"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50687504",
-   "title": "",
-   "issue": "TECH-178",
-   "status": "excluded",
-   "reason": "CIRG 声明帖：指向页面为「尚未发布」占位，无内容（主讨论 50683945 已收录）",
-   "evaluated_on": "2026-11-30"
-  },
-  {
    "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
    "title": "Anthropic 格密码四篇论文库（Lean 4 形式化，内部研究 Claude 模型发现）",
    "issue": "TECH-181",
@@ -47407,6 +47399,604 @@
    "status": "excluded",
    "reason": "第三方单点评测，位次不足",
    "evaluated_on": "2026-12-27"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50687504",
+   "title": "",
+   "issue": "TECH-178",
+   "status": "excluded",
+   "reason": "CIRG 声明帖：指向页面为「尚未发布」占位，无内容（主讨论 50683945 已收录）",
+   "evaluated_on": "2026-11-30"
+  },
+  {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "deepmind-cryptanalysis-safeguards",
+   "source_pub_time": "2026-12-27T14:50Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "title": "TechCrunch: Google adding guardrails to prevent Gemini from weakening cryptography",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "deepmind-cryptanalysis-safeguards",
+   "source_pub_time": "2026-12-27T19:32Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+   "title": "The Information briefing: Google Bars Gemini From Helping Break Encryption",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "deepmind-cryptanalysis-safeguards",
+   "source_pub_time": "2026-12-27T20:42Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51074534",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini (HN 166pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "deepmind-cryptanalysis-safeguards",
+   "source_pub_time": "2026-12-27T15:01Z"
+  },
+  {
+   "url": "https://eprint.iacr.org/2026/3595",
+   "title": "New Collision Attacks on SHA-512 (Yuan & Yu, Tsinghua, ePrint 2026/3595)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "sha512-step-reduced-collisions",
+   "source_pub_time": "2026-12-23"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51072633",
+   "title": "New Collision Attacks on SHA-512 (HN 528pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "sha512-step-reduced-collisions",
+   "source_pub_time": "2026-12-27T11:10Z"
+  },
+  {
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "title": "FT: AI debt insurance cost surges to record level",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "ft-ai-debt-insurance-record",
+   "source_pub_time": "2026-12-27"
+  },
+  {
+   "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
+   "title": "stockanalysis: Oracle/SpaceX debt insurance records, SoftBank highest since 2009",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "ft-ai-debt-insurance-record",
+   "source_pub_time": "2026-12-27"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51077249",
+   "title": "AI debt insurance cost surges to record level (HN 152pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "ft-ai-debt-insurance-record",
+   "source_pub_time": "2026-12-27T19:28Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "title": "TechCrunch/Axios: Trump warns chip export bill would make Taiwan attack 'inevitable'",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "trump-chip-export-bill-taiwan",
+   "source_pub_time": "2026-12-27T22:15Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+   "title": "The Information briefing: Trump Won't Veto Chip Export Bill but Refuses to Sign It",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "trump-chip-export-bill-taiwan",
+   "source_pub_time": "2026-12-27T21:59Z"
+  },
+  {
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "title": "Epoch AI: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "epoch-nvidia-euv-capacity",
+   "source_pub_time": "2026-12-22"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51073598",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity (HN 339pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "epoch-nvidia-euv-capacity",
+   "source_pub_time": "2026-12-27T13:29Z"
+  },
+  {
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs (part 1)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "gpu-json-parsing-algorithm",
+   "source_pub_time": "2026-12-27"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51075712",
+   "title": "JSON Huang: parsing JSON on GPUs (HN 426pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "gpu-json-parsing-algorithm",
+   "source_pub_time": "2026-12-27T16:51Z"
+  },
+  {
+   "url": "https://github.com/openai/math/tree/main/preprints",
+   "title": "openai/math preprints 目录更新：764 份手稿/382 族系（TECH-219 后续）",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "openai-math-model-manuscripts",
+   "source_pub_time": "2026-12-27T07:10Z"
+  },
+  {
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "title": "Strong BSD conjecture for elliptic curves over Q（手稿标注 2026-12-25）",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "openai-math-model-manuscripts",
+   "source_pub_time": "2026-12-25"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51072320",
+   "title": "Full Birch and Swinnerton-Dyer Conjecture (HN 103pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "openai-math-model-manuscripts",
+   "source_pub_time": "2026-12-27T10:10Z"
+  },
+  {
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "title": "Asahi Linux Progress Report: Linux 7.4",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "asahi-linux-7-4",
+   "source_pub_time": "2026-12-27"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51072336",
+   "title": "Asahi Linux Progress Report 7.4 (HN 437pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "asahi-linux-7-4",
+   "source_pub_time": "2026-12-27T10:13Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "title": "TechCrunch/Caixin: Asia-Pacific ends 2026 on high cyber alert (50+ payment firms hit)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "apac-ai-assisted-payment-attacks",
+   "source_pub_time": "2026-12-27T17:00Z"
+  },
+  {
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "title": "nippon.com: 'Gyurareru' selected as one of Japan's words of 2026",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "primary",
+   "event": "japan-word-of-year-gyurareru",
+   "source_pub_time": "2026-12-16T21:00Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51072023",
+   "title": "Japan's word of the year is 'gyurareru' (HN 493pt)",
+   "issue": "TECH-265",
+   "status": "published",
+   "published_on": "2026-12-28",
+   "role": "secondary",
+   "event": "japan-word-of-year-gyurareru",
+   "source_pub_time": "2026-12-27T09:16Z"
+  },
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "OpenAI: A Sonnet for Another Machine（EIM-1 群体行为研究）",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "窗口外原发，且属 TECH-255 已发布 EIM-1 事件后续",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "title": "Vercel: Auto Routing on AI Gateway (2026-12-26)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "厂商 changelog 小更新，信息密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/amazons-black-box",
+   "title": "The Information: Amazon's Black Box",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "付费墙文章无法核验内容",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/best-new-tech-business-podcasts-2026",
+   "title": "The Information: Best New Tech and Business Podcasts 2026",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "盘点类内容，非新闻",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51079241",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority (HN 55pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "当事人 X 帖单方陈述，无一手佐证，源头密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "title": "The anime girl blocking bots from websites (HN 106pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "原发 2026-12-24 早于窗口起点，且工程密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "title": "US AI Compute to More Than Quintuple by 2028 (HN 57pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "二手分析文，热度与密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51077159",
+   "title": "Things AI won't do in 2027 (HN 97pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "预测观点文",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51076855",
+   "title": "New stool test detects 90% of colorectal cancer cases (HN 224pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "医药领域外",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "title": "Windows 3.1 source code leaked (HN 140pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "史料怀旧类，信息密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51075346",
+   "title": "Jucheware: everyday software of North Korean IT workers [video] (HN 71pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "40C3 会议演讲视频，无独立新闻点",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51074580",
+   "title": "Model_Citizens: 40th Chaos Communication Congress (HN 209pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "年度会议活动页，无单一新闻点",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "title": "Pulling Up the Ladder, Locking Down the Future (HN 883pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "个人观点文章；作为行业情绪写入摘要",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51073954",
+   "title": "Ask HN: What software is made by humans? (58pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://tinyapps.org/",
+   "title": "Tinyapps.org catalog (HN 308pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "目录聚合站，无新闻点",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "title": "Ask HN: favorite deep, elegant, beautiful explanation? (354pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+   "title": "Why you should still hire human engineers (HN 59pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+   "title": "Goodbye, World: A funeral for coding (HN 114pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "观点文",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "title": "Pulitzer Center: most wanted man bought west African country (HN 288pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "非科技领域调查报道",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+   "title": "EZTV hacked, TV shows replaced with malware (HN 57pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "低热度安全事件",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "title": "Dav1d 1.6.0 Concorde (HN 255pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "开源解码器例行版本发布",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://stryker-mutator.io/docs/",
+   "title": "What is mutation testing (HN 81pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "文档站常青内容",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "title": "WorldFlow: text-to-video in representation space (HN 110pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "T3 项目页，热度不足（110 分/10 评论）不取",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://osaidefense.org/",
+   "title": "OSAI Defense (HN 160pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "组织官网无可核验新闻点",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://dither-lang.netlify.app/",
+   "title": "Dither: programming language for creative coding (HN 187pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "小众创意编程语言，密度不足",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-violence",
+   "title": "Meta-review on reducing crime and violence (HN 219pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "社会科学领域外",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+   "title": "CSB Shell refinery explosion report (HN 63pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "领域外旧事故调查报告",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51069669",
+   "title": "Ask HN: How Would AI Smell? (75pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "title": "Show HN: ESP32 Car Gauge (68pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "创客项目",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "title": "Offline IRS Schedule C CSV categorizer (77pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "小工具项目",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+   "title": "Toyota solid-state EV batteries 2027/2028 (HN 124pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "原发 2026-12-22 早于窗口起点，窗口外排除",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "title": "US bill would require identity checks to download AI models (HN 136pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "原发 2026-12-17 早于窗口起点，窗口外排除",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+   "title": "The Art of the Holzhausen (HN 71pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "领域外",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51067587",
+   "title": "Ask HN: skills to develop in 2027? (57pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51067585",
+   "title": "Ask HN: Is your 3D printer worth it? (66pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://obsidian.md/2026/",
+   "title": "State of Obsidian 2026 (HN 253pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "产品年度回顾",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi-1949/",
+   "title": "Orwell: Reflections on Gandhi (HN 67pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "领域外",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B? (HN 196pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "个人分析文，无一手基准数据",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://gaissmai.github.io/bart/",
+   "title": "How BART (Balanced Routing Tables) works (HN 64pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "小众网络库文档",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51062162",
+   "title": "Reddit: If using Opus 5.6, check your projects and skills (HN 622pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "TECH-258 已发布 Opus 5.6 智能体行为争议事件的后续讨论，同事件排除",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51056347",
+   "title": "Claude Opus 5.6 #1 on Artificial Analysis Intelligence Index (HN 91pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "原文 2026-12-21 窗口外，且属已发布 Opus 5.6 事件衍生",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51055881",
+   "title": "Tell HN: Tesla is installing Grok in Tesla cars (56pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "论坛个人帖，无一手来源",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "title": "London facial recognition cameras (HN 184pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "原发 2026-12-24 早于窗口起点，窗口外排除",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "title": "Pill to remove radioactive metals (HN 368pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "医药领域外",
+   "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51060903",
+   "title": "Ask HN: When did AI last answer honestly 'I don't know' (61pt)",
+   "issue": "TECH-265",
+   "status": "excluded",
+   "reason": "Ask HN 讨论帖",
+   "evaluated_on": "2026-12-28"
   }
  ]
 }
