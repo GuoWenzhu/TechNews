@@ -955,3 +955,12 @@
 - 维护决定：所有 25 源维持 enabled；无连续失败、无 0 产出累积、无入口迁移触发（hn/stripe 单次限流/重置重试即成功）；cursor 无机读 feed 一项继续记录在案；config/sources.json 本轮无改动 → 按规则不重写、不生成备份、不重新生成展示版。
 - 候选观察：xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans 保持 candidate，本轮未探测；40C3（12-27 开幕）相关多帖热度集中但均为单一活动，不触发新来源评估；本窗口热点引用的非清单一手源（eprint.iacr.org、ft.com、stockanalysis.com、chunkofcoal.com、github.com/openai/math、asahilinux.org、nippon.com、deepmind.google、techcrunch/caixin 转述）均围绕单事件簇，无已启用 T2 中 ≥3 条独立热点引用同一新源的情形，不触发新来源评估。
 - 台账更新：state/processed-urls.json 追加 published 23 / excluded 45（updated_at 2026-12-28，共 5510 条，2 条与在册重复自动跳过，URL 全局唯一断言通过；openai/math 主 URL 沿用 TECH-219 在册条目）；state/source-health.json 25 源覆盖为本轮结果（last_run 2026-12-28T00:17Z）；state/daily-runs.json 追加 2026-12-28（TECH-265，10 条，main）；本文件追加本节。
+
+## 2026-12-29（TECH-268）常规维护
+
+- 采集窗口：2026-12-27T00:02Z 起 48h；采集时间 2026-12-29T00:03Z-08:14Z (Asia/Shanghai 08:03-08:14)。
+- 全部 25 个启用来源探测：25/25 ok（HTTP 200 可达可解析），无付费墙新增、无连续失败、无失效。
+- 当日产出：T1 2 条一手（GitHub DNS、Netflix ML 平台）+ T2 聚合筛选发布 10 条（含 3 条 The Information 简报并入事件）；T3 arXiv 三批次为空（年末假期，lastBuildDate 12-28 无条目）、HF Daily Papers 最新 12-23，均窗口内 0 条，不取。
+- 特殊记录：Anthropic 官方 news/research 窗口内 0 条，但公司爆发 Umber Finch 桌面端事件，经 T1 一手社区逆向报告（LiteLoaderCC）+ T2 报道收录为头条；Mistral RSS 无新文但公司发生 Vibe 沙箱安全事件，经 T2 收录。
+- 维护决定：无来源降级、无候选转正、无入口迁移；config/sources.json 无需改动，未重写、未生成备份（rules/collection.md：无需改动则不重写）。
+- 状态台账：processed-urls.json 追加 34 条 published、31 条 excluded；source-health.json 覆盖为本次结果；daily-runs.json 追加 2026-12-29（TECH-268，10 条）。

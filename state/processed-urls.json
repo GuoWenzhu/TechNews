@@ -47997,6 +47997,594 @@
    "status": "excluded",
    "reason": "Ask HN 讨论帖",
    "evaluated_on": "2026-12-28"
+  },
+  {
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+   "title": "LiteLoaderCC claude-risk-control-report（Umber Finch 逆向报告）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-26/27（逆向披露）"
+  },
+  {
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "title": "Addy Osmani 确认 Claude Desktop 设备检查测试（X）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-27"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "title": "Anthropic removes a hidden Claude check that scanned some computers",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+   "title": "Anthropic disables hidden Claude Desktop device-inspection test",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
+   "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28T22:59Z"
+  },
+  {
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "title": "umber-finch-check：本地自查脚本",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51080837",
+   "title": "HN: Anthropic engineer confirms putting a trojan in Claude Desktop（2836分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "anthropic-umber-finch-device-check",
+   "source_pub_time": "2026-12-28T02:32Z"
+  },
+  {
+   "url": "http://www.npc.gov.cn/c2/c30834/202612/t20261228_459499.html",
+   "title": "人工智能法草案提请全国人大常委会会议初次审议（中国人大网/新华社）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "china-ai-law-draft-first-reading",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html",
+   "title": "China's top legislature mulls draft AI law（Xinhua）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "china-ai-law-draft-first-reading",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+   "title": "China's top legislature begins reviewing first comprehensive AI law（SCMP）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "china-ai-law-draft-first-reading",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+   "title": "China's Legislature Reviews Draft AI Law（The Information）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "china-ai-law-draft-first-reading",
+   "source_pub_time": "2026-12-28T08:11Z"
+  },
+  {
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "netflix-ml-catalog-cpd-suite",
+   "source_pub_time": "2026-12-28T16:47Z"
+  },
+  {
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "title": "Re-architecting GitHub's DNS: Building a simpler, more resilient stack",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "github-dns-excelsior",
+   "source_pub_time": "2026-12-28T16:00Z"
+  },
+  {
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "title": "Lava Research Team Uncovers Major Breach of Ansible's Official Registry",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "ansible-galaxy-zero-day-breach",
+   "source_pub_time": "2026-12-26 发现 / 2026-12-28 公开"
+  },
+  {
+   "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+   "title": "Ansible 官方确认 galaxy.ansible.com 安全事件（论坛帖）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "ansible-galaxy-zero-day-breach",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://status.ansible.community",
+   "title": "Ansible Galaxy 状态页（离线公告）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "ansible-galaxy-zero-day-breach",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51090466",
+   "title": "HN: Major breach of Ansible's official registry（417分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "ansible-galaxy-zero-day-breach",
+   "source_pub_time": "2026-12-28T17:00Z"
+  },
+  {
+   "url": "https://www.reddit.com/r/MistralAI/comments/1yso4l0/security_issue/",
+   "title": "Mistral 官方安全声明（r/MistralAI）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "mistral-vibe-sandbox-breach",
+   "source_pub_time": "2026-12-24 起通知 / 2026-12-27/28 声明"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "mistral-vibe-sandbox-breach",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51091536",
+   "title": "HN: Mistral AI discloses breach, asks users to rotate credentials（140分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "mistral-vibe-sandbox-breach",
+   "source_pub_time": "2026-12-28T18:06Z"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+   "title": "Megaspeed charged with conspiring to transfer US$161.8 million worth of servers containing Nvidia chips（CNA）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "singapore-megaspeed-nvidia-charges",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips（AP）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "singapore-megaspeed-nvidia-charges",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal（BBC）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "singapore-megaspeed-nvidia-charges",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips",
+   "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips（The Information）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "singapore-megaspeed-nvidia-charges",
+   "source_pub_time": "2026-12-28T08:07Z"
+  },
+  {
+   "url": "https://www.openssh.com/releasenotes.html",
+   "title": "OpenSSH 10.7 release notes（官方）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "openssh-10-7-release",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51087429",
+   "title": "HN: OpenSSH 10.7（489分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "openssh-10-7-release",
+   "source_pub_time": "2026-12-28T13:41Z"
+  },
+  {
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "title": "Linux man-pages project maintenance（Alejandro Colomar 邮件原文，LWN 转载）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "man-pages-maintenance-halt",
+   "source_pub_time": "2026-12-25T01:08+01:00"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51093501",
+   "title": "HN: Linux man-pages are no longer maintained due to lack of funding（503分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "man-pages-maintenance-halt",
+   "source_pub_time": "2026-12-28T20:16Z"
+  },
+  {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+   "title": "FastAPI 0.169.0：Add MCP support with app.mcp() and FastMCP（PR #17036）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "fastapi-mcp-native-support",
+   "source_pub_time": "2026-12-27T12:53Z"
+  },
+  {
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "title": "FastAPI 官方 MCP 教程",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "primary",
+   "event": "fastapi-mcp-native-support",
+   "source_pub_time": "2026-12-27（随 0.169.0 上线）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51086720",
+   "title": "HN: FastAPI now supports MCP (powered by FastMCP)（192分）",
+   "issue": "TECH-268",
+   "status": "published",
+   "published_on": "2026-12-29",
+   "role": "secondary",
+   "event": "fastapi-mcp-native-support",
+   "source_pub_time": "2026-12-28T12:43Z"
+  },
+  {
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "title": "Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "观点采访（ABC 访谈转述），无新政策事实；仅写入今日摘要背景",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "title": "Can a word-guessing game keep AI under control?",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "分析报道（Pachocki 11 月 perplexity 限速提案的后续讨论与 METR 盲点分析），无新事件；摘要背景提及",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "title": "US launches airstrikes on Cuba（AP，841分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "非科技领域（美古军事冲突），超出简报范围",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "title": "U.S. has launched military strike on Cuba（NYT live）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "非科技领域（美古军事冲突），超出简报范围",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "个人言论报道，并入 Anthropic Umber Finch 事件周期背景，无独立技术事实",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?（HN 1753分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "研究者账号封禁争议单条推文，未获独立一手核实；摘要背景提及",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks",
+   "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "付费墙；研究者封禁争议并入 Anthropic 周期背景，主体事实未独立核实",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "title": "Anthropic engineer: Claude should be allowed to kill in some circumstances（HN 585分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "个人言论推文，并入 Anthropic 周期背景",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "低可信聚合媒体转载，同事件背景；未采信",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "title": "HN: Anthropic trying to hide submissions on HN wrt kill authority for Claude（335分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "HN 站务争议，并入 Anthropic 周期背景，非独立技术事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://de-claude.net/",
+   "title": "Time to DeClaude（HN 912分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "社区反应聚合页，非新闻事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "title": "Fraude – Anthropic Wall of Shame（272分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "社区情绪聚合页，非新闻事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "title": "M4 Max on Linux: up to 2.8× the battery life（739分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "同 Asahi Linux 7.4 事件（TECH-265 已发布）第三方转载",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "title": "New stool test detects 90% of colorectal cancer cases（405分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "生物医学研究，工程/AI 落地相关性低",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "title": "The Mind of a DeepSeek Engineer（221分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "人物访谈稿，无一手信源核验",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "title": "Joining Thinking Machines（190分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "个人入职博客，未独立核实",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal（40C3，273分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "CCC 演讲日程页，技术细节/录像未发布，信息密度不足；待后续材料再评估",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.nethack.org/common/index.html",
+   "title": "NetHack 5.0.1（217分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "游戏版本更新，相关性低",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "title": "AI's gift to workers in 2027 could be more security holes to patch",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "岁末预测类报道，无新事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "创业建议类，无新事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/why-microsoft-private-equity-firms-consider-buying-coreweave",
+   "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "付费墙并购观点分析",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers",
+   "title": "Fluidstack's Messy Race to Build AI Data Centers",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "付费墙特稿，无可独立核实的增量事实",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/michael-saylors-strategy-pauses-bitcoin-buying",
+   "title": "Michael Saylor's Strategy Pauses Bitcoin Buying",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "非工程/AI 落地相关（加密市场动态）",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects",
+   "title": "$300 million TikTok Settlement Payment Routed Through Commerce Department",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "非科技工程领域（政治/商业）",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit",
+   "title": "ByteDance Bets on Microdramas for Its Next Global Hit",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "业务动态，工程相关性低",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates（171分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "安全研究分析文，热度与信息密度不足以入条目",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+   "title": "AI in 2050: Three obsessions and a utopia（Royal Society，180分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "观点报告，无新事实",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://somebodygpt.com/",
+   "title": "SomebodyGPT – Humans Replace AI（373分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "Show HN 项目演示，非新闻事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://github.com/fournarin/claymation",
+   "title": "Claymation with Three.js（553分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "Show HN 项目演示，非新闻事件",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-201",
+   "title": "Writing Leads to Thinking（797分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "观点文章（非新闻）",
+   "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models（147分）",
+   "issue": "TECH-268",
+   "status": "excluded",
+   "reason": "产品发布通稿，窗口内热度与信息密度不足",
+   "evaluated_on": "2026-12-29"
   }
  ]
 }
