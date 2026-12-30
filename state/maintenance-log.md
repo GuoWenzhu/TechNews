@@ -964,3 +964,10 @@
 - 特殊记录：Anthropic 官方 news/research 窗口内 0 条，但公司爆发 Umber Finch 桌面端事件，经 T1 一手社区逆向报告（LiteLoaderCC）+ T2 报道收录为头条；Mistral RSS 无新文但公司发生 Vibe 沙箱安全事件，经 T2 收录。
 - 维护决定：无来源降级、无候选转正、无入口迁移；config/sources.json 无需改动，未重写、未生成备份（rules/collection.md：无需改动则不重写）。
 - 状态台账：processed-urls.json 追加 34 条 published、31 条 excluded；source-health.json 覆盖为本次结果；daily-runs.json 追加 2026-12-29（TECH-268，10 条）。
+
+## 2026-12-30（TECH-271）
+
+- 采集窗口 2026-12-28T00:02Z 起 48h（Asia/Shanghai 08:02 截止），采集执行 2026-12-30T00:04Z-01:40Z。24 个启用来源全部尝试：21 个成功取得数据（其中 cloudflare/vercel/hf_papers 响应截断但部分恢复可判定、mistral 两次连接失败后重试成功、openai/shopify/github 首轮截断经 --compressed 重抓成功），stripe 3 次连接失败（curl 000，网络层），cursor 页面可达但 JS 渲染无机读日期（与既往一致），arXiv 三个 RSS 响应截断仅部分解析。原始抓取存 data/raw-20261230/（本地，不入 Git）。
+- 窗口内新增候选主要来自 HN（71 条 >50 分）、TechCrunch（8 条）、The Information（18 条）、HF Daily Papers（34 条）、GitHub Blog（2 条）；发布 10 条目、台账登记 published 32 条、excluded 36 条。
+- 来源清单决定：无来源触发降级/恢复阈值，config/sources.json 本轮零改动、无备份生成。stripe 单次连接失败不降级（上轮 HTTP 200，连续失败计数 1/3，下轮复测）；xai、perplexity、uber、doordash、linear、sequoia 维持待观察（本轮未做恢复复测）；机器之心、量子位、stratechery、benevans 维持候选。
+- 健康详情见 state/source-health.json（last_run 2026-12-30T00:04Z）；本轮无清单修改，展示版与校验不涉及 --generate-md。

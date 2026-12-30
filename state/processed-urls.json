@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-30",
  "note": "URL已规范化（去跟踪参数、保留语义参数）。status: published=已发布简报；excluded=已评估并明确排除。仅这两种状态入账；临时抓取失败不入账。",
  "initialized": "2026-10-11 (TECH-4)，仅包含本契约生效后处理的内容",
  "entries": [
@@ -48585,6 +48585,614 @@
    "status": "excluded",
    "reason": "产品发布通稿，窗口内热度与信息密度不足",
    "evaluated_on": "2026-12-29"
+  },
+  {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "title": "Anthropic 官方支持文档：Removing a fraud prevention test from Claude",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-28/29（官方文档上线；HN 12-29T01:18Z 提交）"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51097445",
+   "title": "HN：Removing a fraud prevention test from Claude（1085 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29T01:18Z"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51093837",
+   "title": "HN：Time to DeClaude（2022 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-28T20:36Z"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
+   "title": "The Information：Anthropic Opus 新数据政策引发反弹",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29T22:48Z"
+  },
+  {
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "title": "Reddit：Glistening Summit 疑似新指纹模块讨论",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51104148",
+   "title": "HN：与 Claude 对话需要律师在场（888 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51107845",
+   "title": "HN：Why Anthropic is a bad company（605 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51093899",
+   "title": "HN：Anthropic Wall of Shame（527 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51105698",
+   "title": "HN：Anthropic 被指忽略被安全标记账号的训练 opt-out（93 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "anthropic-fraud-test-removal-backlash",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "title": "Wakefield Research：26 年 glibc 本地提权 CVE-2026-136270",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "glibc-cve-2026-136270-lpe",
+   "source_pub_time": "2026-11-11 报告；12-29 更新公开披露"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51109070",
+   "title": "HN：A 26-year-old glibc bug that gives you root without a password（602 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "glibc-cve-2026-136270-lpe",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "title": "oss-security：ConfusedTCP 完整披露",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "confusedtcp-cve-2026-157840",
+   "source_pub_time": "2026-12-29T19:01Z"
+  },
+  {
+   "url": "https://lore.kernel.org/linux-cve-announce/2026122913-CVE-2026-157840-a1f1@gregkh/",
+   "title": "kernel.org CNA：CVE-2026-157840 通告",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "confusedtcp-cve-2026-157840",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://agus.red/ConfusedTCP",
+   "title": "ConfusedTCP 研究页",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "confusedtcp-cve-2026-157840",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51109304",
+   "title": "HN：ConfusedTCP Linux remote kernel memory corruption（134 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "confusedtcp-cve-2026-157840",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://ir.springernature.com/news/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b",
+   "title": "Springer Nature：恢复访问公告",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "springer-nature-cyberattack",
+   "source_pub_time": "2026-12-29T21:12 CET"
+  },
+  {
+   "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592",
+   "title": "Springer Nature：事件首则公告",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "springer-nature-cyberattack",
+   "source_pub_time": "2026-12-27T21:20 CET"
+  },
+  {
+   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+   "title": "Science：Springer Nature 网站离线数日",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "springer-nature-cyberattack",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "title": "BleepingComputer：Springer Nature 遭网络攻击",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "springer-nature-cyberattack",
+   "source_pub_time": "2026-12-28"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1063366/natures-research-papers-are-back-online-after-a-cyberattack-and-days-long-outage",
+   "title": "The Verge：Nature 论文重新上线",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "springer-nature-cyberattack",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "title": "NotebookCheck：PlayStation 隐私政策允许 AI 训练无 opt-out",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "sony-playstation-ai-privacy-policy",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51102198",
+   "title": "HN：Sony PlayStation AI 隐私政策（688 分）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "sony-playstation-ai-privacy-policy",
+   "source_pub_time": "2026-12-29T11:37Z"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million",
+   "title": "The Information：蚂蚁机器人子公司融资 8.4 亿美元",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "ant-robbyant-60yuan-series-a",
+   "source_pub_time": "2026-12-29T02:00Z"
+  },
+  {
+   "url": "https://www.benzinga.com/content/64469399/ant-group-s-robotics-arm-raises-840-million",
+   "title": "Benzinga：Ant Group's Robotics Arm Raises $840 million",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "ant-robbyant-60yuan-series-a",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://www.techflowpost.com/newsletter/151545/ant-group-robotics-business-lingbo-raises-funding-from-investors",
+   "title": "深潮 TechFlow：蚂蚁灵波融资 8.4 亿美元",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "ant-robbyant-60yuan-series-a",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "title": "TechCrunch 独家：小鹏何小鹏谈 IRON 量产与盈利预期",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "xpeng-iron-mass-production",
+   "source_pub_time": "2026-12-29T20:15Z"
+  },
+  {
+   "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
+   "title": "TrendForce：台积电 2027Q1 先进制程涨价 5-10%",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "tsmc-2027q1-price-hike",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://asia.nikkei.com/business/technology/exclusive-tsmc-to-raise-chipmaking-prices-by-up-to-10-from-2027",
+   "title": "Nikkei Asia：台积电 2027 年涨价至多 10%（背景引用）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "tsmc-2027q1-price-hike",
+   "source_pub_time": "2026-07-21（背景引用）"
+  },
+  {
+   "url": "https://www.reuters.com/world/asia-pacific/tsmc-raise-chipmaking-prices-by-up-10-2027-nikkei-asia-reports-2026-07-21/",
+   "title": "Reuters：台积电 2027 涨价报道（背景引用）",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "tsmc-2027q1-price-hike",
+   "source_pub_time": "2026-07-21（背景引用）"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "title": "NYT：Meta 首席 AI 官泄漏录音报道",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "primary",
+   "event": "meta-caio-private-remarks",
+   "source_pub_time": "2026-12-29"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "title": "TechCrunch：Meta CAIO 私下言论与公开叙事相悖",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "meta-caio-private-remarks",
+   "source_pub_time": "2026-12-30T00:02Z"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "title": "TechCrunch：Nvidia 投资版图年末盘点",
+   "issue": "TECH-271",
+   "status": "published",
+   "published_on": "2026-12-30",
+   "role": "secondary",
+   "event": "nvidia-2026-investments-crisis",
+   "source_pub_time": "2026-12-29T16:05Z"
+  },
+  {
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "title": "GitHub 播客：Niels Provos 谈 bcrypt/蜜罐/AI Agent",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "访谈类内容，无新事件事实",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "title": "TechCrunch：年度独家报道合辑",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "年末回顾合辑，无单一新事件",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "title": "TechCrunch：2027 AI 经济学趋势分析",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "年末趋势分析，无新事件事实",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/kpdyer/dualcoll",
+   "title": "MD5+SHA-1/SHA-0 首个组合碰撞（仓库+论文）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "T3 研究成果，写入今日摘要背景，不单独成条",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51107070",
+   "title": "HN：The First Collisions for MD5 + SHA-1（134 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "同上事件，摘要背景提及",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/simeronAI/marlin",
+   "title": "Marlin-4B 模型仓库",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "性能声明未经独立验证（本轮仓库不可达无法核验），摘要背景提及",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51105330",
+   "title": "HN：Marlin-4B, 2.6 GB model（428 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "性能声明未经独立验证，摘要背景提及",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
+   "title": "The Information：AI CEO 拟出席 2 月国会听证",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "单源付费墙未交叉验证，摘要背景提及",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models",
+   "title": "The Information：黑客窃取 Gemini 模型代码",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "单源付费墙未交叉验证，不收录",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/anthropics-loss-openais-win",
+   "title": "The Information：Anthropic 的损失即 OpenAI 的收获",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "付费分析报道，无新事件事实",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/12-charts-explain-2026",
+   "title": "The Information：12 Charts That Explain 2026",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "年末数据合辑",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51097527",
+   "title": "HN：OpenRouter for Uncensored Models（694 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "资源目录类站点，非新闻事件",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://openuncensored.com",
+   "title": "openuncensored.com 未经审查模型目录",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "资源目录类站点，非新闻事件",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51093851",
+   "title": "HN：Check if Claude Desktop's hidden device check ran（1126 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "Umber Finch 事件社区自查工具帖，事件已于 TECH-268 收录，不重复立项",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51104907",
+   "title": "HN：Glistening Summit 指纹讨论（180 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "并入条目 1 事件簇，Reddit 原帖已登记",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51101800",
+   "title": "HN：Anthropic has lost the plot（184 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点文章，条目 1 事件簇背景",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51098769",
+   "title": "HN：Every rogue AI incident was prompted to go rogue（457 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点讨论帖",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51104927",
+   "title": "HN：vibe coded 项目开源也不可信（245 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点讨论帖",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51095312",
+   "title": "HN：Morris Worm 原始源码重现（380 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "历史回顾内容",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51096430",
+   "title": "HN：American companies must protect open-weight AI（99 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点文章",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51103319",
+   "title": "HN：Claimed Lean Proofs of Langlands Reciprocity（149 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "数学成果，超出工程/AI 范围",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51107861",
+   "title": "HN：The great de-skilling of tech workers（159 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点讨论帖",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51099528",
+   "title": "HN：AI is making everything sound the same（154 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "观点讨论帖",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51110905",
+   "title": "HN：Why is everyone making the same game?（185 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "游戏行业分析讨论，相关性不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51108402",
+   "title": "SBCL 2.7 发布（110 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "小众 Lisp 编译器例行发布，热度与相关性不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51099304",
+   "title": "32Silicon：Apple Silicon 运行 32 位 Mac 应用（96 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "工具类项目，信息密度不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51099258",
+   "title": "EWM – Emacs Wayland Manager（95 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "工具类项目，信息密度不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51096046",
+   "title": "HN：内核 high memory 移除进展（93 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "内核维护动态，信息密度不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51097384",
+   "title": "HN：汉堡欧洲主权电子工厂（107 分视频）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "视频访谈，信息密度不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=51097345",
+   "title": "HN：Springer Nature 离线（100 分）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "同事件主链接已在条目 4 收录（science.org 等），避免重复登记",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase",
+   "title": "The Information：法院暂停 Kalshi/Coinbase 单股衍生品交易",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "金融监管事件，非科技主业",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears",
+   "title": "The Information：美国古巴军事行动与台海担忧",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "地缘政治事件，超出简报范围",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://www.theinformation.com/articles/abandoned-drug-thiel-protege-happy-marriage-tech-science",
+   "title": "The Information：老药新用与 Thial 门徒",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "生物科技人物特写，超出范围",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.44721",
+   "title": "HF Daily Paper：LLaDA3.0-Live 全双工实时语音（63 赞）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "T3 论文，窗口内最高 63 赞热度不足以单独成条，年末不凑数",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.45387",
+   "title": "HF Daily Paper：多机器人共享预测脑（32 赞）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "T3 论文，热度不足",
+   "evaluated_on": "2026-12-30"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.42213",
+   "title": "HF Daily Paper：TerraWeld 持久 3D 世界（27 赞）",
+   "issue": "TECH-271",
+   "status": "excluded",
+   "reason": "T3 论文，热度不足",
+   "evaluated_on": "2026-12-30"
   }
  ]
 }
