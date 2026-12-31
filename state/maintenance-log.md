@@ -971,3 +971,14 @@
 - 窗口内新增候选主要来自 HN（71 条 >50 分）、TechCrunch（8 条）、The Information（18 条）、HF Daily Papers（34 条）、GitHub Blog（2 条）；发布 10 条目、台账登记 published 32 条、excluded 36 条。
 - 来源清单决定：无来源触发降级/恢复阈值，config/sources.json 本轮零改动、无备份生成。stripe 单次连接失败不降级（上轮 HTTP 200，连续失败计数 1/3，下轮复测）；xai、perplexity、uber、doordash、linear、sequoia 维持待观察（本轮未做恢复复测）；机器之心、量子位、stratechery、benevans 维持候选。
 - 健康详情见 state/source-health.json（last_run 2026-12-30T00:04Z）；本轮无清单修改，展示版与校验不涉及 --generate-md。
+
+## 2026-12-31（TECH-274）采集健康与维护决定
+
+- 采集窗口：2026-12-29T00:02Z 起 48h；采集时间 2026-12-31T00:04Z-00:12Z（上海 08:04-08:12）。
+- 25 个启用来源全部探测（27 次抓取含 sitemap 交叉），全部 HTTP 200，无解析失败：T1/T2 常规 RSS/Atom/API/HTML 通道正常，arXiv 三个 rss 首次完整解析（上轮响应截断）。
+- 窗口产出：T1 仅 github 2 条（1 条年末合辑排除、1 条在册）；T2 hn 128 条 >50 分、theinformation 20 条、techcrunch 6 条；T3 hf_papers 37 条（最高 88/86 赞）、arXiv 为 12-30 批次公告列表。
+- published：简报 10 条（primary 10 + secondary 16，URL 台账 +25 published +56 excluded，3 条已在册跳过；台账共 5724 条）。
+- 来源健康决定：无来源降级/删除/候选变动。stripe 上轮连接失败本轮恢复 200（失败计数清零）；其余源单日 0 产出不计负面。arXiv rss 本轮响应完整（此前两轮截断记录不再延续）。
+- 候选来源评估：本轮 T2 未出现被 ≥3 条独立热点条目引用的新域名，无新来源纳入评估；候选来源（xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans）按规则未探测。
+- config/sources.json 无改动：未重写、未生成备份。deepmind rss 本轮为 gzip 编码响应（已解压处理，入口正常），记录备查。
+- 校验：python3 scripts/validate.py 全量通过（含展示版一致性）。
