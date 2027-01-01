@@ -982,3 +982,15 @@
 - 候选来源评估：本轮 T2 未出现被 ≥3 条独立热点条目引用的新域名，无新来源纳入评估；候选来源（xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans）按规则未探测。
 - config/sources.json 无改动：未重写、未生成备份。deepmind rss 本轮为 gzip 编码响应（已解压处理，入口正常），记录备查。
 - 校验：python3 scripts/validate.py 全量通过（含展示版一致性）。
+
+## 2027-01-01（TECH-277）采集健康与维护决定
+
+- 采集窗口：2026-12-30T00:02Z 起 48h；采集时间 2027-01-01T00:04Z-00:12Z（上海 08:04-08:12）。原始抓取存 data/raw-20270101/（本地，不入 Git）。
+- 25 个启用来源全部探测：25/25 ok（HTTP 200 可达可解析）。瞬时失败 2 次均重试成功：theinformation 首轮连接重置、github.blog/feed 首轮 301（跟随成功）；mistral 301 跟随成功。无连续失败、无付费墙新增、无失效。
+- 窗口产出：T1 全部 0 条新发布（年末假期档；github 窗口内 1 条年度合辑为上轮 excluded 在册）；T2 hn 窗口内 100 条 >50 分（hitsPerPage 上限）逐条评估、theinformation 20 条、techcrunch 4 条；T3 hf_papers 50 条（峰值 WoRV-0 107 赞，仅单平台热度）、arXiv 三批次公告无热度信号，均不取。
+- published：简报 10 条（primary 10 + secondary 27，URL 台账 +37 published +55 excluded，7 条已在册自动跳过；台账共 5816 条）。入账锚点全部为启用源：hn×8 条目、techcrunch_ai×1（条目10）、theinformation×2（条目6/7，配合州长官方/Reuters 交叉）；条目2/1 另有 GitHub 证据仓库与 Mooth 报告一手。
+- 来源健康决定：无来源降级/删除/候选变动，config/sources.json 本轮零改动、无备份生成（rules：无需改动不重写）。vercel atom 的 PQC 回应博文（12-30T05:00Z updated）经核验为 12-04 在册 URL 的 feed 刷新，非新发布；cursor 无机读 feed 一项继续记录在案。
+- 候选来源评估：本轮 T2 未出现被 ≥3 条独立热点条目引用的新域名（thdxr/mooth/DavidBellamy/declauding/hallattorneys/symbolic.software/river.ai/spacexsi/nightwatchcybersecurity/brendangregg 均围绕单事件簇），不触发新来源纳入评估；候选（xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans）按规则未探测。
+- 判定说明：Opus 5.6"拒讲笑话"（HN 277 分）为单方声明且第三方 36 次复现测试 34 次正常保存，复现存分歧不入条目；Kimi K3.2 Flash"335B 参数"为 Fireworks 页面已撤描述的未证实传闻，模型发布 12-23 已在册；OpenAI 亏损对比（HN 247 分）FT 原发 12-28 早于窗口起点且为会计口径对比，未入选；GNU/FSF no-LLM-code 官方声明（99 分）方向重要但密度低于入选条目，竞争未入选；WoRV-0（HF 107 赞）无独立讨论源，T3 不凑数。以上均 excluded 逐条登记理由。
+- 台账更新：state/processed-urls.json 追加 published 37 / excluded 55（updated_at 2027-01-01，共 5816 条，URL 全局唯一断言通过）；state/source-health.json 25 源覆盖为本轮结果（last_run 2027-01-01T00:12Z）；state/daily-runs.json 追加 2027-01-01（TECH-277，10 条，main）；本文件追加本节。
+- 校验：python3 scripts/validate.py 全量通过。
