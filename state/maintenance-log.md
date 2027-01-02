@@ -994,3 +994,15 @@
 - 判定说明：Opus 5.6"拒讲笑话"（HN 277 分）为单方声明且第三方 36 次复现测试 34 次正常保存，复现存分歧不入条目；Kimi K3.2 Flash"335B 参数"为 Fireworks 页面已撤描述的未证实传闻，模型发布 12-23 已在册；OpenAI 亏损对比（HN 247 分）FT 原发 12-28 早于窗口起点且为会计口径对比，未入选；GNU/FSF no-LLM-code 官方声明（99 分）方向重要但密度低于入选条目，竞争未入选；WoRV-0（HF 107 赞）无独立讨论源，T3 不凑数。以上均 excluded 逐条登记理由。
 - 台账更新：state/processed-urls.json 追加 published 37 / excluded 55（updated_at 2027-01-01，共 5816 条，URL 全局唯一断言通过）；state/source-health.json 25 源覆盖为本轮结果（last_run 2027-01-01T00:12Z）；state/daily-runs.json 追加 2027-01-01（TECH-277，10 条，main）；本文件追加本节。
 - 校验：python3 scripts/validate.py 全量通过。
+
+## 2027-01-02（TECH-280）采集健康与维护决定
+
+- 采集窗口：2026-12-31T00:02Z 起 48h；采集时间 2027-01-02T00:04Z-00:14Z（上海 08:04-08:14）。原始抓取存 data/raw-20270102/（本地，不入 Git）。
+- 25 个启用来源全部探测（31 次抓取含 sitemap/JSON-LD 交叉）：30 次 HTTP 200 可解析；meta_ai sitemap.xml 503 一次（页面 200 正常，计单次失败 1/3，下轮复测），其余无瞬时失败。本轮解析器修正 GMT 后缀 pubDate 解析（+0000），六个 GMT 格式 feed（openai/mistral/sierra/netflix/airbnb/cloudflare）窗口判定经复核与实际一致（最新条目均在窗口起点前）。
+- 窗口产出：T1 全部 0 条新发布（假期档；github 最新 12-30 年度合辑在册）；T2 hn 窗口内 100 条 >50 分逐条评估、theinformation 13 条、techcrunch 3 条、vercel 1 条（changelog 刷新，同事件在册）；T3 hf_papers 窗口内 0 条（最新批次 publishedAt 12-30 在窗口外）、arXiv 三批次公告（334/210/415 条）无热度信号，均不取。
+- published：简报 10 条（primary 10 + secondary 20，URL 台账 +30 published +63 excluded，台账共 5909 条）。入账锚点：hn×9、theinformation×2；其余 primary 为官方页面/公告/研究一手（codex issue #71902、support.claude.com 公告、TRELLIS.3 项目页、Tesla 官方视频、spacexsi 条款、thelastshelf、37signals post-mortem、aaddrick 拆解、CNBC/监管文件）。
+- 来源健康决定：无来源降级/删除/候选变动，config/sources.json 本轮零改动、无备份生成（rules：无需改动不重写）。meta_ai sitemap 503 单次记录在案；stripe 上轮连接失败本轮未复现（200 正常）。
+- 候选来源评估：本轮 T2 未出现被 ≥3 条独立热点条目引用的新域名，不触发新来源纳入评估；候选（xai/perplexity/uber/doordash/linear/sequoia/jiqizhixin/qbitai/stratechery/benevans）按规则未探测。
+- 判定说明：Google 眼镜产品页 HN 再热（79 分）维持 TECH-277 排除口径（原发 11-12 预订/12-10 开售在窗口外）；Simon Willison Grok 5/River-1 评论与 Vercel River-1-Base changelog 为同事件在册；ARTEX 攻击指南（197 分）同事件在册（TECH-58/105/137）；"Newer Claude 更愿实现用户跟踪"（242 分）单方评测声明按 Opus 5.6 先例排除；Codex VS Code 扩展同款遥测为社区测试结果（OpenAI 未确认），条目1如实标注；The Information 的 Oracle/Jalapeño 贷款上轮以"单源付费墙"排除，本轮经 Oracle 10-Q 与 Broadcom 10-K 监管文件条款匹配 + CNBC/Reuters 交叉后升级发布。
+- 台账更新：state/processed-urls.json 追加 published 30 / excluded 63（updated_at 2027-01-02，共 5909 条，URL 全局唯一断言通过）；state/source-health.json 25 源覆盖为本轮结果（last_run 2027-01-02T00:14Z）；state/daily-runs.json 追加 2027-01-02（TECH-280，10 条，main）；本文件追加本节。
+- 校验：python3 scripts/validate.py 全量通过。

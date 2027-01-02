@@ -799,6 +799,16 @@
    "items_published": 10,
    "git_branch": "main",
    "dedup_basis": "state/processed-urls.json v1"
+  },
+  {
+   "date": "2027-01-02",
+   "issue": "TECH-280",
+   "issue_id": "01a2d3b4-7420-729c-a259-3be4a5033f06",
+   "status": "published",
+   "briefing_file": "reports/digest-2027-01-02.md",
+   "items_published": 10,
+   "git_branch": "main",
+   "dedup_basis": "state/processed-urls.json v1"
   }
  ]
 }
